@@ -1,0 +1,15 @@
+बच्चों, सच बताना... Debit और Credit सुनते ही दिमाग़ घूम जाता है न? पच्चीस साल से पढ़ा रही हूँ, और हर batch में यही सवाल आता है। तो आज मैं आपको ऐसा तरीका बताऊँगी कि ये confusion हमेशा के लिए ख़त्म हो जाएगा।
+
+सबसे पहले, हर account को तीन टोकरियों में बाँटो। पहली — Personal Account, यानी लोग, firms, bank। दूसरी — Real Account, यानी चीज़ें: cash, furniture, machine। और तीसरी — Nominal Account, यानी expenses, losses, incomes और gains।
+
+अब हर टोकरी का अपना golden rule है। Personal account में — Debit the receiver, Credit the giver। जो ले रहा है, वो debit; जो दे रहा है, वो credit।
+
+Real account में — Debit what comes in, Credit what goes out। जो चीज़ अंदर आई, debit; जो बाहर गई, credit।
+
+और Nominal account में — Debit all expenses and losses, Credit all incomes and gains।
+
+चलो एक example करते हैं। मान लो, आपने दस हज़ार रुपये का furniture cash में ख़रीदा। Furniture अंदर आया, real account, तो Furniture account Debit। Cash बाहर गया, वो भी real account, तो Cash account Credit। बस! Entry तैयार।
+
+याद रखने का छोटा सा trick: P, R, N. Personal, Real, Nominal. और हर एक के लिए बस एक सवाल पूछो: कौन ले रहा है, क्या आ रहा है, और ख़र्चा है या कमाई?
+
+अगर ये trick अच्छी लगी, तो comment में लिखो, अगली video किस topic पर चाहिए। और हाँ, घबराना नहीं, accounts बिल्कुल आसान है।

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>stage</title>
+<style>
+@font-face { font-family: Kalam; src: url(fonts/kalam-latin-400-normal.woff2); font-weight: 400; unicode-range: U+0000-00FF, U+2000-206F, U+20B9; }
+@font-face { font-family: Kalam; src: url(fonts/kalam-devanagari-400-normal.woff2); font-weight: 400; unicode-range: U+0900-097F, U+200C-200D, U+A8E0-A8FF; }
+@font-face { font-family: Kalam; src: url(fonts/kalam-latin-700-normal.woff2); font-weight: 700; unicode-range: U+0000-00FF, U+2000-206F, U+20B9; }
+@font-face { font-family: Kalam; src: url(fonts/kalam-devanagari-700-normal.woff2); font-weight: 700; unicode-range: U+0900-097F, U+200C-200D, U+A8E0-A8FF; }
+@font-face { font-family: Poppins; src: url(fonts/poppins-latin-600-normal.woff2); font-weight: 600; }
+@font-face { font-family: Poppins; src: url(fonts/poppins-latin-800-normal.woff2); font-weight: 800; }
+@font-face { font-family: Hind; src: url(fonts/hind-latin-600-normal.woff2); font-weight: 600; unicode-range: U+0000-00FF, U+20B9; }
+@font-face { font-family: Hind; src: url(fonts/hind-devanagari-600-normal.woff2); font-weight: 600; unicode-range: U+0900-097F, U+200C-200D; }
+@font-face { font-family: Hind; src: url(fonts/hind-latin-700-normal.woff2); font-weight: 700; unicode-range: U+0000-00FF, U+20B9; }
+@font-face { font-family: Hind; src: url(fonts/hind-devanagari-700-normal.woff2); font-weight: 700; unicode-range: U+0900-097F, U+200C-200D; }
+
+:root {
+  --paper: #fffaf0; --rule: #c9dcf2; --margin: #f08a8a;
+  --blue: #1f4bb8; --red: #d62f2f; --green: #1f8f4e; --orange: #e07a10; --purple: #7a3db8;
+  --ink: #232323; --hl: rgba(255, 224, 0, .6);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #000; }
+#stage {
+  position: relative; overflow: hidden; background-color: var(--paper);
+  background-image:
+    linear-gradient(to right, transparent calc(var(--marginX) - 2px), var(--margin) calc(var(--marginX) - 2px), var(--margin) calc(var(--marginX) + 1px), transparent calc(var(--marginX) + 1px)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent 53px, var(--rule) 53px, var(--rule) 55px);
+  --marginX: 120px;
+  font-family: Kalam, Hind, 'Noto Color Emoji', sans-serif; color: var(--ink);
+}
+.scene { position: absolute; inset: 0; will-change: opacity, transform; }
+.item { position: absolute; will-change: opacity, transform; white-space: nowrap; }
+.anchor-c { transform-origin: center center; }
+
+.t-head { font-family: Poppins, Hind, 'Noto Color Emoji', sans-serif; font-weight: 800; letter-spacing: -1px; }
+.t-hand { font-family: Kalam, 'Noto Color Emoji', sans-serif; font-weight: 700; }
+.t-body { font-family: Hind, 'Noto Color Emoji', sans-serif; font-weight: 600; }
+.txt { position: relative; display: inline-block; z-index: 1; }
+.hlbar { position: absolute; left: -12px; right: -12px; top: 50%; height: 36%; background: var(--hl); z-index: -1;
+  transform-origin: left center; border-radius: 6px 14px 10px 4px; transform: scaleX(0); }
+
+.card { background: #fff; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.12), 0 2px 6px rgba(0,0,0,.08);
+  padding: 28px 30px; white-space: normal; border-top: 14px solid var(--c); }
+.card .icon { font-size: 84px; line-height: 1; }
+.card .title { font-family: Poppins, sans-serif; font-weight: 800; font-size: 54px; color: var(--c); margin-top: 8px; }
+.card .sub { font-family: Kalam; font-weight: 700; font-size: 34px; color: #666; margin-top: -4px; }
+.card .line { font-family: Kalam; font-weight: 700; font-size: 44px; margin-top: 14px; opacity: 0; }
+.card .line::before { content: '✓ '; color: var(--c); }
+.glow { position: absolute; inset: -10px; border-radius: 26px; border: 6px solid var(--c); opacity: 0; pointer-events: none; }
+
+.stamp { font-family: Poppins, Hind, 'Noto Color Emoji', sans-serif; font-weight: 800; color: var(--c); border: 7px solid var(--c);
+  padding: 10px 26px; border-radius: 14px; text-transform: uppercase; background: rgba(255,255,255,.75); }
+
+.rule { display: flex; align-items: stretch; gap: 26px; }
+.rule .lab { width: 270px; border-radius: 16px; background: var(--c); color: #fff; font-family: Poppins; font-weight: 800; font-size: 44px;
+  display: flex; align-items: center; justify-content: center; }
+.rule .col { width: 660px; background: #fff; border-radius: 16px; padding: 14px 24px; box-shadow: 0 6px 18px rgba(0,0,0,.08); opacity: 0; }
+.rule .en { font-family: Poppins; font-weight: 800; font-size: 36px; }
+.rule .en b { color: var(--blue); } .rule .en i { font-style: normal; color: var(--red); }
+.rule .gl { font-family: Kalam; font-weight: 700; font-size: 38px; color: #555; opacity: 0; }
+
+table.tbl { border-collapse: collapse; background: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.08); border-radius: 12px; overflow: hidden; }
+.tbl th { background: #263a6b; color: #fff; font-family: Poppins; font-weight: 600; font-size: 32px; padding: 10px 26px; text-align: left; }
+.tbl td { font-family: Kalam; font-weight: 700; font-size: 42px; padding: 8px 26px; border-top: 2px solid #e6e6e6; }
+.tbl td span { display: inline-block; opacity: 0; }
+
+.journal { background: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.08); border-radius: 12px; padding: 0 0 12px; width: 1280px; }
+.journal .hd, .journal .row { display: grid; grid-template-columns: 1fr 200px 200px; }
+.journal .hd div { background: #7a2525; color: #fff; font-family: Poppins; font-weight: 600; font-size: 30px; padding: 8px 22px; }
+.journal .row div { font-family: Kalam; font-weight: 700; font-size: 44px; padding: 4px 22px; border-right: 2px solid #eee; }
+.journal .row div:nth-child(n+2) { text-align: right; color: var(--blue); }
+.journal .row { opacity: 0; }
+.journal .narr { font-family: Kalam; font-size: 34px; color: #666; padding: 2px 22px; opacity: 0; font-weight: 400; }
+
+#caption { position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%); max-width: 1500px; text-align: center;
+  background: rgba(20,20,30,.86); color: #fff; font-family: Poppins, Hind, 'Noto Color Emoji', sans-serif; font-weight: 600; font-size: 40px;
+  padding: 10px 30px 12px; border-radius: 16px; white-space: normal; line-height: 1.25; }
+#caption b { color: #ffd84a !important; }
+#brand { position: absolute; right: 36px; top: 26px; font-family: Poppins, sans-serif; font-weight: 800; font-size: 28px; color: #7a2525; opacity: .85; }
+#chip { position: absolute; left: 150px; top: 26px; font-family: Poppins; font-weight: 600; font-size: 26px; color: #fff; background: #263a6b; padding: 4px 18px; border-radius: 30px; }
+#prog { position: absolute; left: 0; top: 0; height: 8px; background: linear-gradient(90deg, #ffb300, #ff5e3a); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="engine.js"></script>
+</body>
+</html>

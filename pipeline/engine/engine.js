@@ -1,0 +1,157 @@
+// Deterministic scene engine: window.seek(t) draws the frame for time t (seconds).
+// Everything is a pure function of t, so frame-by-frame capture is exact and repeatable.
+// Input: window.SCENES (see pipeline/README.md for the schema).
+(function () {
+  const S = window.SCENES;
+  const W = S.width || 1920, H = S.height || 1080;
+  const stage = document.getElementById('stage');
+  stage.style.width = W + 'px'; stage.style.height = H + 'px';
+  const C = { blue: 'var(--blue)', red: 'var(--red)', green: 'var(--green)', orange: 'var(--orange)', purple: 'var(--purple)', ink: 'var(--ink)' };
+  const col = c => C[c] || c || 'var(--ink)';
+  const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+  const ease = { out: p => 1 - Math.pow(1 - p, 3), back: p => { const c = 1.9; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); } };
+  const prog = (t, t0, d) => clamp((t - t0) / d);
+  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  // **word** -> blue bold, __word__ -> red
+  const fmt = s => String(s).replace(/\*\*(.+?)\*\*/g, '<b style="color:var(--blue)">$1</b>').replace(/__(.+?)__/g, '<b style="color:var(--red)">$1</b>');
+
+  // chrome: brand, topic chip, progress bar, captions
+  const brand = el('div', null, S.brand || ''); brand.id = 'brand';
+  const chip = el('div', null, S.topic || ''); chip.id = 'chip'; if (!S.topic) chip.style.display = 'none';
+  const bar = el('div'); bar.id = 'prog';
+  const cap = el('div'); cap.id = 'caption';
+
+  // split captions into short chunks (<= maxWords) with time proportional to characters
+  const chunks = [];
+  for (const c of S.captions || []) {
+    // mark bold per word so a **phrase** survives being split across chunks
+    let bold = false; const words = c.text.split(/\s+/).map(w => {
+      const open = w.startsWith('**'), close = /\S\*\*[^\w*]*$/.test(w);
+      const core = w.replace(/\*\*/g, ''); const b = bold || open; if (open) bold = true; if (close) bold = false;
+      return b ? `<b>${core}</b>` : core; });
+    const max = S.captionWords || 8;
+    const n = Math.ceil(words.length / max); const per = Math.ceil(words.length / n);
+    const parts = []; for (let i = 0; i < words.length; i += per) parts.push(words.slice(i, i + per).join(' '));
+    const len = p => p.replace(/<[^>]+>/g, '').length; const total = parts.reduce((a, p) => a + len(p), 0); let t = c.s;
+    parts.forEach(p => { const d = (c.e - c.s) * len(p) / total; chunks.push({ s: t, e: t + d, text: p }); t += d; });
+  }
+
+  const scenes = S.scenes.map(sc => {
+    const root = el('div', 'scene'); stage.appendChild(root);
+    const items = sc.items.map(it => build(it, root));
+    return { sc, root, items };
+  });
+  stage.append(brand, chip, bar, cap);
+
+  function place(node, it) {
+    node.style.left = it.x + 'px'; node.style.top = it.y + 'px';
+    if (it.w) node.style.width = it.w + 'px';
+    node.dataset.anchor = it.anchor || (it.type === 'card' || it.type === 'rule' || it.type === 'table' || it.type === 'journal' ? 'tl' : 'c');
+  }
+
+  function build(it, root) {
+    let n, parts = {};
+    switch (it.type) {
+      case 'text': {
+        n = el('div', 'item');
+        const span = el('span', 'txt t-' + (it.font || 'hand'), fmt(it.text));
+        span.style.fontSize = (it.size || 60) + 'px'; span.style.color = col(it.color);
+        const hl = el('div', 'hlbar'); span.appendChild(hl);
+        n.appendChild(span); parts = { span, hl }; break;
+      }
+      case 'emoji': n = el('div', 'item', it.text); n.style.fontSize = (it.size || 120) + 'px'; n.style.fontFamily = "'Noto Color Emoji'"; break;
+      case 'stamp': n = el('div', 'item stamp', fmt(it.text)); n.style.setProperty('--c', col(it.color || 'red')); n.style.fontSize = (it.size || 46) + 'px'; break;
+      case 'card': {
+        n = el('div', 'item card'); n.style.setProperty('--c', col(it.color)); n.style.height = (it.h || 520) + 'px';
+        n.append(el('div', 'icon', it.icon || ''), el('div', 'title', it.title), el('div', 'sub', it.sub || ''));
+        parts.lines = (it.lines || []).map(l => { const d = el('div', 'line', fmt(l.text)); n.appendChild(d); return { d, t: l.t }; });
+        parts.glow = el('div', 'glow'); n.appendChild(parts.glow); break;
+      }
+      case 'rule': {
+        n = el('div', 'item rule'); n.style.setProperty('--c', col(it.color));
+        const lab = el('div', 'lab', it.label);
+        const mk = (en, gl) => { const c = el('div', 'col'); const g = el('div', 'gl', fmt(gl || '')); c.append(el('div', 'en', en), g); return { c, g }; };
+        const dr = mk(it.dr, it.drGloss), cr = mk(it.cr, it.crGloss);
+        n.append(lab, dr.c, cr.c); parts = { lab, dr, cr, glow: el('div', 'glow') }; n.appendChild(parts.glow); break;
+      }
+      case 'table': {
+        n = el('div', 'item'); const tb = el('table', 'tbl'); const tr = el('tr');
+        it.cols.forEach((h, i) => { const th = el('th', null, h); if (it.colW) th.style.width = it.colW[i] + 'px'; tr.appendChild(th); });
+        tb.appendChild(tr);
+        parts.cells = [];
+        it.rows.forEach(r => { const row = el('tr'); r.forEach(([txt, t, c]) => { const sp = el('span', null, fmt(txt)); if (c) sp.style.color = col(c); const td = el('td'); td.appendChild(sp); row.appendChild(td); parts.cells.push({ sp, t }); }); tb.appendChild(row); });
+        n.appendChild(tb); break;
+      }
+      case 'journal': {
+        n = el('div', 'item journal'); const hd = el('div', 'hd'); ['Particulars', 'Dr. (₹)', 'Cr. (₹)'].forEach(h => hd.appendChild(el('div', null, h))); n.appendChild(hd);
+        parts.rows = it.rows.map(r => { const row = el('div', 'row'); row.append(el('div', null, (r.indent ? '&nbsp;&nbsp;&nbsp;&nbsp;' : '') + fmt(r.text)), el('div', null, r.dr || ''), el('div', null, r.cr || '')); n.appendChild(row); return { row, t: r.t }; });
+        if (it.narration) { parts.narr = el('div', 'narr', it.narration.text); parts.narrT = it.narration.t; n.appendChild(parts.narr); }
+        break;
+      }
+      default: throw new Error('unknown item type ' + it.type);
+    }
+    place(n, it); root.appendChild(n);
+    return { it, n, parts };
+  }
+
+  function hlLevel(it, t) { // 0..1 highlight strength from it.hl = [[s,e],...]
+    let v = 0; for (const [s, e] of it.hl || []) v = Math.max(v, Math.min(ease.out(prog(t, s, 0.35)), 1 - prog(t, e, 0.3))); return v;
+  }
+
+  function drawItem(o, t) {
+    const { it, n, parts } = o; const p = prog(t, it.t, it.dur || 0.5);
+    let a = t >= it.t ? 1 : 0; if (it.out != null) a *= 1 - prog(t, it.out, 0.3);
+    const anchor = n.dataset.anchor === 'c' ? 'translate(-50%,-50%) ' : '';
+    let tf = anchor, op = a;
+    const h = hlLevel(it, t);
+    switch (it.type) {
+      case 'text': {
+        const wp = it.write === false ? 1 : prog(t, it.t, it.dur || Math.min(2.2, 0.25 + 0.045 * String(it.text).length));
+        const edge = wp * 110 - 10;
+        n.style.webkitMaskImage = wp >= 1 ? 'none' : `linear-gradient(to right, #000 ${edge}%, transparent ${edge + 10}%)`;
+        parts.hl.style.transform = `scaleX(${h})`;
+        tf += `scale(${1 + 0.03 * h})`; break;
+      }
+      case 'emoji': { const bp = ease.back(p); tf += `scale(${bp}) translateY(${Math.sin(t * 2.2 + it.x) * 8}px) rotate(${Math.sin(t * 1.3) * 4}deg)`; op = a * clamp(p * 3); break; }
+      case 'stamp': { const s = 1 + 1.2 * (1 - ease.out(prog(t, it.t, 0.28))); tf += `rotate(${it.rot || -6}deg) scale(${s})`; op = a * clamp(p * 4); break; }
+      case 'card': case 'rule': {
+        const bp = ease.back(prog(t, it.t, 0.55)); tf += `translateY(${(1 - bp) * 60}px) rotate(${(it.tilt || 0)}deg) scale(${1 + 0.025 * h})`; op = a * clamp(p * 2.5);
+        parts.glow.style.opacity = h;
+        if (parts.lines) parts.lines.forEach(l => { const lp = prog(t, l.t, 0.35); l.d.style.opacity = lp; l.d.style.transform = `translateX(${(1 - ease.out(lp)) * -30}px)`; });
+        if (it.type === 'rule') {
+          [[parts.dr, it.drT], [parts.cr, it.crT]].forEach(([c, tt]) => { const cp = prog(t, tt, 0.4); c.c.style.opacity = cp; c.c.style.transform = `translateX(${(1 - ease.out(cp)) * 40}px)`; });
+          parts.dr.g.style.opacity = prog(t, it.drGlossT ?? 1e9, 0.4); parts.cr.g.style.opacity = prog(t, it.crGlossT ?? 1e9, 0.4);
+        }
+        break;
+      }
+      case 'table': {
+        const bp = ease.out(prog(t, it.t, 0.45)); tf += `translateY(${(1 - bp) * 40}px)`; op = a * bp;
+        parts.cells.forEach(c => { const cp = prog(t, c.t, 0.35); c.sp.style.opacity = cp; c.sp.style.transform = `scale(${0.6 + 0.4 * ease.back(cp)})`; });
+        break;
+      }
+      case 'journal': {
+        const bp = ease.out(prog(t, it.t, 0.45)); tf += `translateY(${(1 - bp) * 40}px)`; op = a * bp;
+        parts.rows.forEach(r => { const rp = prog(t, r.t, 0.6); r.row.style.opacity = rp; r.row.style.webkitMaskImage = rp >= 1 ? 'none' : `linear-gradient(to right,#000 ${rp * 110 - 10}%,transparent ${rp * 110}%)`; });
+        if (parts.narr) parts.narr.style.opacity = prog(t, parts.narrT, 0.5);
+        break;
+      }
+    }
+    n.style.opacity = op; n.style.transform = tf;
+  }
+
+  window.seek = function (t) {
+    for (const s of scenes) {
+      const { start, end } = s.sc;
+      if (t < start - 0.01 || t > end + 0.01) { s.root.style.display = 'none'; continue; }
+      s.root.style.display = '';
+      const a = Math.min(ease.out(prog(t, start, 0.4)), 1 - prog(t, end - 0.3, 0.3));
+      s.root.style.opacity = a; s.root.style.transform = `translateY(${(1 - a) * 18}px)`;
+      for (const o of s.items) drawItem(o, t);
+    }
+    bar.style.width = (100 * t / S.duration) + '%';
+    const c = chunks.find(c => t >= c.s && t < c.e + 0.25);
+    cap.style.display = c ? '' : 'none'; if (c && cap.dataset.k !== c.text) { cap.dataset.k = c.text; cap.innerHTML = fmt(c.text); }
+  };
+  window.seek(0);
+  window.__ready = document.fonts.ready.then(() => true);
+})();

@@ -1,0 +1,92 @@
+1
+00:00:00,000 --> 00:00:02,500
+Bacchon, sach batana...
+
+2
+00:00:03,500 --> 00:00:07,100
+Debit aur Credit sunte hi dimaag ghoom jaata hai na?
+
+3
+00:00:07,900 --> 00:00:13,100
+25 saal se padha rahi hoon, aur har batch mein yahi sawaal aata hai.
+
+4
+00:00:14,000 --> 00:00:20,500
+Toh aaj main aapko aisa tarika bataungi ki ye confusion hamesha ke liye khatam ho jaayega.
+
+5
+00:00:21,400 --> 00:00:25,700
+Sabse pehle, har account ko teen tokriyon mein baanto.
+
+6
+00:00:26,800 --> 00:00:31,700
+Pehli — Personal Account, yaani log, firms, bank.
+
+7
+00:00:33,100 --> 00:00:38,900
+Doosri — Real Account, yaani cheezein: cash, furniture, machine.
+
+8
+00:00:40,100 --> 00:00:46,700
+Aur teesri — Nominal Account: expenses, losses, incomes aur gains.
+
+9
+00:00:47,500 --> 00:00:51,200
+Ab har tokri ka apna golden rule hai.
+
+10
+00:00:51,700 --> 00:00:55,900
+Personal mein — Debit the receiver, Credit the giver.
+
+11
+00:00:57,200 --> 00:01:01,400
+Jo le raha hai, woh debit; jo de raha hai, woh credit.
+
+12
+00:01:02,600 --> 00:01:07,400
+Real mein — Debit what comes in, Credit what goes out.
+
+13
+00:01:08,800 --> 00:01:13,000
+Jo cheez andar aayi, debit; jo bahar gayi, credit.
+
+14
+00:01:13,100 --> 00:01:21,100
+Aur Nominal mein — Debit all expenses and losses, Credit all incomes and gains.
+
+15
+00:01:22,400 --> 00:01:24,500
+Chalo, ek example karte hain.
+
+16
+00:01:25,400 --> 00:01:29,900
+Maan lo, aapne ₹10,000 ka furniture cash mein khareeda.
+
+17
+00:01:31,000 --> 00:01:36,000
+Furniture andar aaya, real account — toh Furniture A/c Debit.
+
+18
+00:01:36,700 --> 00:01:42,500
+Cash bahar gaya, woh bhi real — toh Cash A/c Credit.
+
+19
+00:01:43,500 --> 00:01:46,700
+Bas! Entry taiyaar.
+
+20
+00:01:47,100 --> 00:01:53,700
+Chhota sa trick: P, R, N — Personal, Real, Nominal.
+
+21
+00:01:54,900 --> 00:02:02,300
+Har ek ke liye ek sawaal: kaun le raha hai, kya aa raha hai, aur kharcha hai ya kamaai?
+
+22
+00:02:03,300 --> 00:02:10,300
+Trick acchi lagi toh comment mein likho — agli video kis topic par chahiye?
+
+23
+00:02:10,900 --> 00:02:15,300
+Aur haan, ghabrana nahi — accounts bilkul aasaan hai. 💛
+
