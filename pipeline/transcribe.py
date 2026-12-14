@@ -17,6 +17,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("audio"); ap.add_argument("out")
 ap.add_argument("--model", default="medium")
 ap.add_argument("--lang", default="hi")
+ap.add_argument("--prompt", default="Class 11-12 commerce class in Hinglish: Accountancy, Business Studies, Economics.")
 a = ap.parse_args()
 
 model = WhisperModel(a.model, device="cpu", compute_type="int8")
@@ -26,7 +27,7 @@ pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", a.audio, "-ac", "1", "-ar",
 audio = np.frombuffer(pcm, dtype=np.float32)
 segments, info = model.transcribe(
     audio, language=a.lang, word_timestamps=True, vad_filter=True,
-    initial_prompt="Accountancy class. Debit, Credit, account, journal entry, Personal, Real, Nominal.")
+    initial_prompt=a.prompt)
 out = {"duration": info.duration, "segments": []}
 for s in segments:
     out["segments"].append({

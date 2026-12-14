@@ -1,0 +1,69 @@
+{
+ "brand": "Ma'am ki Class ✏️",
+ "captions": [],
+ "duration": 10,
+ "scenes": [
+  {
+   "id": "thumb",
+   "start": 0,
+   "end": 99,
+   "items": [
+    {
+     "type": "text",
+     "text": "ACCOUNTS",
+     "font": "head",
+     "x": 760,
+     "y": 300,
+     "size": 230,
+     "color": "blue",
+     "t": 0,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "aap bachpan se",
+     "x": 760,
+     "y": 520,
+     "size": 120,
+     "t": 0,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "kar rahe ho! 😮",
+     "x": 760,
+     "y": 690,
+     "size": 120,
+     "color": "red",
+     "t": 0,
+     "write": false,
+     "hl": [
+      [
+       0,
+       99
+      ]
+     ]
+    },
+    {
+     "type": "emoji",
+     "text": "🍬",
+     "x": 1600,
+     "y": 420,
+     "size": 330,
+     "t": 0
+    },
+    {
+     "type": "stamp",
+     "text": "Class 11 • Ch. 1",
+     "x": 1560,
+     "y": 820,
+     "size": 60,
+     "color": "green",
+     "rot": -8,
+     "t": 0
+    }
+   ]
+  }
+ ],
+ "hideProgress": true
+}

@@ -1,0 +1,582 @@
+{
+ "brand": "Ma'am ki Class ✏️",
+ "topic": "Class 11 • Accountancy • Introduction",
+ "captionWords": 8,
+ "scenes": [
+  {
+   "id": "hello",
+   "start": 0,
+   "end": 3.7,
+   "items": [
+    {
+     "type": "emoji",
+     "text": "👋",
+     "x": 960,
+     "y": 360,
+     "size": 170,
+     "t": 0.6
+    },
+    {
+     "type": "text",
+     "text": "Hello bacchon!",
+     "font": "head",
+     "x": 960,
+     "y": 580,
+     "size": 120,
+     "t": 1.07,
+     "dur": 0.7
+    },
+    {
+     "type": "text",
+     "text": "kaise ho aap? 😊",
+     "x": 960,
+     "y": 730,
+     "size": 64,
+     "color": "blue",
+     "t": 2.43
+    }
+   ]
+  },
+  {
+   "id": "streams",
+   "start": 3.7,
+   "end": 45.45,
+   "items": [
+    {
+     "type": "text",
+     "text": "10th ke baad... 🎓",
+     "font": "head",
+     "x": 960,
+     "y": 150,
+     "size": 70,
+     "t": 3.83,
+     "dur": 0.8
+    },
+    {
+     "type": "text",
+     "text": "Stream **choose** karne ka option milta hai",
+     "x": 960,
+     "y": 240,
+     "size": 54,
+     "t": 5.65,
+     "dur": 1.6,
+     "out": 13.2
+    },
+    {
+     "type": "text",
+     "text": "Career kis **field** mein banana hai? 🤔",
+     "x": 960,
+     "y": 240,
+     "size": 54,
+     "t": 13.53,
+     "dur": 1.6
+    },
+    {
+     "type": "card",
+     "title": "Science",
+     "sub": "PCM / PCB",
+     "icon": "🔬",
+     "color": "blue",
+     "x": 175,
+     "y": 300,
+     "w": 500,
+     "h": 560,
+     "t": 16.47,
+     "tilt": -1,
+     "hl": [
+      [
+       16.47,
+       23.4
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Doctor 🩺",
+       "t": 17.09
+      },
+      {
+       "text": "Engineer",
+       "t": 17.75
+      },
+      {
+       "text": "Scientist 🧪",
+       "t": 19.13
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Arts",
+     "sub": "Humanities",
+     "icon": "📜",
+     "color": "purple",
+     "x": 710,
+     "y": 300,
+     "w": 500,
+     "h": 560,
+     "t": 23.67,
+     "tilt": 0.8,
+     "hl": [
+      [
+       23.67,
+       31.3
+      ]
+     ],
+     "lines": [
+      {
+       "text": "IAS 🏛️",
+       "t": 24.33
+      },
+      {
+       "text": "IPS",
+       "t": 24.95
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Commerce",
+     "sub": "Accounts, B.St, Eco",
+     "icon": "💼",
+     "color": "green",
+     "x": 1245,
+     "y": 300,
+     "w": 500,
+     "h": 560,
+     "t": 31.65,
+     "tilt": -0.6,
+     "hl": [
+      [
+       31.65,
+       45.2
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Business 🏪",
+       "t": 31.87
+      },
+      {
+       "text": "Bank 🏦",
+       "t": 34.67
+      },
+      {
+       "text": "Accountant",
+       "t": 37.07
+      },
+      {
+       "text": "CA 🎓",
+       "t": 38.97
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Aapne ye chuna ✓",
+     "x": 1495,
+     "y": 900,
+     "size": 40,
+     "color": "red",
+     "rot": -7,
+     "t": 43.4
+    }
+   ]
+  },
+  {
+   "id": "why-accounts",
+   "start": 45.45,
+   "end": 53.55,
+   "items": [
+    {
+     "type": "text",
+     "text": "Commerce ➜ **Accounts** 📒",
+     "font": "head",
+     "x": 960,
+     "y": 370,
+     "size": 96,
+     "t": 45.63,
+     "dur": 1.0
+    },
+    {
+     "type": "text",
+     "text": "isi stream ki wajah se ye subject mila",
+     "x": 960,
+     "y": 510,
+     "size": 56,
+     "color": "#444",
+     "t": 46.85,
+     "dur": 1.8
+    },
+    {
+     "type": "text",
+     "text": "Ek interesting baat bataun? 🤫",
+     "x": 960,
+     "y": 700,
+     "size": 74,
+     "color": "orange",
+     "t": 50.23,
+     "dur": 1.3
+    }
+   ]
+  },
+  {
+   "id": "already-know",
+   "start": 53.55,
+   "end": 77.75,
+   "items": [
+    {
+     "type": "text",
+     "text": "Accounts aap **pehli baar** nahi padh rahe! 😮",
+     "font": "hand",
+     "x": 960,
+     "y": 160,
+     "size": 64,
+     "t": 53.73,
+     "dur": 2.4
+    },
+    {
+     "type": "card",
+     "title": "Bachpan",
+     "sub": "",
+     "icon": "🧒",
+     "color": "blue",
+     "x": 220,
+     "y": 270,
+     "w": 460,
+     "h": 440,
+     "t": 59.59,
+     "tilt": -1.2,
+     "lines": [
+      {
+       "text": "Padhai shuru bhi nahi hui thi",
+       "t": 60.95
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Subjects",
+     "sub": "",
+     "icon": "📚",
+     "color": "purple",
+     "x": 730,
+     "y": 270,
+     "w": 460,
+     "h": 440,
+     "t": 62.87,
+     "tilt": 0.8,
+     "lines": [
+      {
+       "text": "Wo bhi start nahi hue the",
+       "t": 64.41
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Phir bhi...",
+     "sub": "",
+     "icon": "💡",
+     "color": "orange",
+     "x": 1240,
+     "y": 270,
+     "w": 460,
+     "h": 440,
+     "t": 65.93,
+     "tilt": -0.5,
+     "hl": [
+      [
+       65.93,
+       77.5
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Accounts **use** kar rahe the!",
+       "t": 69.69
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Iska concept life mein **anjaane mein** aa jaata hai ✨",
+     "x": 960,
+     "y": 790,
+     "size": 54,
+     "t": 72.31,
+     "dur": 2.2,
+     "hl": [
+      [
+       75.37,
+       77.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toffee",
+   "start": 77.75,
+   "end": 95.85,
+   "items": [
+    {
+     "type": "text",
+     "text": "Jaise... ek Toffee 🍬",
+     "font": "head",
+     "x": 960,
+     "y": 155,
+     "size": 72,
+     "t": 77.91
+    },
+    {
+     "type": "emoji",
+     "text": "🧒",
+     "x": 420,
+     "y": 430,
+     "size": 190,
+     "t": 78.57
+    },
+    {
+     "type": "text",
+     "text": "Baccha",
+     "x": 420,
+     "y": 600,
+     "size": 52,
+     "t": 78.57
+    },
+    {
+     "type": "emoji",
+     "text": "🏪",
+     "x": 1500,
+     "y": 430,
+     "size": 190,
+     "t": 82.95
+    },
+    {
+     "type": "text",
+     "text": "Uncle",
+     "x": 1500,
+     "y": 600,
+     "size": 52,
+     "t": 82.95
+    },
+    {
+     "type": "text",
+     "text": "🪙 Paise ➜",
+     "x": 960,
+     "y": 370,
+     "size": 72,
+     "color": "green",
+     "t": 83.89,
+     "dur": 0.6
+    },
+    {
+     "type": "text",
+     "text": "⬅ Toffee 🍬",
+     "x": 960,
+     "y": 500,
+     "size": 72,
+     "color": "orange",
+     "t": 85.25,
+     "dur": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "Pehle paise, phir toffee!",
+     "x": 960,
+     "y": 730,
+     "size": 46,
+     "color": "purple",
+     "rot": -4,
+     "t": 86.0,
+     "out": 88.2
+    },
+    {
+     "type": "text",
+     "text": "Usne **money ki importance** samajh li 💰",
+     "x": 960,
+     "y": 740,
+     "size": 60,
+     "t": 88.41,
+     "dur": 1.8,
+     "hl": [
+      [
+       89.85,
+       95.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "definition",
+   "start": 95.85,
+   "end": 110.45,
+   "items": [
+    {
+     "type": "text",
+     "text": "Toh Accounts kya hai? 📒",
+     "font": "head",
+     "x": 960,
+     "y": 165,
+     "size": 76,
+     "t": 96.03
+    },
+    {
+     "type": "text",
+     "text": "Wo subject jo **money** ke around ghoomta hai",
+     "x": 960,
+     "y": 300,
+     "size": 58,
+     "t": 97.09,
+     "dur": 2.2
+    },
+    {
+     "type": "emoji",
+     "text": "💰",
+     "x": 960,
+     "y": 480,
+     "size": 160,
+     "t": 98.51
+    },
+    {
+     "type": "text",
+     "text": "Jis transaction mein **money** ➜ wo **Accounts** ✅",
+     "font": "head",
+     "x": 960,
+     "y": 700,
+     "size": 62,
+     "t": 101.63,
+     "dur": 2.6,
+     "hl": [
+      [
+       104.99,
+       110.3
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Subscribe karo 🔔 agle lesson ke liye",
+     "x": 960,
+     "y": 860,
+     "size": 46,
+     "color": "#666",
+     "t": 106.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 1.07,
+   "e": 3.4,
+   "text": "Hello bacchon, kaise ho aap?"
+  },
+  {
+   "s": 3.83,
+   "e": 8.0,
+   "text": "10th class ke baad aapko **stream choose** karne ke options milte hain,"
+  },
+  {
+   "s": 8.37,
+   "e": 13.2,
+   "text": "taaki aap aage apne future ki direction choose kar sakein aur decide kar sakein"
+  },
+  {
+   "s": 13.53,
+   "e": 16.2,
+   "text": "ki aapko apna career kis field mein banana hai."
+  },
+  {
+   "s": 16.47,
+   "e": 23.5,
+   "text": "Agar aap doctor, engineer ya scientist banna chahte hain, toh students **Science** stream choose karte hain,"
+  },
+  {
+   "s": 23.67,
+   "e": 31.3,
+   "text": "aur agar IAS, IPS banna chahte hain, toh generally students **Arts** stream ya **Humanities** choose karte hain."
+  },
+  {
+   "s": 31.65,
+   "e": 36.6,
+   "text": "Jo business mein, commercial organization mein, bank mein kaam karna chahte hain,"
+  },
+  {
+   "s": 37.07,
+   "e": 40.4,
+   "text": "accountant banna chahte hain, ya CA banna chahte hain,"
+  },
+  {
+   "s": 40.69,
+   "e": 45.2,
+   "text": "aise students **Commerce** stream lete hain, jo ki aap le chuke ho."
+  },
+  {
+   "s": 45.63,
+   "e": 49.8,
+   "text": "Is stream ke kaaran aapko ye **Accounts** subject padhne ko mila hai."
+  },
+  {
+   "s": 50.23,
+   "e": 52.4,
+   "text": "Aapko ek interesting baat bataun?"
+  },
+  {
+   "s": 53.73,
+   "e": 57.4,
+   "text": "Aap Accounts subject **pehli baar** nahi padh rahe hain."
+  },
+  {
+   "s": 57.49,
+   "e": 62.8,
+   "text": "Ye subject toh aap apni life mein, jab aapne padhna bhi shuru nahi kiya tha,"
+  },
+  {
+   "s": 62.87,
+   "e": 65.6,
+   "text": "ya aur subject padhne bhi start nahi kiye the,"
+  },
+  {
+   "s": 65.93,
+   "e": 71.1,
+   "text": "anjaane mein ye subject pehle se aap **use** karte aa rahe hain,"
+  },
+  {
+   "s": 71.47,
+   "e": 77.5,
+   "text": "kyunki iska theme ya concept aapki life mein **anjaane mein** hi aa jaata hai."
+  },
+  {
+   "s": 77.91,
+   "e": 81.3,
+   "text": "Jaise ek baccha agar **toffee** khareedna chahta hai,"
+  },
+  {
+   "s": 81.55,
+   "e": 86.3,
+   "text": "toh use pata hai ki jab tak main uncle ko **paise** nahi doonga, toh mujhe toffee nahi milegi."
+  },
+  {
+   "s": 86.81,
+   "e": 90.9,
+   "text": "Toh woh samajh gaya hai ki is **money** ki kya importance hai,"
+  },
+  {
+   "s": 91.13,
+   "e": 95.3,
+   "text": "ya is **coin** ki kya importance hai, jisse mujhe toffee khaane ko milegi."
+  },
+  {
+   "s": 96.03,
+   "e": 100.6,
+   "text": "Toh **Accounts** ek aisa subject hai jo **money** ke around ghoomta hai."
+  },
+  {
+   "s": 101.63,
+   "e": 106.4,
+   "text": "Jis bhi **transaction** mein **money** involve hoti hai, woh **Accounts** hai."
+  }
+ ]
+}

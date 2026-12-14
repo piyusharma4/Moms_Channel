@@ -18,7 +18,7 @@
   // chrome: brand, topic chip, progress bar, captions
   const brand = el('div', null, S.brand || ''); brand.id = 'brand';
   const chip = el('div', null, S.topic || ''); chip.id = 'chip'; if (!S.topic) chip.style.display = 'none';
-  const bar = el('div'); bar.id = 'prog';
+  const bar = el('div'); bar.id = 'prog'; if (S.hideProgress) bar.style.display = 'none';
   const cap = el('div'); cap.id = 'caption';
 
   // split captions into short chunks (<= maxWords) with time proportional to characters
