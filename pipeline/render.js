@@ -1,5 +1,6 @@
 // Step 3: render scenes.json + voice audio into an MP4.
-// Usage: node pipeline/render.js <scenes.json> <audio> <out.mp4> [--fps 30] [--workers 3] [--preview 12.5,50,91]
+// Usage: node pipeline/render.js <scenes.json> <audio> <out.mp4> [--fps 30] [--workers 3] [--preview 12.5,50,91] [--no-clean]
+//   --no-clean: audio was already cleaned by clean_audio.py; just encode it.
 //   --preview takes still PNGs at the given seconds instead of a full render (fast layout check).
 const { chromium } = require('playwright');
 const { spawn, execFileSync } = require('child_process');
@@ -9,6 +10,7 @@ const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf('--' + k); return i >= 0 ? args[i + 1] : d; };
 const [scenesPath, audioPath, outPath] = args;
 const FPS = +opt('fps', 30), WORKERS = +opt('workers', 3), PREVIEW = opt('preview');
+const NO_CLEAN = args.includes('--no-clean'); // audio already processed by clean_audio.py
 const S = JSON.parse(fs.readFileSync(scenesPath, 'utf8'));
 const W = S.width || 1920, H = S.height || 1080;
 const stageUrl = 'file://' + path.join(__dirname, 'engine', 'stage.html');
@@ -55,10 +57,10 @@ async function renderRange(browser, f0, f1, file) {
   await Promise.all(parts.map((f, i) => renderRange(browser, i * per, Math.min(total, (i + 1) * per), f)));
   await browser.close();
   fs.writeFileSync(path.join(tmp, 'list.txt'), parts.map(p => `file '${p}'`).join('\n'));
-  // voice clean-up: rumble cut, gentle denoise, loudness to YouTube's -14 LUFS
+  // quick voice clean-up for raw audio (use clean_audio.py + --no-clean for real recordings)
   execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'list.txt'), '-i', audioPath,
     '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
-    '-af', 'highpass=f=70,afftdn=nf=-28,loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
+    ...(NO_CLEAN ? [] : ['-af', 'highpass=f=70,afftdn=nf=-28,loudnorm=I=-14:TP=-1.5:LRA=11']), '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
     '-shortest', '-movflags', '+faststart', outPath], { stdio: 'inherit' });
   fs.rmSync(tmp, { recursive: true });
   console.log(`done: ${outPath} in ${((Date.now() - t0) / 1000).toFixed(0)}s`);

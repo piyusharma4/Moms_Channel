@@ -44,7 +44,7 @@
    "items": [
     {
      "type": "text",
-     "text": "10th ke baad... 🎓",
+     "text": "Class 11 se... 🎓",
      "font": "head",
      "x": 960,
      "y": 150,
@@ -80,7 +80,7 @@
      "x": 175,
      "y": 300,
      "w": 500,
-     "h": 560,
+     "h": 610,
      "t": 16.47,
      "tilt": -1,
      "hl": [
@@ -113,7 +113,7 @@
      "x": 710,
      "y": 300,
      "w": 500,
-     "h": 560,
+     "h": 610,
      "t": 23.67,
      "tilt": 0.8,
      "hl": [
@@ -142,7 +142,7 @@
      "x": 1245,
      "y": 300,
      "w": 500,
-     "h": 560,
+     "h": 610,
      "t": 31.65,
      "tilt": -0.6,
      "hl": [
@@ -173,11 +173,11 @@
     {
      "type": "stamp",
      "text": "Aapne ye chuna ✓",
-     "x": 1495,
-     "y": 900,
+     "x": 1650,
+     "y": 300,
      "size": 40,
      "color": "red",
-     "rot": -7,
+     "rot": 6,
      "t": 43.4
     }
    ]
@@ -476,7 +476,7 @@
   {
    "s": 3.83,
    "e": 8.0,
-   "text": "10th class ke baad aapko **stream choose** karne ke options milte hain,"
+   "text": "11th class se aapko **stream choose** karne ka option milta hai,"
   },
   {
    "s": 8.37,
@@ -496,7 +496,7 @@
   {
    "s": 23.67,
    "e": 31.3,
-   "text": "aur agar IAS, IPS banna chahte hain, toh generally students **Arts** stream ya **Humanities** choose karte hain."
+   "text": "aur agar IAS, IPS banna chahte hain, toh generally students **Arts** stream yaani **Humanities** choose karte hain."
   },
   {
    "s": 31.65,
@@ -511,7 +511,7 @@
   {
    "s": 40.69,
    "e": 45.2,
-   "text": "aise students **Commerce** stream lete hain, jo ki aap le chuke ho."
+   "text": "aise students **Commerce** stream lete hain, jo ki aap le chuki ho."
   },
   {
    "s": 45.63,
@@ -526,7 +526,7 @@
   {
    "s": 53.73,
    "e": 57.4,
-   "text": "Aap Accounts subject **pehli baar** nahi padh rahe hain."
+   "text": "Aap ye Accounts ka subject **pehli baar** nahi padh rahe hain."
   },
   {
    "s": 57.49,

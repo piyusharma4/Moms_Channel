@@ -1,0 +1,12 @@
+[   1.1-  16.1] Hello बच्चों कैसे हुआ आप? 11 class से आपको stream चूज़ करने का option मिलते हैं ताकि आप आगे अपने future का direction चूज़ कर सकें और decide कर सकें कि आपको अपना career किस field में बनाना है।
+[  16.1-  31.2] अगर आप doctor, engineer या scientist बनना चाहते हैं तो student science stream चूज़ करते हैं और अगर IS, IPS बनना चाहते हैं तो generally student art stream यानि humanities चूज़ करते हैं।
+[  31.2-  45.1] जो business में, commercial organization में, bank में काम करना चाहते हैं, accountant बनना चाहते हैं या CA बनना चाहते हैं ऐसे student commerce stream लेते हैं जो कि आप ले चुकी हो।
+[  45.1-  49.8] इस stream के कारणी आपको ये account subject पढ़ने को मिला है।
+[  49.8-  57.5] आपको एक interesting बात बताऊं कि आपने ये account का subject पहली बार नहीं पढ़ रहे हैं।
+[  57.5-  71.1] ये subject तो आप अपने life में जब आपने पढ़ना भी शुरू नहीं कर रहा था या और subject पढ़ने भी start नहीं कर रहे थे अनजाने में ये subject पहले से आप use करते आ रहे हैं।
+[  71.1-  77.7] क्योंकि इसका theme या concept आपके life में अनजाने में ही आ जाते हैं।
+[  77.7-  86.4] जैसे एक बच्चा अगर टॉफी खरीदना चाहता है तो उसे पता है कि जब तक मैं अंकल को पैसे नहीं दूँगा तो मुझे टॉफी नहीं मिलेगी।
+[  86.4-  95.7] तो वो समझ गया है कि इस money की क्या importance है या इस coin की क्या importance है जिससे मुझे टॉफी खाने को मिलेगी।
+[  95.7- 106.0] तो accounts एक ऐसा subject है जो money के around घूमता है। जिस भी transaction में money involved होती है वो accounts है।
+
+[exited with code 0]

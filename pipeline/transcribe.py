@@ -15,7 +15,7 @@ from faster_whisper import WhisperModel
 
 ap = argparse.ArgumentParser()
 ap.add_argument("audio"); ap.add_argument("out")
-ap.add_argument("--model", default="medium")
+ap.add_argument("--model", default="large-v3")  # much better than medium on Hinglish; ~10 min per 2 min audio on CPU
 ap.add_argument("--lang", default="hi")
 ap.add_argument("--prompt", default="Class 11-12 commerce class in Hinglish: Accountancy, Business Studies, Economics.")
 a = ap.parse_args()

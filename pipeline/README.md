@@ -4,7 +4,8 @@ Mom records a voice note. This pipeline turns it into a 1080p animated "teacher'
 Hinglish captions, plus a subtitle file for YouTube.
 
 ```
-voice note (.m4a/.mp3/.ogg)
+voice note (.m4a/.mp3/.ogg/.mpeg)
+   │  0. clean_audio.py     EQ for clarity, gentle denoise, compression, -14 LUFS (pace untouched)
    │  1. transcribe.py      faster-whisper (local, free) → word timings
    ▼
 transcript.json
@@ -32,15 +33,19 @@ pip install faster-whisper
 Per video:
 
 ```bash
-python pipeline/transcribe.py episodes/<slug>/voice.m4a episodes/<slug>/transcript.json
+python pipeline/clean_audio.py episodes/<slug>/raw_voice.mpeg episodes/<slug>/voice_clean.wav
 ```
 
 ```bash
-node pipeline/render.js episodes/<slug>/scenes.json episodes/<slug>/voice.m4a /tmp/check.mp4 --preview 5,30,60
+python pipeline/transcribe.py episodes/<slug>/voice_clean.wav episodes/<slug>/transcript.json
 ```
 
 ```bash
-node pipeline/render.js episodes/<slug>/scenes.json episodes/<slug>/voice.m4a episodes/<slug>/video.mp4 --workers 4
+node pipeline/render.js episodes/<slug>/scenes.json episodes/<slug>/voice_clean.wav /tmp/check.mp4 --preview 5,30,60
+```
+
+```bash
+node pipeline/render.js episodes/<slug>/scenes.json episodes/<slug>/voice_clean.wav episodes/<slug>/video.mp4 --workers 4 --no-clean
 ```
 
 ```bash
@@ -76,6 +81,7 @@ as subjects need them.
 
 ## Notes
 
+- Use `large-v3` (the default). On Mom's first recording, `medium` turned "11 class se" into "ये लैंद क्लाज से"; `large-v3` got almost every word right.
 - Whisper writes Hindi in Devanagari and sometimes invents English (see `samples/golden-rules/transcript.json`,
   line "from he is taking"). That is fine: we use it for timing only, and Claude rewrites the words.
   Once real recordings arrive, try Sarvam Saaras or ElevenLabs Scribe on the same clip and keep the better one.

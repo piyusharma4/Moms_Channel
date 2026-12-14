@@ -11,13 +11,13 @@ Accounts Aap Bachpan Se Kar Rahe Ho! 🍬 | Introduction to Accountancy | Class 
 
 **Description:**
 ```
-10th ke baad Commerce stream li hai? Toh ye video aapke liye hai 😊
+Class 11 mein Commerce stream li hai? Toh ye video aapke liye hai 😊
 Accounts aap pehli baar nahi padh rahe: ek chhote se toffee wale example se samjhiye ki
 Accountancy asal mein hai kya, aur kyun ye subject "money" ke around ghoomta hai.
 
 ⏱️ Chapters
 00:00 Hello bacchon!
-00:03 10th ke baad stream kaise choose hoti hai: Science, Arts, Commerce
+00:03 Class 11 mein stream kaise choose hoti hai: Science, Arts, Commerce
 00:45 Commerce ➜ Accounts
 00:53 Accounts aap pehli baar nahi padh rahe
 01:17 Toffee wala example 🍬
