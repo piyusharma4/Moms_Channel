@@ -92,7 +92,7 @@
         n = el('div', 'item cb'); if (it.w) n.style.width = it.w + 'px';
         const top = el('div', 'cb-top'); top.append(el('div', 'cb-dr', 'Dr.'), el('div', 'cb-title', it.title || 'Cash Book'), el('div', 'cb-cr', 'Cr.')); n.appendChild(top);
         const head = el('div', 'cb-row cb-head');
-        ['Date', 'Receipts', 'L.F.', 'Amount (₹)', '', 'Date', 'Payments', 'L.F.', 'Amount (₹)'].forEach((h, i) => head.appendChild(el('div', i === 4 ? 'cb-mid' : null, h)));
+        parts.head = (it.head || ['Date', 'Receipts', 'L.F.', 'Amount (₹)', '', 'Date', 'Payments', 'L.F.', 'Amount (₹)']).map((h, i) => { const d = el('div', i === 4 ? 'cb-mid' : null, h); head.appendChild(d); return d; });
         n.appendChild(head);
         const cr = (it.cr || []).slice(); if (it.bal) cr.push(Object.assign({ bal: true }, it.bal));
         const N = Math.max(it.rows || 0, (it.dr || []).length, cr.length);
@@ -125,7 +125,7 @@
       }
       case 'sum': {
         n = el('div', 'item sum'); if (it.title) n.appendChild(el('div', 'stitle', fmt(it.title)));
-        parts.vals = it.items.map((x, i) => { const r = el('div', 'srow', (i ? '<span class="op">+</span>' : '<span class="op"></span>') + x.v); n.appendChild(r); return { r, t: x.t }; });
+        parts.vals = it.items.map((x, i) => { const r = el('div', 'srow', '<span class="op">' + (x.op ?? (i ? '+' : '')) + '</span>' + x.v); n.appendChild(r); return { r, t: x.t }; });
         parts.line = el('div', 'sline'); n.appendChild(parts.line);
         parts.total = el('div', 'srow stot', '<span class="op">=</span>' + it.total.v); n.appendChild(parts.total);
         break;
@@ -180,6 +180,8 @@
           cs.forEach(c => c.style.background = flash > 0.01 ? `rgba(255,224,0,${0.55 * flash})` : '');
         });
         if (parts.tot) { const tp = prog(t, it.totals.t, 0.5); parts.tot.style.opacity = tp; }
+        if (it.headT) parts.head.forEach((d, i) => { if (i === 4) return; const ht = it.headT[i < 4 ? i : i - 1]; const hp = prog(t, ht, 0.35);
+          d.style.color = `rgba(255,255,255,${hp})`; d.style.filter = t >= ht && t < ht + 1.5 ? `brightness(${1 + 0.5 * (1 - prog(t, ht + 0.4, 1.1))})` : ''; });
         break;
       }
       case 'txns': {

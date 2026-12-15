@@ -80,8 +80,13 @@ os.makedirs(out_dir, exist_ok=True)
 tmp = os.path.join(out_dir, "_splice.wav")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", tmp], input=out.tobytes(), check=True)
 dst = os.path.join(out_dir, "voice_edit.wav")
-af = ["-af", f"rubberband=tempo={tempo}:pitchq=quality:formant=preserved"] if abs(tempo - 1) > 1e-3 else []
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp] + af + ["-c:a", "pcm_s16le", dst], check=True)
+pre = f"rubberband=tempo={tempo}:pitchq=quality:formant=preserved," if abs(tempo - 1) > 1e-3 else ""
+# cuts and tempo change the measured loudness a little: bring it back to -14 LUFS (gain + peak limiter)
+r = subprocess.run(["ffmpeg", "-hide_banner", "-i", tmp, "-af", pre + "ebur128", "-f", "null", "-"],
+                   capture_output=True, text=True, check=True)
+I = float(r.stderr.split("Integrated loudness:")[1].split("I:")[1].split("LUFS")[0])
+lim = f"volume={-14.0 - I:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false"
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", pre + lim, "-c:a", "pcm_s16le", dst], check=True)
 os.remove(tmp)
 
 # --- remap transcript

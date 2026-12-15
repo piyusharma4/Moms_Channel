@@ -1,0 +1,58 @@
+{
+ "cuts": [
+  [
+   125.42,
+   130.96,
+   "slip: 'Right side... Left side' - keep the clean restatement"
+  ],
+  [
+   174.76,
+   176.07,
+   "misspoke year '2027' (book: 2007, shown on screen)"
+  ],
+  [
+   212.47,
+   214.29,
+   "repeat: 'To Capital, To Capital Account'"
+  ],
+  [
+   234.45,
+   237.2,
+   "repeat: 'April 3, 3rd April'"
+  ],
+  [
+   276.0,
+   278.12,
+   "misread name 'Mohanlal' (book: Manohar Lal, said correctly later)"
+  ],
+  [
+   297.8,
+   300.62,
+   "slip: 'Paid into Cash, into Bank'"
+  ],
+  [
+   328.8,
+   331.14,
+   "misread name 'Hari Mohan' (book: Hari Krishan)"
+  ],
+  [
+   336.57,
+   341.35,
+   "misread 'By Hari Mohan, 250' (book: Hari Krishan 215, shown on screen)"
+  ],
+  [
+   412.0,
+   413.83,
+   "filler 'Then, Again,'"
+  ],
+  [
+   465.97,
+   470.28,
+   "'Credit Down... 2021 aaya' (c/d = carried down, 2,012 shown on screen)"
+  ]
+ ],
+ "max_pause": 0.4,
+ "min_pause": 0.55,
+ "tempo": 1.05,
+ "silence_below": -24
+}

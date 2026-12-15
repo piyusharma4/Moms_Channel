@@ -10,7 +10,7 @@ Chain (tuned on Mom's first WhatsApp recording: very low noise, muddy low-mids, 
   acompressor 2.5:1     even out loud / soft words, like a radio voice
   agate (soft)          then pull the faint room hum down in pauses only (after compression lifted it)
   lowpass 13 kHz        drop mp3 artefacts above the useful range
-  loudnorm (2-pass)     -14 LUFS, -1.5 dBTP: YouTube's playback level
+  gain + limiter        -14 LUFS, peaks <= -1.5 dBFS: YouTube's playback level
 
 Timing is untouched (no tempo change, no pause removal) except an optional trim of the
 leading silence, so word timings from the transcript stay valid if you transcribe the output.
@@ -65,8 +65,9 @@ def run(args):
 # pass 1: measure loudness after the chain
 r = run(["-af", chain + ",loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"])
 m = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
-# pass 2: apply with measured values (linear normalisation, no pumping)
-ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
-      f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
-run(["-af", chain + "," + ln, "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", a.out])
+# pass 2: one fixed gain to -14 LUFS, then a peak limiter at -1.5 dBFS. (loudnorm's linear mode silently
+# gives up and stops short when the peaks are too high: ep02 came out at -18.9 LUFS that way.)
+gain = -14.0 - float(m['input_i'])
+run(["-af", chain + f",volume={gain:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false",
+     "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", a.out])
 print(f"cleaned -> {a.out}  (input {m['input_i']} LUFS before normalisation)")

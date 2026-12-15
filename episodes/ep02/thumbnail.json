@@ -1,0 +1,16 @@
+{
+ "brand": "Ma'am ki Class ✏️",
+ "captions": [],
+ "duration": 10,
+ "hideProgress": true,
+ "scenes": [
+  {"id": "thumb", "start": 0, "end": 99, "items": [
+   {"type": "text", "text": "CASH BOOK", "font": "head", "x": 720, "y": 260, "size": 210, "color": "blue", "t": 0, "write": false},
+   {"type": "text", "text": "1 question mein", "x": 720, "y": 480, "size": 116, "t": 0, "write": false},
+   {"type": "text", "text": "poora clear! ✅", "x": 720, "y": 640, "size": 116, "color": "red", "t": 0, "write": false, "hl": [[0, 99]]},
+   {"type": "stamp", "text": "Cash aaya ➜ Dr. | Cash gaya ➜ Cr.", "x": 720, "y": 850, "size": 54, "color": "purple", "rot": -3, "t": 0},
+   {"type": "emoji", "text": "📒", "x": 1620, "y": 400, "size": 330, "t": 0},
+   {"type": "stamp", "text": "Class 11 • Q.1 Solved", "x": 1600, "y": 800, "size": 52, "color": "green", "rot": -8, "t": 0}
+  ]}
+ ]
+}

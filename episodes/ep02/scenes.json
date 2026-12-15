@@ -1,0 +1,1653 @@
+{
+ "brand": "Ma'am ki Class ✏️",
+ "topic": "Class 11 • Accountancy • Simple Cash Book",
+ "captionWords": 8,
+ "duration": 428.24,
+ "scenes": [
+  {
+   "id": "intro",
+   "start": 0,
+   "end": 22.06,
+   "items": [
+    {
+     "type": "text",
+     "text": "Aaj ka chapter 📖",
+     "x": 960,
+     "y": 210,
+     "size": 58,
+     "color": "#555",
+     "t": 0.68
+    },
+    {
+     "type": "text",
+     "text": "**Cash Book**",
+     "font": "head",
+     "x": 960,
+     "y": 360,
+     "size": 140,
+     "t": 4.87,
+     "dur": 0.9
+    },
+    {
+     "type": "emoji",
+     "text": "📒",
+     "x": 960,
+     "y": 610,
+     "size": 170,
+     "t": 5.35,
+     "out": 6.87
+    },
+    {
+     "type": "text",
+     "text": "Journal Entries 📝 ➜ sabse zyada kiski?",
+     "x": 960,
+     "y": 560,
+     "size": 62,
+     "color": "#444",
+     "t": 6.97,
+     "out": 14.97
+    },
+    {
+     "type": "text",
+     "text": "**Cash** ki! 💵",
+     "x": 960,
+     "y": 700,
+     "size": 84,
+     "t": 12.97,
+     "out": 14.97
+    },
+    {
+     "type": "text",
+     "text": "Saari Cash entries ➜ ek alag **Book** mein",
+     "x": 960,
+     "y": 600,
+     "size": 66,
+     "t": 15.16
+    },
+    {
+     "type": "stamp",
+     "text": "= Cash Book",
+     "x": 960,
+     "y": 780,
+     "size": 50,
+     "color": "green",
+     "rot": -4,
+     "t": 20.97
+    }
+   ]
+  },
+  {
+   "id": "types",
+   "start": 22.06,
+   "end": 31.3,
+   "items": [
+    {
+     "type": "text",
+     "text": "Cash Book ke **2** types",
+     "font": "head",
+     "x": 960,
+     "y": 185,
+     "size": 78,
+     "t": 22.2
+    },
+    {
+     "type": "card",
+     "title": "Simple",
+     "sub": "sirf Cash column",
+     "icon": "💵",
+     "color": "blue",
+     "x": 230,
+     "y": 290,
+     "w": 680,
+     "h": 450,
+     "t": 24.2,
+     "tilt": -1,
+     "hl": [
+      [
+       28.11,
+       31.3
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Cash ka hisaab",
+       "t": 24.78
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Double Column",
+     "sub": "Cash + Bank columns",
+     "icon": "🏦",
+     "color": "purple",
+     "x": 1010,
+     "y": 290,
+     "w": 680,
+     "h": 450,
+     "t": 25.44,
+     "tilt": 0.8,
+     "lines": [
+      {
+       "text": "Cash + Bank dono",
+       "t": 26.87
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Aaj yeh ✅",
+     "x": 570,
+     "y": 800,
+     "size": 46,
+     "color": "green",
+     "rot": -5,
+     "t": 29.63
+    }
+   ]
+  },
+  {
+   "id": "vs",
+   "start": 31.3,
+   "end": 48.49,
+   "items": [
+    {
+     "type": "text",
+     "text": "Cash Account 🆚 Cash Book",
+     "font": "head",
+     "x": 960,
+     "y": 185,
+     "size": 74,
+     "t": 31.44
+    },
+    {
+     "type": "table",
+     "x": 250,
+     "y": 300,
+     "t": 31.82,
+     "cols": [
+      "",
+      "Cash Account",
+      "Cash Book"
+     ],
+     "colW": [
+      360,
+      520,
+      540
+     ],
+     "rows": [
+      [
+       [
+        "Hisaab kiska?",
+        34.59
+       ],
+       [
+        "Cash 💵",
+        35.06
+       ],
+       [
+        "Cash 💵",
+        35.35
+       ]
+      ],
+      [
+       [
+        "Transactions",
+        36.01
+       ],
+       [
+        "kam 🤏",
+        37.54,
+        "orange"
+       ],
+       [
+        "bahut saari 📚",
+        38.87,
+        "blue"
+       ]
+      ],
+      [
+       [
+        "Kahan?",
+        42.01
+       ],
+       [
+        "Ledger ka ek account",
+        42.59
+       ],
+       [
+        "Poora alag register 📒",
+        43.63,
+        "green"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Dono ek hi cheez 🤝",
+     "x": 1330,
+     "y": 760,
+     "size": 40,
+     "color": "purple",
+     "rot": 4,
+     "t": 34.68
+    }
+   ]
+  },
+  {
+   "id": "only-cash",
+   "start": 48.49,
+   "end": 57.41,
+   "items": [
+    {
+     "type": "text",
+     "text": "Cash Book mein kya likhein?",
+     "font": "head",
+     "x": 960,
+     "y": 185,
+     "size": 74,
+     "t": 48.68
+    },
+    {
+     "type": "card",
+     "title": "Cash transactions",
+     "sub": "paisa haath mein aaya/gaya",
+     "icon": "✅",
+     "color": "green",
+     "x": 230,
+     "y": 290,
+     "w": 680,
+     "h": 450,
+     "t": 51.84,
+     "tilt": -1,
+     "hl": [
+      [
+       51.84,
+       53.84
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Cash se kharida/becha",
+       "t": 52.5
+      },
+      {
+       "text": "Cash diya / liya",
+       "t": 53.08
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Credit (udhaar)",
+     "sub": "abhi paisa nahi hila",
+     "icon": "❌",
+     "color": "red",
+     "x": 1010,
+     "y": 290,
+     "w": 680,
+     "h": 450,
+     "t": 53.93,
+     "tilt": 0.8,
+     "hl": [
+      [
+       53.93,
+       57.36
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Udhaar kharida/becha",
+       "t": 54.89
+      },
+      {
+       "text": "Cash Book mein NAHI",
+       "t": 56.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "start": 57.41,
+   "end": 101.15,
+   "items": [
+    {
+     "type": "text",
+     "text": "Pehle ye samjho 👇",
+     "x": 960,
+     "y": 200,
+     "size": 60,
+     "color": "#555",
+     "t": 57.65,
+     "out": 64.89
+    },
+    {
+     "type": "text",
+     "text": "Cash kya hai? 🤔",
+     "font": "head",
+     "x": 960,
+     "y": 420,
+     "size": 90,
+     "t": 63.93,
+     "out": 66.79
+    },
+    {
+     "type": "text",
+     "text": "Cash = hamara **Asset** 💰",
+     "font": "head",
+     "x": 960,
+     "y": 200,
+     "size": 84,
+     "t": 65.17
+    },
+    {
+     "type": "rule",
+     "label": "Cash 💰",
+     "color": "blue",
+     "x": 139,
+     "y": 330,
+     "t": 67.46,
+     "hl": [
+      [
+       74.31,
+       81.17
+      ],
+      [
+       86.48,
+       101.05
+      ]
+     ],
+     "dr": "<b>Increase ⬆️ ➜ Debit</b>",
+     "drT": 75.08,
+     "drGloss": "Cash **aaya** business mein",
+     "drGlossT": 88.0,
+     "cr": "<i>Decrease ⬇️ ➜ Credit</i>",
+     "crT": 78.89,
+     "crGloss": "Cash __gaya__ business se",
+     "crGlossT": 94.77
+    },
+    {
+     "type": "stamp",
+     "text": "Cash Book ka rule",
+     "x": 960,
+     "y": 700,
+     "size": 44,
+     "color": "purple",
+     "rot": -3,
+     "t": 81.36
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 101.15,
+   "end": 110.15,
+   "items": [
+    {
+     "type": "qlist",
+     "x": 110,
+     "y": 120,
+     "w": 1700,
+     "t": 101.43,
+     "title": "Q.1  Prepare a Simple Cash Book of Mr. Ram Gopal, Delhi (April 2007)",
+     "items": [
+      {
+       "date": "Apr 1",
+       "text": "Commenced business with cash",
+       "amt": "8,000"
+      },
+      {
+       "date": "Apr 3",
+       "text": "Bought goods for cash",
+       "amt": "5,000"
+      },
+      {
+       "date": "Apr 5",
+       "text": "Sold goods for cash",
+       "amt": "100"
+      },
+      {
+       "date": "Apr 6",
+       "text": "Received from Manohar Lal",
+       "amt": "360"
+      },
+      {
+       "date": "Apr 9",
+       "text": "Paid into Bank",
+       "amt": "3,000"
+      },
+      {
+       "date": "Apr 13",
+       "text": "Paid to Hari Krishan",
+       "amt": "215"
+      },
+      {
+       "date": "Apr 16",
+       "text": "Sold goods for cash",
+       "amt": "1,500"
+      },
+      {
+       "date": "Apr 17",
+       "text": "Paid for stationery",
+       "amt": "15"
+      },
+      {
+       "date": "Apr 18",
+       "text": "Paid for office furniture",
+       "amt": "185"
+      },
+      {
+       "date": "Apr 21",
+       "text": "Received from Kailash Chand",
+       "amt": "680"
+      },
+      {
+       "date": "Apr 22",
+       "text": "Paid for advertising",
+       "amt": "90"
+      },
+      {
+       "date": "Apr 25",
+       "text": "Purchased postage stamps",
+       "amt": "8"
+      },
+      {
+       "date": "Apr 28",
+       "text": "Paid rent",
+       "amt": "100"
+      },
+      {
+       "date": "Apr 30",
+       "text": "Paid electricity charges",
+       "amt": "15"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t-shape",
+   "start": 110.15,
+   "end": 147.44,
+   "items": [
+    {
+     "type": "text",
+     "text": "**T-shape** account ✍️",
+     "font": "head",
+     "x": 960,
+     "y": 160,
+     "size": 66,
+     "t": 110.29,
+     "out": 117.44
+    },
+    {
+     "type": "text",
+     "text": "⬅️ Left = **Debit (Dr.)**",
+     "x": 520,
+     "y": 170,
+     "size": 54,
+     "t": 117.48
+    },
+    {
+     "type": "text",
+     "text": "__Credit (Cr.)__ = Right ➡️",
+     "x": 1400,
+     "y": 170,
+     "size": 54,
+     "t": 120.24
+    },
+    {
+     "type": "cashbook",
+     "x": 80,
+     "y": 245,
+     "w": 1760,
+     "t": 114.77,
+     "title": "Cash Book",
+     "rows": 10,
+     "head": [
+      "Date",
+      "Particulars",
+      "L.F.",
+      "Amount (₹)",
+      "",
+      "Date",
+      "Particulars",
+      "L.F.",
+      "Amount (₹)"
+     ],
+     "headT": [
+      127.65,
+      130.22,
+      132.29,
+      134.94,
+      139.98,
+      141.02,
+      142.83,
+      145.92
+     ],
+     "dr": [],
+     "cr": []
+    },
+    {
+     "type": "stamp",
+     "text": "L.F. = Ledger Folio",
+     "x": 1350,
+     "y": 700,
+     "size": 38,
+     "color": "orange",
+     "rot": -3,
+     "t": 132.67,
+     "out": 139.6
+    }
+   ]
+  },
+  {
+   "id": "entries",
+   "start": 147.44,
+   "end": 379.81,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 95,
+     "w": 1700,
+     "t": 153.48,
+     "items": [
+      {
+       "t": 153.58,
+       "date": "Apr 1",
+       "text": "Ram Gopal ne business shuru kiya (cash se)",
+       "amt": "8,000",
+       "verdict": "Business mein cash aaya ⬆️ ➜ Dr. side",
+       "vt": 162.34,
+       "side": "dr"
+      },
+      {
+       "t": 191.08,
+       "date": "Apr 3",
+       "text": "Goods khareede (cash se)",
+       "amt": "5,000",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side",
+       "vt": 199.36,
+       "side": "cr"
+      },
+      {
+       "t": 222.29,
+       "date": "Apr 5",
+       "text": "Goods beche (cash mein)",
+       "amt": "100",
+       "verdict": "Cash aaya ⬆️ ➜ Dr. side",
+       "vt": 229.25,
+       "side": "dr"
+      },
+      {
+       "t": 236.77,
+       "date": "Apr 6",
+       "text": "Manohar Lal se cash mila",
+       "amt": "360",
+       "verdict": "Cash aaya ⬆️ ➜ Dr. side",
+       "vt": 240.21,
+       "side": "dr"
+      },
+      {
+       "t": 256.41,
+       "date": "Apr 9",
+       "text": "Cash bank mein jama kiya",
+       "amt": "3,000",
+       "verdict": "Cash bank mein gaya ⬇️ ➜ Cr. side",
+       "vt": 266.28,
+       "side": "cr"
+      },
+      {
+       "t": 281.9,
+       "date": "Apr 13",
+       "text": "Hari Krishan ko cash diya",
+       "amt": "215",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side",
+       "vt": 285.28,
+       "side": "cr"
+      },
+      {
+       "t": 289.57,
+       "date": "Apr 16",
+       "text": "Goods beche (cash mein)",
+       "amt": "1,500",
+       "verdict": "Cash aaya ⬆️ ➜ Dr. side",
+       "vt": 296.42,
+       "side": "dr"
+      },
+      {
+       "t": 305.38,
+       "date": "Apr 17",
+       "text": "Stationery ke liye diya",
+       "amt": "15",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side",
+       "vt": 310.23,
+       "side": "cr"
+      },
+      {
+       "t": 319.26,
+       "date": "Apr 18",
+       "text": "Office furniture khareeda",
+       "amt": "185",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side",
+       "vt": 324.88,
+       "side": "cr"
+      },
+      {
+       "t": 330.99,
+       "date": "Apr 21",
+       "text": "Kailash Chand se cash mila",
+       "amt": "680",
+       "verdict": "Cash aaya ⬆️ ➜ Dr. side",
+       "vt": 335.94,
+       "side": "dr"
+      },
+      {
+       "t": 343.46,
+       "date": "Apr 22",
+       "text": "Advertisement ke liye diya",
+       "amt": "90",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side",
+       "vt": 349.86,
+       "side": "cr"
+      },
+      {
+       "t": 354.93,
+       "date": "Apr 25",
+       "text": "Postage stamps khareede",
+       "amt": "8",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side",
+       "vt": 355.79,
+       "side": "cr"
+      },
+      {
+       "t": 364.22,
+       "date": "Apr 28",
+       "text": "Rent diya",
+       "amt": "100",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side",
+       "vt": 366.98,
+       "side": "cr"
+      },
+      {
+       "t": 371.46,
+       "date": "Apr 30",
+       "text": "Electricity charges diye",
+       "amt": "15",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side",
+       "vt": 374.05,
+       "side": "cr"
+      }
+     ]
+    },
+    {
+     "type": "cashbook",
+     "x": 80,
+     "y": 245,
+     "w": 1760,
+     "t": 147.44,
+     "title": "Cash Book of Mr. Ram Gopal",
+     "rows": 10,
+     "head": [
+      "Date",
+      "Particulars",
+      "L.F.",
+      "Amount (₹)",
+      "",
+      "Date",
+      "Particulars",
+      "L.F.",
+      "Amount (₹)"
+     ],
+     "dr": [
+      {
+       "t": 185.93,
+       "date": "2007 Apr 1",
+       "part": "To Capital A/c",
+       "amt": "8,000"
+      },
+      {
+       "t": 232.77,
+       "date": "Apr 5",
+       "part": "To Sales A/c",
+       "amt": "100"
+      },
+      {
+       "t": 251.91,
+       "date": "Apr 6",
+       "part": "To Manohar Lal",
+       "amt": "360"
+      },
+      {
+       "t": 296.9,
+       "date": "Apr 16",
+       "part": "To Sales A/c",
+       "amt": "1,500"
+      },
+      {
+       "t": 338.03,
+       "date": "Apr 21",
+       "part": "To Kailash Chand",
+       "amt": "680"
+      }
+     ],
+     "cr": [
+      {
+       "t": 211.59,
+       "date": "2007 Apr 3",
+       "part": "By Purchases A/c",
+       "amt": "5,000"
+      },
+      {
+       "t": 276.57,
+       "date": "Apr 9",
+       "part": "By Bank A/c",
+       "amt": "3,000"
+      },
+      {
+       "t": 288.42,
+       "date": "Apr 13",
+       "part": "By Hari Krishan",
+       "amt": "215"
+      },
+      {
+       "t": 312.52,
+       "date": "Apr 17",
+       "part": "By Stationery A/c",
+       "amt": "15"
+      },
+      {
+       "t": 326.5,
+       "date": "Apr 18",
+       "part": "By Furniture A/c",
+       "amt": "185"
+      },
+      {
+       "t": 351.76,
+       "date": "Apr 22",
+       "part": "By Advertisement A/c",
+       "amt": "90"
+      },
+      {
+       "t": 360.03,
+       "date": "Apr 25",
+       "part": "By Postage A/c",
+       "amt": "8"
+      },
+      {
+       "t": 368.03,
+       "date": "Apr 28",
+       "part": "By Rent A/c",
+       "amt": "100"
+      },
+      {
+       "t": 375.77,
+       "date": "Apr 30",
+       "part": "By Electricity A/c",
+       "amt": "15"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Saal pehli entry mein likho: **2007** ✍️",
+     "x": 960,
+     "y": 160,
+     "size": 54,
+     "t": 147.63,
+     "out": 153.39
+    },
+    {
+     "type": "stamp",
+     "text": "Dr. side ➜ To ...   |   Cr. side ➜ By ...",
+     "x": 960,
+     "y": 640,
+     "size": 40,
+     "color": "purple",
+     "rot": -2,
+     "t": 175.77,
+     "out": 186.79
+    },
+    {
+     "type": "stamp",
+     "text": "Goods kharide ➜ Purchases  |  Goods beche ➜ Sales",
+     "x": 960,
+     "y": 700,
+     "size": 36,
+     "color": "orange",
+     "rot": -2,
+     "t": 217.53,
+     "out": 222.2
+    },
+    {
+     "type": "stamp",
+     "text": "Bank ⬆️ badha, par Cash ⬇️ ghata",
+     "x": 1300,
+     "y": 720,
+     "size": 38,
+     "color": "purple",
+     "rot": -3,
+     "t": 261.33,
+     "out": 272.57
+    }
+   ]
+  },
+  {
+   "id": "rough",
+   "start": 379.81,
+   "end": 400.12,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab **Balance** nikalenge ⚖️",
+     "font": "head",
+     "x": 960,
+     "y": 170,
+     "size": 74,
+     "t": 379.96
+    },
+    {
+     "type": "text",
+     "text": "Closing Balance ➜ month ke end mein (**30 April**)",
+     "x": 960,
+     "y": 280,
+     "size": 52,
+     "color": "#444",
+     "t": 387.03,
+     "out": 393.12
+    },
+    {
+     "type": "sum",
+     "x": 250,
+     "y": 270,
+     "t": 393.22,
+     "title": "Dr. side (Cash aaya)",
+     "items": [
+      {
+       "v": "8,000",
+       "t": 393.31
+      },
+      {
+       "v": "100",
+       "t": 393.56
+      },
+      {
+       "v": "360",
+       "t": 393.81
+      },
+      {
+       "v": "1,500",
+       "t": 394.06
+      },
+      {
+       "v": "680",
+       "t": 394.31
+      }
+     ],
+     "total": {
+      "v": "10,640",
+      "t": 394.74
+     }
+    },
+    {
+     "type": "sum",
+     "x": 720,
+     "y": 270,
+     "t": 396.36,
+     "title": "Cr. side (Cash gaya)",
+     "items": [
+      {
+       "v": "5,000",
+       "t": 396.46
+      },
+      {
+       "v": "3,000",
+       "t": 396.64
+      },
+      {
+       "v": "215",
+       "t": 396.82
+      },
+      {
+       "v": "15",
+       "t": 397.0
+      },
+      {
+       "v": "185",
+       "t": 397.18
+      },
+      {
+       "v": "90",
+       "t": 397.35999999999996
+      },
+      {
+       "v": "8",
+       "t": 397.53999999999996
+      },
+      {
+       "v": "100",
+       "t": 397.71999999999997
+      },
+      {
+       "v": "15",
+       "t": 397.9
+      }
+     ],
+     "total": {
+      "v": "8,628",
+      "t": 398.17
+     }
+    },
+    {
+     "type": "sum",
+     "x": 1230,
+     "y": 400,
+     "t": 399.03,
+     "title": "Difference = Balance",
+     "items": [
+      {
+       "v": "10,640",
+       "t": 399.12
+      },
+      {
+       "v": "8,628",
+       "t": 399.41,
+       "op": "−"
+      }
+     ],
+     "total": {
+      "v": "2,012",
+      "t": 399.79
+     }
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "start": 400.12,
+   "end": 424.44,
+   "items": [
+    {
+     "type": "cashbook",
+     "x": 80,
+     "y": 245,
+     "w": 1760,
+     "t": 400.12,
+     "title": "Cash Book of Mr. Ram Gopal",
+     "rows": 10,
+     "head": [
+      "Date",
+      "Particulars",
+      "L.F.",
+      "Amount (₹)",
+      "",
+      "Date",
+      "Particulars",
+      "L.F.",
+      "Amount (₹)"
+     ],
+     "dr": [
+      {
+       "t": 370.12,
+       "date": "2007 Apr 1",
+       "part": "To Capital A/c",
+       "amt": "8,000"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 5",
+       "part": "To Sales A/c",
+       "amt": "100"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 6",
+       "part": "To Manohar Lal",
+       "amt": "360"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 16",
+       "part": "To Sales A/c",
+       "amt": "1,500"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 21",
+       "part": "To Kailash Chand",
+       "amt": "680"
+      }
+     ],
+     "cr": [
+      {
+       "t": 370.12,
+       "date": "2007 Apr 3",
+       "part": "By Purchases A/c",
+       "amt": "5,000"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 9",
+       "part": "By Bank A/c",
+       "amt": "3,000"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 13",
+       "part": "By Hari Krishan",
+       "amt": "215"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 17",
+       "part": "By Stationery A/c",
+       "amt": "15"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 18",
+       "part": "By Furniture A/c",
+       "amt": "185"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 22",
+       "part": "By Advertisement A/c",
+       "amt": "90"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 25",
+       "part": "By Postage A/c",
+       "amt": "8"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 28",
+       "part": "By Rent A/c",
+       "amt": "100"
+      },
+      {
+       "t": 370.12,
+       "date": "Apr 30",
+       "part": "By Electricity A/c",
+       "amt": "15"
+      }
+     ],
+     "bal": {
+      "t": 400.46,
+      "date": "Apr 30",
+      "part": "By Balance c/d",
+      "amt": "2,012",
+      "hl": [
+       [
+        400.46,
+        403.27
+       ]
+      ]
+     },
+     "totals": {
+      "t": 403.29,
+      "dr": "10,640",
+      "cr": "10,640"
+     },
+     "bd": {
+      "t": 412.24,
+      "date": "May 1",
+      "part": "To Balance b/d",
+      "amt": "2,012",
+      "hl": [
+       [
+        412.24,
+        418.24
+       ]
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "Dono side ka Total **barabar** ✅",
+     "x": 960,
+     "y": 165,
+     "size": 58,
+     "t": 403.29,
+     "out": 405.48
+    },
+    {
+     "type": "text",
+     "text": "c/d = **carried down**   •   b/d = **brought down**",
+     "x": 960,
+     "y": 165,
+     "size": 52,
+     "t": 405.67,
+     "out": 418.34
+    },
+    {
+     "type": "text",
+     "text": "May ki Cash Book yahin se continue ➡️",
+     "x": 960,
+     "y": 165,
+     "size": 56,
+     "t": 418.43,
+     "out": 424.44
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 424.44,
+   "end": 428.24,
+   "items": [
+    {
+     "type": "text",
+     "text": "Thank you bacchon 🙏",
+     "font": "head",
+     "x": 960,
+     "y": 330,
+     "size": 100,
+     "t": 424.54
+    },
+    {
+     "type": "text",
+     "text": "Practice: ye question khud banao ✍️",
+     "x": 960,
+     "y": 520,
+     "size": 64,
+     "t": 425.04,
+     "dur": 0.9
+    },
+    {
+     "type": "stamp",
+     "text": "Answer check: Balance = ₹2,012",
+     "x": 960,
+     "y": 700,
+     "size": 46,
+     "color": "green",
+     "rot": -3,
+     "t": 426.14
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.49,
+   "e": 6.87,
+   "text": "Hello bacchon, aaj hum 11th class ka ek bahut important chapter **Cash Book** start karenge."
+  },
+  {
+   "s": 6.97,
+   "e": 11.25,
+   "text": "Jaise aapne Journal Entries mein padha hai, jab hum Journal Entries karte hain"
+  },
+  {
+   "s": 11.63,
+   "e": 14.87,
+   "text": "toh usmein sabse zyada **Cash** ki entries hoti hain."
+  },
+  {
+   "s": 15.06,
+   "e": 19.82,
+   "text": "Ab itni saari Cash ki entries ko jab hum ek book mein dikhate hain,"
+  },
+  {
+   "s": 19.92,
+   "e": 21.92,
+   "text": "that is, toh use **Cash Book** kehte hain."
+  },
+  {
+   "s": 22.2,
+   "e": 27.92,
+   "text": "Do tarah ki Cash Book hoti hai: **Simple Cash Book** aur **Double Column Cash Book**."
+  },
+  {
+   "s": 28.11,
+   "e": 31.16,
+   "text": "Toh aaj hum padhenge **Simple Cash Book**."
+  },
+  {
+   "s": 31.35,
+   "e": 35.73,
+   "text": "Ab Cash Book aur Cash Account mein kya farak hota hai? Dono ek hi cheez hain,"
+  },
+  {
+   "s": 35.92,
+   "e": 38.2,
+   "text": "bas Cash Account mein transactions kam hoti hain,"
+  },
+  {
+   "s": 38.3,
+   "e": 41.82,
+   "text": "lekin jab bahut saari Cash ki transactions hamare paas ho jaati hain,"
+  },
+  {
+   "s": 42.01,
+   "e": 48.39,
+   "text": "toh hum ek poora **register** hi Cash ki entries ke liye laga dete hain. Use kehte hain **Cash Book**."
+  },
+  {
+   "s": 48.59,
+   "e": 53.74,
+   "text": "Cash Book ke andar dhyan rakhna hai ki sirf **Cash transactions** leni hain,"
+  },
+  {
+   "s": 53.93,
+   "e": 57.36,
+   "text": "__Credit transactions__ uske andar bilkul bhi nahi leni hain."
+  },
+  {
+   "s": 57.46,
+   "e": 64.89,
+   "text": "Ab jab hum Cash Book banana start karenge, toh dhyan dena padega: Cash hamara kya hai?"
+  },
+  {
+   "s": 65.17,
+   "e": 67.08,
+   "text": "Cash hamara **Asset** hai."
+  },
+  {
+   "s": 67.17,
+   "e": 74.22,
+   "text": "Aur Accounting Rule ke according, Cash agar hamara Asset hai, toh Assets ka rule hota hai"
+  },
+  {
+   "s": 74.31,
+   "e": 78.22,
+   "text": "ki jab Assets **increase** hoti hain, toh wo **Debit side** aati hain,"
+  },
+  {
+   "s": 78.41,
+   "e": 80.98,
+   "text": "aur jab wo __decrease__ hoti hain, toh wo __Credit side__ aati hain."
+  },
+  {
+   "s": 81.27,
+   "e": 86.19,
+   "text": "Toh hum Cash Book mein transactions Debit aur Credit ke rule ke hisaab se daalte hain."
+  },
+  {
+   "s": 86.48,
+   "e": 92.29,
+   "text": "Jis transaction se hamara Cash **increase** ho raha hai, business mein badh raha hai,"
+  },
+  {
+   "s": 92.39,
+   "e": 93.53,
+   "text": "use hum **Debit side** lenge,"
+  },
+  {
+   "s": 93.91,
+   "e": 99.15,
+   "text": "aur jis transaction se Cash business se bahar ja raha hai, __decrease__ ho raha hai,"
+  },
+  {
+   "s": 99.24,
+   "e": 100.86,
+   "text": "use hum __Credit side__ lenge."
+  },
+  {
+   "s": 101.34,
+   "e": 106.29,
+   "text": "Chaliye, ab iska practical question karke samajhte hain. Hamari book ka **Question Number 1**."
+  },
+  {
+   "s": 107.81,
+   "e": 109.43,
+   "text": "Ismein hum **Simple Cash Book** banayenge."
+  },
+  {
+   "s": 110.19,
+   "e": 116.0,
+   "text": "Iske liye, jaise humne Ledger Posting mein seekha tha, ye **T-shape** account banate hain."
+  },
+  {
+   "s": 117.48,
+   "e": 119.95,
+   "text": "**Left side** hoti hai, wo hamari **Debit side** hoti hai,"
+  },
+  {
+   "s": 120.24,
+   "e": 122.52,
+   "text": "aur __Right side__ hamari __Credit side__ hoti hai."
+  },
+  {
+   "s": 123.0,
+   "e": 124.9,
+   "text": "Upar humein heading deni hogi: **Cash Book**."
+  },
+  {
+   "s": 125.48,
+   "e": 130.79,
+   "text": "Debit side mein columns banenge: **Date**, phir **Particulars**,"
+  },
+  {
+   "s": 132.29,
+   "e": 135.41,
+   "text": "**L.F.**, aur phir **Amount**."
+  },
+  {
+   "s": 136.56,
+   "e": 141.16,
+   "text": "Same, Credit side mein bhi columns banenge: **Date**, **Particulars**,"
+  },
+  {
+   "s": 142.11,
+   "e": 146.26,
+   "text": "phir **L.F.**, aur phir **Amount**."
+  },
+  {
+   "s": 147.53,
+   "e": 152.72,
+   "text": "Chaliye start karte hain. Date wale column mein hum date daalenge: **April 1**."
+  },
+  {
+   "s": 153.58,
+   "e": 158.91,
+   "text": "First transaction: April 1, Mr. Ram Gopal commenced business with cash."
+  },
+  {
+   "s": 159.58,
+   "e": 163.29,
+   "text": "Business start hua, business mein paisa badh gaya, **increase** hua."
+  },
+  {
+   "s": 163.48,
+   "e": 167.1,
+   "text": "Agar business mein paisa badha hai, toh jaise maine rule bataya,"
+  },
+  {
+   "s": 167.1,
+   "e": 170.72,
+   "text": "Cash Book ka rule: Cash **increase** ho raha ho toh **Debit side**,"
+  },
+  {
+   "s": 171.0,
+   "e": 173.58,
+   "text": "aur jis transaction se __decrease__ ho raha ho, toh __Credit side__."
+  },
+  {
+   "s": 173.77,
+   "e": 175.58,
+   "text": "Toh ismein business mein Cash badha hai,"
+  },
+  {
+   "s": 175.67,
+   "e": 181.0,
+   "text": "toh Debit side mein hum **To** likhte hain, aur Credit side ki transactions mein __By__ likhte hain."
+  },
+  {
+   "s": 181.1,
+   "e": 183.19,
+   "text": "**To** likhenge, aur aap likhenge reason:"
+  },
+  {
+   "s": 183.39,
+   "e": 186.69,
+   "text": "kya reason hai ki hamara Cash badha hai? **To Capital Account**,"
+  },
+  {
+   "s": 187.17,
+   "e": 190.79,
+   "text": "aur Amount wale column mein aa jaayega **8,000**."
+  },
+  {
+   "s": 191.08,
+   "e": 196.03,
+   "text": "Next: He bought goods for cash. Cash transaction hai, goods khareedi hain."
+  },
+  {
+   "s": 196.31,
+   "e": 201.65,
+   "text": "Cash se khareedi hain, toh hamara Cash jaayega, __decrease__ hoga."
+  },
+  {
+   "s": 201.74,
+   "e": 204.12,
+   "text": "Toh hum kya karenge? __Credit side__ likhenge."
+  },
+  {
+   "s": 204.16,
+   "e": 207.68,
+   "text": "3rd April ko goods khareedi gayi hain. Reason hai __By__,"
+  },
+  {
+   "s": 208.06,
+   "e": 211.2,
+   "text": "kyunki Credit side likhna padega, Cash __decrease__ ho raha hai."
+  },
+  {
+   "s": 211.49,
+   "e": 216.73,
+   "text": "**By Purchases**. Goods ke liye hum Purchase word use karte hain: **5,000**."
+  },
+  {
+   "s": 217.53,
+   "e": 222.1,
+   "text": "Purchase ho toh **Purchase** word, aur sale kiya ho toh **Sales** word use karte hain."
+  },
+  {
+   "s": 222.29,
+   "e": 227.82,
+   "text": "Next: April 5, Sold goods for cash. Goods sale ki hain unhone."
+  },
+  {
+   "s": 228.01,
+   "e": 231.82,
+   "text": "Sale ki hai toh Cash **increase** hoga. Reason hai Sales,"
+  },
+  {
+   "s": 232.01,
+   "e": 236.58,
+   "text": "toh Debit side mein **To Sales Account**, aur amount daal denge **100**."
+  },
+  {
+   "s": 236.77,
+   "e": 240.05,
+   "text": "Next: April 6, Received cash..."
+  },
+  {
+   "s": 240.11,
+   "e": 243.16,
+   "text": "Cash received hua hai, Cash business mein **badhega**."
+  },
+  {
+   "s": 243.45,
+   "e": 247.73,
+   "text": "Phir hum date daalenge, April 6, **Debit side**, **To**..."
+  },
+  {
+   "s": 248.11,
+   "e": 254.89,
+   "text": "Reason kya hai? Kisne diya humein Cash? Mr. **Manohar Lal** ne. Naam likh denge, **360**."
+  },
+  {
+   "s": 256.41,
+   "e": 260.95,
+   "text": "April 9: Paid into Bank, matlab Cash bank mein deposit karaya gaya hai."
+  },
+  {
+   "s": 261.14,
+   "e": 264.47,
+   "text": "Bank mein Cash deposit karaya hai, toh Bank balance badh jaayega,"
+  },
+  {
+   "s": 264.66,
+   "e": 268.38,
+   "text": "but Cash toh __reduce__ ho jaayega, business ke paas kam ho jaayega."
+  },
+  {
+   "s": 268.57,
+   "e": 272.28,
+   "text": "Toh agar Cash kam ho raha hai, toh rule ke according wo __Credit side__ jaayega."
+  },
+  {
+   "s": 272.66,
+   "e": 280.66,
+   "text": "April 9, reason likhenge, Cash kam kyon hua? **By Bank**, kyunki bank mein chala gaya: **3,000**."
+  },
+  {
+   "s": 281.9,
+   "e": 284.38,
+   "text": "Next: April 13, Paid cash to **Hari Krishan**."
+  },
+  {
+   "s": 284.42,
+   "e": 287.66,
+   "text": "April 13, Cash kam ho gaya, __decrease__ ho gaya business se,"
+  },
+  {
+   "s": 287.94,
+   "e": 289.52,
+   "text": "isliye __Credit side__ likhenge: **By Hari Krishan, 215**."
+  },
+  {
+   "s": 289.57,
+   "e": 295.28,
+   "text": "Next entry: April 16, Sold goods for cash. Goods bechi hain, same, sale ki hai,"
+  },
+  {
+   "s": 295.47,
+   "e": 298.14,
+   "text": "toh Debit side mein karenge **To Sales Account**."
+  },
+  {
+   "s": 298.8,
+   "e": 302.04,
+   "text": "Debit side isliye likha kyunki sale kiya hai, toh humein Cash milega,"
+  },
+  {
+   "s": 302.33,
+   "e": 304.42,
+   "text": "Cash business ke paas badhega: **1,500**."
+  },
+  {
+   "s": 305.38,
+   "e": 311.19,
+   "text": "Next: April 17, Paid for stationery. __Credit side__ likhenge,"
+  },
+  {
+   "s": 311.47,
+   "e": 319.07,
+   "text": "April 17, **By Stationery**, kyunki stationery ke liye Cash pay kiya, toh Cash gaya hai: **15**."
+  },
+  {
+   "s": 319.26,
+   "e": 324.69,
+   "text": "April 18, Paid for office furniture. Same, office furniture khareeda hai,"
+  },
+  {
+   "s": 324.88,
+   "e": 330.7,
+   "text": "Cash kam ho gaya: **By Office Furniture**, **185**."
+  },
+  {
+   "s": 330.99,
+   "e": 337.18,
+   "text": "April 21: Received from Mr. **Kailash Chand**. Matlab Cash received hua hai."
+  },
+  {
+   "s": 337.46,
+   "e": 342.99,
+   "text": "April 21, **To Kailash Chand**, amount aa jaayega **680**."
+  },
+  {
+   "s": 343.46,
+   "e": 348.71,
+   "text": "Then: Paid for advertisement. Advertisement ke liye pay kiya hai, April 22,"
+  },
+  {
+   "s": 349.1,
+   "e": 354.33,
+   "text": "Cash kam ho gaya, __Credit side__ aayega: **By Advertisement**, **90**."
+  },
+  {
+   "s": 354.93,
+   "e": 358.7,
+   "text": "Postage stamps: pay hui hai, 25 April."
+  },
+  {
+   "s": 358.89,
+   "e": 363.84,
+   "text": "Hum likhenge **By Postage Stamps**, **8**."
+  },
+  {
+   "s": 364.22,
+   "e": 371.08,
+   "text": "Rent pay hua hai, April 28, __Credit side__ hi aayega: **By Rent Account**, **100**."
+  },
+  {
+   "s": 371.46,
+   "e": 374.72,
+   "text": "Next: Paid electricity charges. Ye bhi payment hui hai,"
+  },
+  {
+   "s": 374.81,
+   "e": 379.58,
+   "text": "April 30, **By Electricity Charges**, **15**."
+  },
+  {
+   "s": 379.86,
+   "e": 382.08,
+   "text": "Ab hum iska **Balance** nikalenge."
+  },
+  {
+   "s": 382.46,
+   "e": 387.03,
+   "text": "Jaise Ledger Posting mein hum saare accounts ke balances nikalte the,"
+  },
+  {
+   "s": 387.03,
+   "e": 390.46,
+   "text": "waise hi **Closing Balance** hum nikalte hain at the end of the month,"
+  },
+  {
+   "s": 391.03,
+   "e": 393.03,
+   "text": "toh **April 30** ko hum nikalenge."
+  },
+  {
+   "s": 393.31,
+   "e": 397.22,
+   "text": "Total karenge **Debit side** ka, aur same __Credit side__ ka bhi."
+  },
+  {
+   "s": 397.31,
+   "e": 399.89,
+   "text": "Same total likhenge, aur jo inka **difference** aayega,"
+  },
+  {
+   "s": 400.27,
+   "e": 403.22,
+   "text": "wo **By Balance c/d** likha jaayega."
+  },
+  {
+   "s": 403.29,
+   "e": 404.81,
+   "text": "Iska total **equal** ho gaya."
+  },
+  {
+   "s": 404.91,
+   "e": 408.62,
+   "text": "Ye jo hamara **Balance c/d** hai, next day of the month,"
+  },
+  {
+   "s": 408.91,
+   "e": 411.86,
+   "text": "jaise April 30 ko ye close hua hai, April ke baad May,"
+  },
+  {
+   "s": 412.15,
+   "e": 417.86,
+   "text": "toh **1st May** ko ye balance **brought down** ho jaayega: **To Balance b/d**."
+  },
+  {
+   "s": 418.43,
+   "e": 424.24,
+   "text": "Aur phir isi mein aage hamari next month ki Cash Book continue ho jaayegi. Thank you!"
+  }
+ ]
+}

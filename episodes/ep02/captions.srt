@@ -1,0 +1,380 @@
+1
+00:00:00,490 --> 00:00:06,870
+Hello bacchon, aaj hum 11th class ka ek bahut important chapter Cash Book start karenge.
+
+2
+00:00:06,970 --> 00:00:11,250
+Jaise aapne Journal Entries mein padha hai, jab hum Journal Entries karte hain
+
+3
+00:00:11,630 --> 00:00:14,870
+toh usmein sabse zyada Cash ki entries hoti hain.
+
+4
+00:00:15,060 --> 00:00:19,820
+Ab itni saari Cash ki entries ko jab hum ek book mein dikhate hain,
+
+5
+00:00:19,920 --> 00:00:21,920
+that is, toh use Cash Book kehte hain.
+
+6
+00:00:22,200 --> 00:00:27,920
+Do tarah ki Cash Book hoti hai: Simple Cash Book aur Double Column Cash Book.
+
+7
+00:00:28,110 --> 00:00:31,160
+Toh aaj hum padhenge Simple Cash Book.
+
+8
+00:00:31,350 --> 00:00:35,730
+Ab Cash Book aur Cash Account mein kya farak hota hai? Dono ek hi cheez hain,
+
+9
+00:00:35,920 --> 00:00:38,200
+bas Cash Account mein transactions kam hoti hain,
+
+10
+00:00:38,300 --> 00:00:41,820
+lekin jab bahut saari Cash ki transactions hamare paas ho jaati hain,
+
+11
+00:00:42,010 --> 00:00:48,390
+toh hum ek poora register hi Cash ki entries ke liye laga dete hain. Use kehte hain Cash Book.
+
+12
+00:00:48,590 --> 00:00:53,740
+Cash Book ke andar dhyan rakhna hai ki sirf Cash transactions leni hain,
+
+13
+00:00:53,930 --> 00:00:57,360
+Credit transactions uske andar bilkul bhi nahi leni hain.
+
+14
+00:00:57,460 --> 00:01:04,890
+Ab jab hum Cash Book banana start karenge, toh dhyan dena padega: Cash hamara kya hai?
+
+15
+00:01:05,170 --> 00:01:07,080
+Cash hamara Asset hai.
+
+16
+00:01:07,170 --> 00:01:14,220
+Aur Accounting Rule ke according, Cash agar hamara Asset hai, toh Assets ka rule hota hai
+
+17
+00:01:14,310 --> 00:01:18,220
+ki jab Assets increase hoti hain, toh wo Debit side aati hain,
+
+18
+00:01:18,410 --> 00:01:20,980
+aur jab wo decrease hoti hain, toh wo Credit side aati hain.
+
+19
+00:01:21,270 --> 00:01:26,190
+Toh hum Cash Book mein transactions Debit aur Credit ke rule ke hisaab se daalte hain.
+
+20
+00:01:26,480 --> 00:01:32,290
+Jis transaction se hamara Cash increase ho raha hai, business mein badh raha hai,
+
+21
+00:01:32,390 --> 00:01:33,530
+use hum Debit side lenge,
+
+22
+00:01:33,910 --> 00:01:39,150
+aur jis transaction se Cash business se bahar ja raha hai, decrease ho raha hai,
+
+23
+00:01:39,240 --> 00:01:40,860
+use hum Credit side lenge.
+
+24
+00:01:41,340 --> 00:01:46,290
+Chaliye, ab iska practical question karke samajhte hain. Hamari book ka Question Number 1.
+
+25
+00:01:47,810 --> 00:01:49,430
+Ismein hum Simple Cash Book banayenge.
+
+26
+00:01:50,190 --> 00:01:56,000
+Iske liye, jaise humne Ledger Posting mein seekha tha, ye T-shape account banate hain.
+
+27
+00:01:57,480 --> 00:01:59,950
+Left side hoti hai, wo hamari Debit side hoti hai,
+
+28
+00:02:00,240 --> 00:02:02,520
+aur Right side hamari Credit side hoti hai.
+
+29
+00:02:03,000 --> 00:02:04,900
+Upar humein heading deni hogi: Cash Book.
+
+30
+00:02:05,480 --> 00:02:10,790
+Debit side mein columns banenge: Date, phir Particulars,
+
+31
+00:02:12,290 --> 00:02:15,410
+L.F., aur phir Amount.
+
+32
+00:02:16,560 --> 00:02:21,160
+Same, Credit side mein bhi columns banenge: Date, Particulars,
+
+33
+00:02:22,110 --> 00:02:26,260
+phir L.F., aur phir Amount.
+
+34
+00:02:27,530 --> 00:02:32,720
+Chaliye start karte hain. Date wale column mein hum date daalenge: April 1.
+
+35
+00:02:33,580 --> 00:02:38,910
+First transaction: April 1, Mr. Ram Gopal commenced business with cash.
+
+36
+00:02:39,580 --> 00:02:43,290
+Business start hua, business mein paisa badh gaya, increase hua.
+
+37
+00:02:43,480 --> 00:02:47,100
+Agar business mein paisa badha hai, toh jaise maine rule bataya,
+
+38
+00:02:47,100 --> 00:02:50,720
+Cash Book ka rule: Cash increase ho raha ho toh Debit side,
+
+39
+00:02:51,000 --> 00:02:53,580
+aur jis transaction se decrease ho raha ho, toh Credit side.
+
+40
+00:02:53,770 --> 00:02:55,580
+Toh ismein business mein Cash badha hai,
+
+41
+00:02:55,670 --> 00:03:01,000
+toh Debit side mein hum To likhte hain, aur Credit side ki transactions mein By likhte hain.
+
+42
+00:03:01,100 --> 00:03:03,190
+To likhenge, aur aap likhenge reason:
+
+43
+00:03:03,390 --> 00:03:06,690
+kya reason hai ki hamara Cash badha hai? To Capital Account,
+
+44
+00:03:07,170 --> 00:03:10,790
+aur Amount wale column mein aa jaayega 8,000.
+
+45
+00:03:11,080 --> 00:03:16,030
+Next: He bought goods for cash. Cash transaction hai, goods khareedi hain.
+
+46
+00:03:16,310 --> 00:03:21,650
+Cash se khareedi hain, toh hamara Cash jaayega, decrease hoga.
+
+47
+00:03:21,740 --> 00:03:24,120
+Toh hum kya karenge? Credit side likhenge.
+
+48
+00:03:24,160 --> 00:03:27,680
+3rd April ko goods khareedi gayi hain. Reason hai By,
+
+49
+00:03:28,060 --> 00:03:31,200
+kyunki Credit side likhna padega, Cash decrease ho raha hai.
+
+50
+00:03:31,490 --> 00:03:36,730
+By Purchases. Goods ke liye hum Purchase word use karte hain: 5,000.
+
+51
+00:03:37,530 --> 00:03:42,100
+Purchase ho toh Purchase word, aur sale kiya ho toh Sales word use karte hain.
+
+52
+00:03:42,290 --> 00:03:47,820
+Next: April 5, Sold goods for cash. Goods sale ki hain unhone.
+
+53
+00:03:48,010 --> 00:03:51,820
+Sale ki hai toh Cash increase hoga. Reason hai Sales,
+
+54
+00:03:52,010 --> 00:03:56,580
+toh Debit side mein To Sales Account, aur amount daal denge 100.
+
+55
+00:03:56,770 --> 00:04:00,050
+Next: April 6, Received cash...
+
+56
+00:04:00,110 --> 00:04:03,160
+Cash received hua hai, Cash business mein badhega.
+
+57
+00:04:03,450 --> 00:04:07,730
+Phir hum date daalenge, April 6, Debit side, To...
+
+58
+00:04:08,110 --> 00:04:14,890
+Reason kya hai? Kisne diya humein Cash? Mr. Manohar Lal ne. Naam likh denge, 360.
+
+59
+00:04:16,410 --> 00:04:20,950
+April 9: Paid into Bank, matlab Cash bank mein deposit karaya gaya hai.
+
+60
+00:04:21,140 --> 00:04:24,470
+Bank mein Cash deposit karaya hai, toh Bank balance badh jaayega,
+
+61
+00:04:24,660 --> 00:04:28,380
+but Cash toh reduce ho jaayega, business ke paas kam ho jaayega.
+
+62
+00:04:28,570 --> 00:04:32,280
+Toh agar Cash kam ho raha hai, toh rule ke according wo Credit side jaayega.
+
+63
+00:04:32,660 --> 00:04:40,660
+April 9, reason likhenge, Cash kam kyon hua? By Bank, kyunki bank mein chala gaya: 3,000.
+
+64
+00:04:41,900 --> 00:04:44,380
+Next: April 13, Paid cash to Hari Krishan.
+
+65
+00:04:44,420 --> 00:04:47,660
+April 13, Cash kam ho gaya, decrease ho gaya business se,
+
+66
+00:04:47,940 --> 00:04:49,520
+isliye Credit side likhenge: By Hari Krishan, 215.
+
+67
+00:04:49,570 --> 00:04:55,280
+Next entry: April 16, Sold goods for cash. Goods bechi hain, same, sale ki hai,
+
+68
+00:04:55,470 --> 00:04:58,140
+toh Debit side mein karenge To Sales Account.
+
+69
+00:04:58,800 --> 00:05:02,040
+Debit side isliye likha kyunki sale kiya hai, toh humein Cash milega,
+
+70
+00:05:02,330 --> 00:05:04,420
+Cash business ke paas badhega: 1,500.
+
+71
+00:05:05,380 --> 00:05:11,190
+Next: April 17, Paid for stationery. Credit side likhenge,
+
+72
+00:05:11,470 --> 00:05:19,070
+April 17, By Stationery, kyunki stationery ke liye Cash pay kiya, toh Cash gaya hai: 15.
+
+73
+00:05:19,260 --> 00:05:24,690
+April 18, Paid for office furniture. Same, office furniture khareeda hai,
+
+74
+00:05:24,880 --> 00:05:30,700
+Cash kam ho gaya: By Office Furniture, 185.
+
+75
+00:05:30,990 --> 00:05:37,180
+April 21: Received from Mr. Kailash Chand. Matlab Cash received hua hai.
+
+76
+00:05:37,460 --> 00:05:42,990
+April 21, To Kailash Chand, amount aa jaayega 680.
+
+77
+00:05:43,460 --> 00:05:48,710
+Then: Paid for advertisement. Advertisement ke liye pay kiya hai, April 22,
+
+78
+00:05:49,100 --> 00:05:54,330
+Cash kam ho gaya, Credit side aayega: By Advertisement, 90.
+
+79
+00:05:54,930 --> 00:05:58,700
+Postage stamps: pay hui hai, 25 April.
+
+80
+00:05:58,890 --> 00:06:03,840
+Hum likhenge By Postage Stamps, 8.
+
+81
+00:06:04,220 --> 00:06:11,080
+Rent pay hua hai, April 28, Credit side hi aayega: By Rent Account, 100.
+
+82
+00:06:11,460 --> 00:06:14,720
+Next: Paid electricity charges. Ye bhi payment hui hai,
+
+83
+00:06:14,810 --> 00:06:19,580
+April 30, By Electricity Charges, 15.
+
+84
+00:06:19,860 --> 00:06:22,080
+Ab hum iska Balance nikalenge.
+
+85
+00:06:22,460 --> 00:06:27,030
+Jaise Ledger Posting mein hum saare accounts ke balances nikalte the,
+
+86
+00:06:27,030 --> 00:06:30,460
+waise hi Closing Balance hum nikalte hain at the end of the month,
+
+87
+00:06:31,030 --> 00:06:33,030
+toh April 30 ko hum nikalenge.
+
+88
+00:06:33,310 --> 00:06:37,220
+Total karenge Debit side ka, aur same Credit side ka bhi.
+
+89
+00:06:37,310 --> 00:06:39,890
+Same total likhenge, aur jo inka difference aayega,
+
+90
+00:06:40,270 --> 00:06:43,220
+wo By Balance c/d likha jaayega.
+
+91
+00:06:43,290 --> 00:06:44,810
+Iska total equal ho gaya.
+
+92
+00:06:44,910 --> 00:06:48,620
+Ye jo hamara Balance c/d hai, next day of the month,
+
+93
+00:06:48,910 --> 00:06:51,860
+jaise April 30 ko ye close hua hai, April ke baad May,
+
+94
+00:06:52,150 --> 00:06:57,860
+toh 1st May ko ye balance brought down ho jaayega: To Balance b/d.
+
+95
+00:06:58,430 --> 00:07:04,240
+Aur phir isi mein aage hamari next month ki Cash Book continue ho jaayegi. Thank you!
+

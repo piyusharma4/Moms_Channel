@@ -81,10 +81,10 @@ it is highlighted while she talks about it).
 | `rule` | label + Debit/Credit rule columns with Hindi gloss | `label`, `dr`, `drT`, `drGloss`, `drGlossT`, `cr`, ... |
 | `table` | table whose cells appear on cue | `cols`, `colW`, `rows[[text, t, color]]` |
 | `journal` | journal entry in exam format | `rows[{text, dr, cr, indent, t}]`, `narration{text,t}` |
-| `cashbook` | two-sided Simple Cash Book (Dr receipts / Cr payments); rows write in and flash | `title`, `rows`, `dr[{t,date,part,amt,hl}]`, `cr[...]`, `bal`, `totals{t,dr,cr}`, `bd` |
+| `cashbook` | two-sided Simple Cash Book (Dr receipts / Cr payments); rows write in and flash | `title`, `rows`, `dr[{t,date,part,amt,hl}]`, `cr[...]`, `bal`, `totals{t,dr,cr}`, `bd`, `head` (9 column labels), `headT` (8 times: reveal each heading as she names it) |
 | `txns` | "current transaction" strip with a Dr/Cr verdict chip | `items[{t,date,text,amt,verdict,vt,side}]` |
 | `qlist` | the question's transactions in two columns, line being read is highlighted | `title`, `items[{date,text,amt,hl}]` |
-| `sum` | rough-work addition, numbers stack up then total | `title`, `items[{v,t}]`, `total{v,t}` |
+| `sum` | rough-work addition, numbers stack up then total | `title`, `items[{v,t,op}]` (`op` e.g. "−"), `total{v,t}` |
 
 In any text, `**word**` is blue/bold and `__word__` is red. Colours: `blue`, `red`, `green`, `orange`,
 `purple`, `ink`, or any CSS colour.
@@ -94,6 +94,11 @@ as subjects need them.
 
 ## Notes
 
+- Whisper's VAD sometimes skips 5-12 s of real speech (in ep02 it dropped two sentences). Check gaps in the word list
+  against loudness; re-transcribe any loud gap with `vad_filter=False` and merge (see `episodes/ep02/transcript_merged.json`).
+- After `edit_audio.py`, re-transcribe a few seconds around each cut to confirm no half-words are left at the joints.
+- For long episodes, write scenes in a small script with source-recording times and map them through `edit_map.json`
+  (see `episodes/ep02/gen_scenes.py`): re-editing the audio then needs no re-timing by hand.
 - Use `large-v3` (the default). On Mom's first recording, `medium` turned "11 class se" into "ये लैंद क्लाज से"; `large-v3` got almost every word right.
 - Whisper writes Hindi in Devanagari and sometimes invents English (see `samples/golden-rules/transcript.json`,
   line "from he is taking"). That is fine: we use it for timing only, and Claude rewrites the words.
