@@ -20,17 +20,41 @@ import argparse, json, subprocess
 ap = argparse.ArgumentParser()
 ap.add_argument("inp"); ap.add_argument("out")
 ap.add_argument("--trim-start", type=float, default=0.0, help="seconds of leading silence to cut")
+ap.add_argument("--profile", choices=["quiet", "noisy"], default="quiet",
+                help="noisy: fan/cooler hum is auto-detected and notched, steeper low cut, firmer denoise")
 a = ap.parse_args()
 
-chain = ",".join([
-    "highpass=f=85:poles=2",
-    "afftdn=nr=8:nf=-55:tn=1",
+def hum_peaks(path, n_peaks=3):
+    """Find steady low-frequency hum (40-250 Hz) in the quietest 8% of the recording."""
+    import numpy as np
+    sr = 16000
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                                     capture_output=True, check=True).stdout, dtype=np.float32)
+    n, hop = 8192, 4096
+    fr = np.lib.stride_tricks.sliding_window_view(x, n)[::hop]
+    lv = (fr ** 2).mean(1); q = fr[lv < np.percentile(lv, 8)]
+    spec = 20 * np.log10(np.abs(np.fft.rfft(q * np.hanning(n))).mean(0) + 1e-9); f = np.fft.rfftfreq(n, 1 / sr)
+    m = (f > 40) & (f < 250); fs, ss = f[m], spec[m]; med = np.median(ss); out = []
+    for i in np.argsort(ss)[::-1]:
+        if ss[i] - med < 12: break
+        if all(abs(fs[i] - o) > 8 for o in out): out.append(round(float(fs[i]), 1))
+        if len(out) == n_peaks: break
+    return out
+
+pre = ["highpass=f=85:poles=2", "afftdn=nr=8:nf=-55:tn=1"]; gate = 0.0035
+if a.profile == "noisy":
+    hums = hum_peaks(a.inp)
+    print("hum peaks notched:", hums)
+    pre = ["highpass=f=120:poles=2"] + [f"bandreject=f={h}:width_type=h:w=6" for h in hums] + ["afftdn=nr=14:nf=-45:tn=1"]
+    gate = 0.007
+
+chain = ",".join(pre + [
     "equalizer=f=300:t=q:w=1.0:g=-3",
     "equalizer=f=3200:t=q:w=0.9:g=4",
     "treble=g=2.5:f=7000",
     "deesser=i=0.4:m=0.5:f=0.5",
     "acompressor=threshold=0.1:ratio=2.5:attack=10:release=180:makeup=1.5",
-    "agate=threshold=0.0035:ratio=3:range=0.12:attack=3:release=300:knee=4",
+    f"agate=threshold={gate}:ratio=3:range=0.12:attack=3:release=300:knee=4",
     "lowpass=f=13000",
 ])
 

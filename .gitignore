@@ -3,3 +3,5 @@ __pycache__/
 *.png
 !pipeline/engine/**/*.png
 .DS_Store
+# intermediate audio is reproducible from raw_voice + pipeline
+episodes/**/*.wav

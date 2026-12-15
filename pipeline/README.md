@@ -6,15 +6,17 @@ Hinglish captions, plus a subtitle file for YouTube.
 ```
 voice note (.m4a/.mp3/.ogg/.mpeg)
    │  0. clean_audio.py     EQ for clarity, gentle denoise, compression, -14 LUFS (pace untouched)
-   │  1. transcribe.py      faster-whisper (local, free) → word timings
+   │  1. transcribe.py      word timings (large-v3)
+   │  1b. edit_audio.py     cut mistakes/retakes (Claude picks them from the transcript), shorten long
+   │                        pauses, optional pitch-safe speed-up; remaps word timings to the edited audio
    ▼
-transcript.json
+transcript_edit.json + voice_edit.wav
    │  2. Claude writes scenes.json: fixes the words, plans what appears on screen and
    │     exactly when (synced to the word timings), writes clean Roman-Hinglish captions
    ▼
 scenes.json
-   │  3. render.js          Chromium draws every frame; ffmpeg encodes + cleans the voice
-   ▼                        (rumble cut, denoise, loudness to -14 LUFS)
+   │  3. render.js          Chromium draws every frame; ffmpeg encodes (--no-clean: audio already done)
+   ▼
 video.mp4  +  4. make_srt.py → captions.srt
 ```
 
@@ -39,6 +41,13 @@ python pipeline/clean_audio.py episodes/<slug>/raw_voice.mpeg episodes/<slug>/vo
 ```bash
 python pipeline/transcribe.py episodes/<slug>/voice_clean.wav episodes/<slug>/transcript.json
 ```
+
+```bash
+python pipeline/edit_audio.py episodes/<slug>/voice_clean.wav episodes/<slug>/transcript.json episodes/<slug>/edit.json episodes/<slug>
+```
+
+Then write `scenes.json` against `transcript_edit.json` and render `voice_edit.wav`.
+Use `clean_audio.py --profile noisy` when there is fan/cooler hum (it finds and notches the hum).
 
 ```bash
 node pipeline/render.js episodes/<slug>/scenes.json episodes/<slug>/voice_clean.wav /tmp/check.mp4 --preview 5,30,60
@@ -72,6 +81,10 @@ it is highlighted while she talks about it).
 | `rule` | label + Debit/Credit rule columns with Hindi gloss | `label`, `dr`, `drT`, `drGloss`, `drGlossT`, `cr`, ... |
 | `table` | table whose cells appear on cue | `cols`, `colW`, `rows[[text, t, color]]` |
 | `journal` | journal entry in exam format | `rows[{text, dr, cr, indent, t}]`, `narration{text,t}` |
+| `cashbook` | two-sided Simple Cash Book (Dr receipts / Cr payments); rows write in and flash | `title`, `rows`, `dr[{t,date,part,amt,hl}]`, `cr[...]`, `bal`, `totals{t,dr,cr}`, `bd` |
+| `txns` | "current transaction" strip with a Dr/Cr verdict chip | `items[{t,date,text,amt,verdict,vt,side}]` |
+| `qlist` | the question's transactions in two columns, line being read is highlighted | `title`, `items[{date,text,amt,hl}]` |
+| `sum` | rough-work addition, numbers stack up then total | `title`, `items[{v,t}]`, `total{v,t}` |
 
 In any text, `**word**` is blue/bold and `__word__` is red. Colours: `blue`, `red`, `green`, `orange`,
 `purple`, `ink`, or any CSS colour.

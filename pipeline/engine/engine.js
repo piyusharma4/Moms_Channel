@@ -46,7 +46,7 @@
   function place(node, it) {
     node.style.left = it.x + 'px'; node.style.top = it.y + 'px';
     if (it.w) node.style.width = it.w + 'px';
-    node.dataset.anchor = it.anchor || (it.type === 'card' || it.type === 'rule' || it.type === 'table' || it.type === 'journal' ? 'tl' : 'c');
+    node.dataset.anchor = it.anchor || (['card', 'rule', 'table', 'journal', 'cashbook', 'txns', 'qlist', 'sum'].includes(it.type) ? 'tl' : 'c');
   }
 
   function build(it, root) {
@@ -88,6 +88,48 @@
         if (it.narration) { parts.narr = el('div', 'narr', it.narration.text); parts.narrT = it.narration.t; n.appendChild(parts.narr); }
         break;
       }
+      case 'cashbook': {
+        n = el('div', 'item cb'); if (it.w) n.style.width = it.w + 'px';
+        const top = el('div', 'cb-top'); top.append(el('div', 'cb-dr', 'Dr.'), el('div', 'cb-title', it.title || 'Cash Book'), el('div', 'cb-cr', 'Cr.')); n.appendChild(top);
+        const head = el('div', 'cb-row cb-head');
+        ['Date', 'Receipts', 'L.F.', 'Amount (₹)', '', 'Date', 'Payments', 'L.F.', 'Amount (₹)'].forEach((h, i) => head.appendChild(el('div', i === 4 ? 'cb-mid' : null, h)));
+        n.appendChild(head);
+        const cr = (it.cr || []).slice(); if (it.bal) cr.push(Object.assign({ bal: true }, it.bal));
+        const N = Math.max(it.rows || 0, (it.dr || []).length, cr.length);
+        parts.cells = [];
+        const cellset = (row, e, side) => {
+          const cs = [el('div', 'c-date', e ? (e.date || '') : ''), el('div', 'c-part', e ? fmt(e.part) : ''), el('div', 'c-lf', ''), el('div', 'c-amt', e ? e.amt : '')];
+          cs.forEach(c => row.appendChild(c));
+          if (e) parts.cells.push({ cs, e, side });
+        };
+        for (let i = 0; i < N; i++) { const row = el('div', 'cb-row'); cellset(row, (it.dr || [])[i], 'dr'); row.appendChild(el('div', 'cb-mid')); cellset(row, cr[i], 'cr'); n.appendChild(row); }
+        if (it.totals) { const row = el('div', 'cb-row cb-tot'); ['', '', '', it.totals.dr, '', '', '', '', it.totals.cr].forEach((v, i) => row.appendChild(el('div', i === 4 ? 'cb-mid' : (i === 3 || i === 8 ? 'c-amt tot' : null), v))); n.appendChild(row); parts.tot = row; }
+        if (it.bd) { const row = el('div', 'cb-row'); cellset(row, it.bd, 'dr'); row.appendChild(el('div', 'cb-mid')); cellset(row, null, 'cr'); n.appendChild(row); }
+        break;
+      }
+      case 'txns': {
+        n = el('div', 'item txns'); if (it.w) n.style.width = it.w + 'px';
+        parts.cards = it.items.map(x => {
+          const c = el('div', 'txn'); const v = el('div', 'verdict ' + (x.side || ''), fmt(x.verdict || ''));
+          c.append(el('div', 'tdate', x.date), el('div', 'ttext', fmt(x.text)), el('div', 'tamt', x.amt ? '₹' + x.amt : ''), v);
+          n.appendChild(c); return { c, v, x };
+        });
+        break;
+      }
+      case 'qlist': {
+        n = el('div', 'item qlist'); if (it.w) n.style.width = it.w + 'px';
+        if (it.title) n.appendChild(el('div', 'qtitle', fmt(it.title)));
+        const grid = el('div', 'qgrid'); n.appendChild(grid);
+        parts.rows = it.items.map(x => { const r = el('div', 'qrow'); r.append(el('div', 'qd', x.date), el('div', 'qt', fmt(x.text)), el('div', 'qa', x.amt)); const hb = el('div', 'qhl'); r.appendChild(hb); grid.appendChild(r); return { r, hb, x }; });
+        break;
+      }
+      case 'sum': {
+        n = el('div', 'item sum'); if (it.title) n.appendChild(el('div', 'stitle', fmt(it.title)));
+        parts.vals = it.items.map((x, i) => { const r = el('div', 'srow', (i ? '<span class="op">+</span>' : '<span class="op"></span>') + x.v); n.appendChild(r); return { r, t: x.t }; });
+        parts.line = el('div', 'sline'); n.appendChild(parts.line);
+        parts.total = el('div', 'srow stot', '<span class="op">=</span>' + it.total.v); n.appendChild(parts.total);
+        break;
+      }
       default: throw new Error('unknown item type ' + it.type);
     }
     place(n, it); root.appendChild(n);
@@ -127,6 +169,40 @@
       case 'table': {
         const bp = ease.out(prog(t, it.t, 0.45)); tf += `translateY(${(1 - bp) * 40}px)`; op = a * bp;
         parts.cells.forEach(c => { const cp = prog(t, c.t, 0.35); c.sp.style.opacity = cp; c.sp.style.transform = `scale(${0.6 + 0.4 * ease.back(cp)})`; });
+        break;
+      }
+      case 'cashbook': {
+        const bp = ease.out(prog(t, it.t, 0.5)); tf += `translateY(${(1 - bp) * 40}px)`; op = a * bp;
+        parts.cells.forEach(({ cs, e }) => {
+          const rp = prog(t, e.t, 0.7);
+          cs.forEach((c, i) => { c.style.opacity = rp; c.style.webkitMaskImage = rp >= 1 ? 'none' : `linear-gradient(to right,#000 ${rp * 120 - 20}%,transparent ${rp * 120}%)`; });
+          const flash = t >= e.t ? Math.max(1 - prog(t, e.t + 0.6, 1.6), hlLevel(e, t)) : 0;
+          cs.forEach(c => c.style.background = flash > 0.01 ? `rgba(255,224,0,${0.55 * flash})` : '');
+        });
+        if (parts.tot) { const tp = prog(t, it.totals.t, 0.5); parts.tot.style.opacity = tp; }
+        break;
+      }
+      case 'txns': {
+        const bp = ease.out(prog(t, it.t, 0.4)); op = a * bp;
+        let cur = -1; parts.cards.forEach((c, i) => { if (t >= c.x.t) cur = i; });
+        parts.cards.forEach((c, i) => {
+          if (i !== cur) { c.c.style.display = 'none'; return; }
+          c.c.style.display = ''; const cp = ease.back(prog(t, c.x.t, 0.45));
+          c.c.style.transform = `translateX(${(1 - cp) * 80}px)`; c.c.style.opacity = clamp(prog(t, c.x.t, 0.25));
+          const vp = prog(t, c.x.vt ?? 1e9, 0.35); c.v.style.opacity = vp; c.v.style.transform = `scale(${0.6 + 0.4 * ease.back(vp)})`;
+        });
+        break;
+      }
+      case 'qlist': {
+        const bp = ease.out(prog(t, it.t, 0.5)); tf += `translateY(${(1 - bp) * 40}px)`; op = a * bp;
+        parts.rows.forEach(({ r, hb, x }) => { const hp = hlLevel(x, t); hb.style.transform = `scaleX(${hp})`; r.style.opacity = x.done && t >= x.done ? 0.45 : 1; });
+        break;
+      }
+      case 'sum': {
+        const bp = ease.out(prog(t, it.t, 0.4)); op = a * bp;
+        parts.vals.forEach(v => { const vp = prog(t, v.t, 0.35); v.r.style.opacity = vp; v.r.style.transform = `translateX(${(1 - ease.out(vp)) * 30}px)`; });
+        parts.line.style.transform = `scaleX(${ease.out(prog(t, it.total.t - 0.3, 0.3))})`;
+        const tp = prog(t, it.total.t, 0.4); parts.total.style.opacity = tp; parts.total.style.transform = `scale(${0.7 + 0.3 * ease.back(tp)})`;
         break;
       }
       case 'journal': {
