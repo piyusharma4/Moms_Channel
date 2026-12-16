@@ -23,12 +23,14 @@ estimates. Nothing was generated.
 - Stock-voice narration of lessons. That turns the channel into the mass-produced AI content
   YouTube demonetizes.
 
-## Blocker: getting her recording to ElevenLabs
-This connector can't upload a file from this machine (it only takes a direct https link). Options:
-1. **(Recommended)** Save an ElevenLabs **API key** on the Moms_Channel environment with the secure
-   form (never paste it in chat). Then the pipeline uploads straight from here and
-   `api.elevenlabs.io` is allowed automatically.
-2. Share the recording by public link. It works, but makes her raw audio public to anyone with the
-   link.
+## Getting her recording to ElevenLabs
+**Done (16 Dec 2026):** an ElevenLabs API key is saved as a network secret on the Moms_Channel
+environment. The proxy adds it to requests to `api.elevenlabs.io`, so the pipeline can upload files
+from here directly. Scripts send the header `xi-api-key: proxy-injected` and the proxy replaces it with the real key.
+- It's a **restricted key**: account info (`/v1/user/subscription`) is refused with "missing
+  permission user_read". That's fine; check credits with the connector's `account_get_usage` instead.
+- `/v1/audio-isolation` and `/v1/speech-to-text` accepted the key, and empty test requests stopped
+  at the missing-file check (HTTP 422, nothing charged). The first real run confirms the
+  permissions fully.
 
 Before any paid run, get a free `estimate_only` quote and compare it with the remaining credits.
