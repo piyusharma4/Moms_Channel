@@ -1,4 +1,4 @@
-# Channel Setup Playbook — "Red Pen Ma'am"
+# Channel Setup Playbook — "Ma'am ki Copy"
 
 This is the plan for creating the channel this weekend. It covers what to name it, how to set it up, and how to title, describe and thumbnail every video. Sources are listed at the bottom. Where research disagrees, the conflict is noted and the choice explained.
 
@@ -8,69 +8,73 @@ This is the plan for creating the channel this weekend. It covers what to name i
 
 ## 0. Weekend checklist (do these in order)
 
-1. [ ] **Claim the handle `@RedPenMaam` first** (and the Instagram username `redpenmaam`). Handles are first come, first served.
+1. [ ] **Claim the handle `@MaamKiCopy` first** (and the Instagram username `maamkicopy`). Handles are first come, first served.
 2. [ ] **Create the channel as a Brand Account**, not as your personal name. In YouTube, go to *Settings → Add or manage your channel(s) → Create a channel*. This gives the channel its own name, and you can later add managers (you, your mom, an editor) without sharing a password.
 3. [ ] **Verify with a phone number** at youtube.com/verify. This unlocks custom thumbnails, videos longer than 15 minutes, and pinned comments/links.
-4. [ ] **Upload the profile picture** (`branding/profile.png`, 800×800) and the **banner** (`branding/banner.png`, 2560×1440).
+4. [ ] **Upload the profile picture** (`branding/UPLOAD_profile_800x800.png`, 800×800) and the **banner** (`branding/UPLOAD_banner_2560x1440.png`, 2560×1440).
 5. [ ] **Paste the description** from section 4, add the channel keywords from section 5, and add contact links.
 6. [ ] **Set upload defaults** (section 6) once, so every upload inherits them.
 7. [ ] **Create playlists** (section 7) before uploading, so each video goes into one on day 1.
 8. [ ] **Upload Ep01 and Ep02** after Mom approves them. Use the titles and descriptions in each `episodes/epXX/youtube_metadata.md`, add end screens, and pin a comment.
 9. [ ] **Set the channel trailer** (Ep01 for now) and a **watermark** (the profile logo, shown "at end of video" or "entire video").
-10. [ ] Tell me the final name. I'll then re-render Ep01 and Ep02 with the new brand mark, because both currently say "Ma'am ki Class ✏️".
+10. [x] Ep01 and Ep02 are re-rendered with the "Ma'am ki Copy ✏️" brand mark (done 16 Dec).
 
 ---
 
 ## 1. Channel name
 
-### Recommendation: **Red Pen Ma'am** ✏️ — handle `@RedPenMaam`
+### Decision: **Ma'am ki Copy** ✏️ — handle `@MaamKiCopy`
 
-*Updated 16 Dec 2026:* the first pick, "Ma'am ki Diary", is out. The handle `@Maamkidiary` belongs to **"Maamkidiary24"**, a teacher-life vlog channel started in August 2026 that also uses the same name on Instagram. YouTube search also treats "maam ki diary" as "maa ki diary", which returns 20+ unrelated "Maa ki Diary" channels. Two teacher channels with one name would split search results and word of mouth.
+*Decided 16 Dec 2026.* The earlier picks were dropped. "Ma'am ki Class" is taken. "Ma'am ki Diary" (`@Maamkidiary`) belongs to a teacher-vlog channel, and search confuses it with dozens of "Maa ki Diary" channels.
 
-Why "Red Pen Ma'am":
+Why "Ma'am ki Copy" works:
 
 | Criterion | Why it fits |
 |---|---|
-| **Free** | The handle `@RedPenMaam` has no channel, and a YouTube channel search for "red pen maam" in India shows no teacher or education channel. |
-| **Instantly says "teacher"** | Every Indian student knows the red pen: copy checking, ticks, board-exam marking. It promises "a teacher who checks your work and catches your mistakes", which is exactly what solved-question videos do. |
-| **Not boxed in** | Works for Accounts, BST, Eco, Maths and the counselling series alike. |
-| **Fits the brand we already have** | The logo's red ✓, red accents in the videos, notebook-paper style. Nothing needs redesigning. |
-| **Short, easy to say and spell** | 3 short words, works in Hindi and English, easy to say in a WhatsApp group ("Red Pen Ma'am ka video dekh"). |
+| **Free** | The handle `@MaamKiCopy` had no channel, and a YouTube channel search for "maam ki copy" in India showed no teacher or education channel with this name. The nearest names are unrelated personal channels ("Kriss ki copy", "Ansari ki copy"). |
+| **Pure Indian-school feeling** | "Copy" is what every Indian student calls their notebook. "Ma'am ki copy" is *the* notebook everyone wants to borrow before the exam: neat, complete, correct. That's exactly what each video is: her solved, neat copy of the question. |
+| **Not boxed in** | Works for Accounts, BST, Eco, Maths and the life-advice series alike. |
+| **Fits the brand we already have** | Notebook-paper visuals, handwritten font, red teacher's ✓. Nothing needs redesigning. |
+| **Easy to say in a WhatsApp group** | "Ma'am ki Copy pe dekh, Q.1 ka poora solution hai." |
 | **Keywords go elsewhere** | Research is consistent: the **channel name is a weak SEO lever**. Video titles and descriptions do the ranking, so subject keywords go in the banner, description and channel keywords. |
 
-"Ma'am ki Diary" stays as the name of the **counselling series/playlist** inside the channel. A playlist name doesn't compete with the other channel the way a channel name would.
+**Taglines that build on the name** (use on the banner, Shorts and pinned comments): *"Topper wali copy, ab sabke paas."* / *"Copy kholo, saath mein solve karo."*
+
+**Note:** "copy" can also mean copy-paste. That's harmless here, because the notebook meaning is the first one any Indian student thinks of. Just never use "copy" to mean *copying answers*: the channel is about understanding.
+
+"Ma'am ki Diary" stays as the name of the **life-advice series/playlist** inside the channel.
 
 ### Names that were checked and are taken or crowded (avoid)
-- **"Ma'am ki Class"** is **taken** by an existing channel. This is the current working name in the videos, so it must change before publishing.
+- **"Ma'am ki Class"** is **taken** by an existing channel. It was the working name in the first renders; both videos now say "Ma'am ki Copy".
 - **"Ma'am ki Diary"**: the handle `@Maamkidiary` is taken by a teacher-vlog channel, and search confuses the name with "Maa ki Diary".
 - "Seedha Hisaab" and "HisaabKitaab" are taken many times.
 
-### Alternatives (handles had no channel on 16 Dec 2026)
+### Other names considered (handles had no channel on 16 Dec 2026)
 | Name | Handle | Note |
 |---|---|---|
 | **Lal Pen Wali Ma'am** | `@LalPenWaliMaam` | Same idea in Hindi; warmer, but longer and "X wali Ma'am" is a crowded pattern |
-| **Ma'am ki Copy** | `@MaamKiCopy` | Very Indian-school ("copy check karwao"), but "copy" can read as copy-paste |
+| **Red Pen Ma'am** | `@RedPenMaam` | Strong "teacher" signal, but English and less warm |
 | **Ledger Wali Ma'am** | `@LedgerWaliMaam` | Keyword-rich, but accounts-only |
 | **Ma'am Ka Register** | `@MaamKaRegister` | Search results for it are full of "SEBI registered" finance channels |
 | **Ma'am ki Notebook** | `@MaamKiNotebook` | Safe, but plain |
 
 ### Handle rules
-Handles are 3–30 characters: letters, numbers, `.`, `_` and `-`. Keep it identical to the name: `@RedPenMaam`. If it gets taken before you claim it, the fallbacks are `@RedPenMaam.Official` and `@RedPenMaamClasses`. **Claim the matching Instagram username the same day**, even if Reels start later.
+Handles are 3–30 characters: letters, numbers, `.`, `_` and `-`. Keep it identical to the name: `@MaamKiCopy`. If it gets taken before you claim it, the fallbacks are `@MaamKiCopy.Official` and `@MaamKiCopyClasses`. **Claim the matching Instagram username (`maamkicopy`) the same day**, even if Reels start later.
 
 ---
 
 ## 2. Profile picture (logo)
 
-- **File:** `branding/profile.png` (800×800). Re-render with `node branding/render_brand.js "Name"`.
+- **File:** `branding/UPLOAD_profile_800x800.png` (800×800). Re-render with `node branding/render_brand.js "Name"`.
 - **Design:** a big handwritten **"M"** on notebook paper inside a navy ring, with a red teacher's ✓.
 - **Why this design:** YouTube shows the profile picture as a **circle at about 98×98 px**, and often smaller (24–40 px in comments and search). One bold letter plus one symbol survives that size; a full name or a photo doesn't. The red ✓ is the "teacher" signal.
 - The same mark is reused as the in-video watermark and on Instagram later, which keeps the identity consistent.
 
 ## 3. Banner
 
-- **File:** `branding/banner.png` (2560×1440). `banner_mobile_check.png` shows exactly what phones display.
+- **File:** `branding/UPLOAD_banner_2560x1440.png` (2560×1440). `preview_phone_view_DO_NOT_UPLOAD.png` shows exactly what phones display. It is only a check image: YouTube rejects it, because banners must be at least 1024×576 and this strip is 1546×423.
 - **Safe area:** everything important sits inside the centre **1546×423 px** strip. That is the area visible on every device; TVs show the full image and phones crop hard.
-- **What's on it:** the logo, the name, *what you get* ("Accounts • Business Studies • Economics • Maths | Class 11-12") and *why this channel* ("25 saal ki teacher, ab aapke phone par. Hinglish mein, aasaan bhasha mein.").
+- **What's on it:** the logo, the name, *what you get* ("Accounts • Business Studies • Economics • Maths | Class 11-12") and *why this channel* ("25+ saal ka teaching experience, ab aapke phone par. Hinglish mein, aasaan bhasha mein.").
 - Research advice for banners: say **what and who it's for in under 5 seconds**, and don't put an upload schedule on it unless you'll keep to it. A missed "New video every Monday" hurts trust.
 - **Optional:** I can rebuild both in Canva (now connected) if you want to tweak them by hand.
 
@@ -81,9 +85,9 @@ Handles are 3–30 characters: letters, numbers, `.`, `_` and `-`. Keep it ident
 The first ~100–150 characters show in search results and on the channel page before "more", so they carry the keywords and the promise. The full text is about 1,000 characters.
 
 ```
-Class 11-12 Accountancy, Business Studies, Economics aur Maths — 25 saal ki teacher se, aasaan Hinglish mein. 📒
+Class 11-12 Accountancy, Business Studies, Economics aur Maths — 25+ saal ke teaching experience ke saath, aasaan Hinglish mein. 📒
 
-Namaste bachcho! Main ek school teacher hoon. 25 saal se classroom mein Commerce aur Maths padha rahi hoon — ab wahi padhai aapke phone par, bilkul class jaisi.
+Namaste bachcho! Main ek school teacher hoon. 25+ saal se classroom mein Commerce aur Maths padha rahi hoon — ab wahi padhai aapke phone par, bilkul class jaisi.
 
 Is channel par aapko milega:
 📒 Accountancy — Journal, Ledger, Cash Book, Trial Balance, Partnership, Company Accounts — step-by-step solved questions
@@ -106,7 +110,7 @@ Subscribe karein aur bell 🔔 dabayein taaki naya lesson miss na ho.
 ## 5. Channel keywords (Studio → Settings → Channel → Basic info)
 
 ```
-class 11 accountancy, class 12 accountancy, accounts in hindi, accountancy hinglish, cash book, journal entry, ledger, partnership class 12, business studies class 12, economics class 12, class 11 maths, cbse commerce, board exam 2027, commerce classes, accounts by maam, red pen maam
+class 11 accountancy, class 12 accountancy, accounts in hindi, accountancy hinglish, cash book, journal entry, ledger, partnership class 12, business studies class 12, economics class 12, class 11 maths, cbse commerce, board exam 2027, commerce classes, accounts by maam, maam ki copy
 ```
 
 Channel keywords are a minor signal, but they're free and help YouTube classify a brand-new channel faster.
@@ -225,7 +229,7 @@ Is video mein Ma'am step by step <what> samjhaengi, ek solved question ke saath.
 ▶️ Pichhla video: <link>  |  Agla video: <link>
 
 ──────────
-Red Pen Ma'am — Class 11-12 Accountancy, Business Studies, Economics & Maths, aasaan Hinglish mein. 25 saal ki teaching, ab aapke phone par.
+Ma'am ki Copy — Class 11-12 Accountancy, Business Studies, Economics & Maths, aasaan Hinglish mein. 25+ saal ka teaching experience, ab aapke phone par.
 Subscribe 🔔 | Doubts comment mein likhiye.
 
 #Class11Accountancy #CashBook #Accountancy

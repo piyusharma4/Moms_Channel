@@ -282,7 +282,7 @@ S("end", END_SPEECH + 0.2, DUR, [
 # the balance scene ends where the end card starts
 scenes[-2]["end"] = END_SPEECH + 0.2
 
-out = {"brand": "Ma'am ki Class ✏️", "topic": "Class 11 • Accountancy • Simple Cash Book", "captionWords": 8,
+out = {"brand": "Ma'am ki Copy ✏️", "topic": "Class 11 • Accountancy • Simple Cash Book", "captionWords": 8,
        "duration": DUR, "scenes": scenes, "captions": captions}
 json.dump(out, open(os.path.join(HERE, 'scenes.json'), 'w'), ensure_ascii=False, indent=1)
 print('duration', DUR, 'scenes', len(scenes), 'captions', len(captions))

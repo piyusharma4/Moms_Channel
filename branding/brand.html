@@ -56,7 +56,7 @@ body { margin: 0; background: #888; }
 </div>
 <script>
 const q = new URLSearchParams(location.search);
-const name = q.get('name') || "*Red Pen* Ma'am";
+const name = q.get('name') || "Ma'am ki *Copy*";
 // words wrapped in *stars* are drawn in red; without stars the last word is red
 const esc = t => t.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 let html;
@@ -64,7 +64,7 @@ if (name.includes('*')) html = esc(name).replace(/\*([^*]+)\*/g, '<i>$1</i>');
 else { const parts = esc(name).split(' '); html = parts.slice(0, -1).join(' ') + ' <i>' + parts.slice(-1) + '</i>'; }
 document.getElementById('name').innerHTML = html + ' ✏️';
 document.getElementById('subs').textContent = q.get('subs') || 'Accounts • Business Studies • Economics • Maths  |  Class 11-12';
-document.getElementById('tag').innerHTML = q.get('tag') || '25 saal ki teacher, ab aapke phone par.<br><b>Hinglish mein, aasaan bhasha mein.</b>';
+document.getElementById('tag').innerHTML = q.get('tag') || '25+ saal ka teaching experience, ab aapke phone par.<br><b>Hinglish mein, aasaan bhasha mein.</b>';
 document.getElementById('logo').querySelector('.mono').textContent = q.get('mono') || 'M';
 if (q.get('badge')) document.getElementById('badgeimg').src = q.get('badge');
 // shrink any line that would spill out of the safe area (phones crop everything outside it)

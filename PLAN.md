@@ -77,7 +77,7 @@ advice. When a video touches on stress or self-harm, put India's Tele-MANAS help
 ## 5. Channel identity
 
 - **Name ideas** (check availability on YouTube and Instagram before deciding): *Ma'am ki Class*,
-  *Accounts Wali Ma'am*, *Commerce with Ma'am*, *Ma'am ki Copy*. The demo uses "Ma'am ki Class" as a placeholder.
+  *Accounts Wali Ma'am*, *Commerce with Ma'am*, *Ma'am ki Copy*. **Chosen: Ma'am ki Copy (`@MaamKiCopy`)**; see CHANNEL_SETUP.md.
 - **Visual identity:** the cream ruled-notebook page with the red margin line, a teacher's red pen, and rubber
   stamps. Every Indian student recognises it instantly. It's already built into the engine.
 - **Privacy:** a separate Google account for the channel, no face, no full name, no school name.
