@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Channel art. Rendered by branding/render_brand.js; the name and tagline come from the URL query. -->
+<style>
+@font-face { font-family: Kalam; src: url(../pipeline/engine/fonts/kalam-latin-700-normal.woff2); font-weight: 700; }
+@font-face { font-family: Kalam; src: url(../pipeline/engine/fonts/kalam-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: Poppins; src: url(../pipeline/engine/fonts/poppins-latin-600-normal.woff2); font-weight: 600; }
+@font-face { font-family: Poppins; src: url(../pipeline/engine/fonts/poppins-latin-800-normal.woff2); font-weight: 800; }
+:root { --blue: #1f4bb8; --red: #d63a2f; --ink: #222; --navy: #263a6b; --paper: #fdf8ec; --line: #c9d6ee; }
+body { margin: 0; background: #888; }
+.paper { background-color: var(--paper);
+  background-image: linear-gradient(to right, transparent var(--m), #f08a8a var(--m), #f08a8a calc(var(--m) + 4px), transparent calc(var(--m) + 4px)),
+                    repeating-linear-gradient(to bottom, transparent 0 calc(var(--gap) - 3px), var(--line) calc(var(--gap) - 3px) var(--gap)); }
+
+/* ---------- profile picture: 800 x 800, shown as a circle at ~98 px ---------- */
+#logo { width: 800px; height: 800px; position: relative; overflow: hidden; --m: 150px; --gap: 100px; }
+#logo .ring { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 34px var(--navy); }
+#logo .mono { position: absolute; left: 0; right: 0; top: 70px; text-align: center; font-family: Kalam; font-weight: 700;
+  font-size: 520px; line-height: 1; color: var(--blue); letter-spacing: -10px; }
+#logo .tick { position: absolute; left: 470px; top: 470px; font-family: Kalam; font-weight: 700; font-size: 230px; color: var(--red); transform: rotate(8deg); }
+
+/* ---------- banner: 2560 x 1440; everything important inside the centred 1546 x 423 safe area ---------- */
+#banner { width: 2560px; height: 1440px; position: relative; overflow: hidden; --m: 300px; --gap: 72px; }
+#banner .safe { position: absolute; left: 507px; top: 508px; width: 1546px; height: 423px; display: flex; align-items: center; gap: 46px; }
+#banner .safe.debug { outline: 4px dashed magenta; }
+#banner .badge { flex: 0 0 300px; height: 300px; border-radius: 50%; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.15); }
+#banner .badge img { width: 100%; height: 100%; }
+#banner .txt { flex: 1; }
+#banner .name { font-family: Kalam; font-weight: 700; font-size: 150px; line-height: 1; color: var(--blue); white-space: nowrap; }
+#banner .name i { font-style: normal; color: var(--red); }
+#banner .subs { font-family: Poppins; font-weight: 800; font-size: 44px; color: var(--navy); margin-top: 18px; white-space: nowrap; }
+#banner .tag { font-family: Kalam; font-weight: 700; font-size: 46px; color: #444; margin-top: 12px; white-space: nowrap; }
+#banner .tag b { background: linear-gradient(transparent 55%, #ffe066 55%); font-weight: 700; }
+/* decorations outside the safe area: visible on TV / desktop, harmless if cropped */
+#banner .deco { position: absolute; white-space: nowrap; font-family: Kalam; font-weight: 700; color: rgba(31,75,184,.16); }
+</style>
+</head>
+<body>
+<div id="logo" class="paper"><div class="mono">M</div><div class="tick">✓</div><div class="ring"></div></div>
+
+<div id="banner" class="paper">
+  <div class="deco" style="left:360px; top:150px; font-size:90px; transform:rotate(-6deg)">Dr. = Cash aaya</div>
+  <div class="deco" style="left:1820px; top:170px; font-size:90px; transform:rotate(5deg)">Cr. = Cash gaya</div>
+  <div class="deco" style="left:420px; top:1130px; font-size:84px; transform:rotate(4deg)">Demand ↑ Price ↑</div>
+  <div class="deco" style="left:1480px; top:1130px; font-size:80px; transform:rotate(-4deg)">Assets = Liabilities + Capital</div>
+  <div class="safe">
+    <div class="badge"><img id="badgeimg"></div>
+    <div class="txt">
+      <div class="name" id="name"></div>
+      <div class="subs" id="subs"></div>
+      <div class="tag" id="tag"></div>
+    </div>
+  </div>
+</div>
+<script>
+const q = new URLSearchParams(location.search);
+const name = q.get('name') || "Ma'am ki Diary";
+const parts = name.split(' ');
+document.getElementById('name').innerHTML = parts.slice(0, -1).join(' ') + ' <i>' + parts.slice(-1) + '</i> ✏️';
+document.getElementById('subs').textContent = q.get('subs') || 'Accounts • Business Studies • Economics • Maths  |  Class 11-12';
+document.getElementById('tag').innerHTML = q.get('tag') || '25 saal ki teacher, ab aapke phone par. <b>Hinglish mein, aasaan bhasha mein.</b>';
+document.getElementById('logo').querySelector('.mono').textContent = q.get('mono') || 'M';
+if (q.get('badge')) document.getElementById('badgeimg').src = q.get('badge');
+if (q.get('debug')) document.querySelector('.safe').classList.add('debug');
+</script>
+</body>
+</html>
