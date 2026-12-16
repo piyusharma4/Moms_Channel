@@ -1,5 +1,7 @@
 # Episode 1: Introduction to Accountancy (Mom's first recording)
 
+> **Not uploading (16 Dec 2026):** decided to launch with Ep02; the voice quality on this recording is weaker. Kept for reference.
+
 **Title:**
 Accounts Aap Bachpan Se Kar Rahe Ho! 🍬 | Introduction to Accountancy | Class 11 Commerce
 

@@ -2,7 +2,7 @@
  "brand": "Ma'am ki Copy ✏️",
  "topic": "Class 11 • Accountancy • Simple Cash Book",
  "captionWords": 8,
- "duration": 428.24,
+ "duration": 440.24,
  "scenes": [
   {
    "id": "intro",
@@ -1140,35 +1140,54 @@
   {
    "id": "end",
    "start": 424.44,
-   "end": 428.24,
+   "end": 440.24,
    "items": [
     {
      "type": "text",
      "text": "Thank you bacchon 🙏",
      "font": "head",
-     "x": 960,
-     "y": 330,
-     "size": 100,
+     "x": 610,
+     "y": 250,
+     "size": 80,
      "t": 424.54
     },
     {
      "type": "text",
      "text": "Practice: ye question khud banao ✍️",
-     "x": 960,
-     "y": 520,
-     "size": 64,
+     "x": 610,
+     "y": 410,
+     "size": 50,
      "t": 425.04,
      "dur": 0.9
     },
     {
      "type": "stamp",
      "text": "Answer check: Balance = ₹2,012",
-     "x": 960,
-     "y": 700,
-     "size": 46,
+     "x": 610,
+     "y": 550,
+     "size": 44,
      "color": "green",
      "rot": -3,
      "t": 426.14
+    },
+    {
+     "type": "text",
+     "text": "Agla video yahan dekho 👉",
+     "font": "head",
+     "x": 610,
+     "y": 740,
+     "size": 60,
+     "color": "red",
+     "t": 427.24
+    },
+    {
+     "type": "text",
+     "text": "Subscribe karo 🔔 taaki agla sawaal miss na ho",
+     "x": 610,
+     "y": 860,
+     "size": 38,
+     "color": "#444",
+     "t": 427.84000000000003
     }
    ]
   }

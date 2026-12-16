@@ -6,7 +6,7 @@ easy to look up; D() maps them onto the edited audio (voice_edit.wav) through ed
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 M = json.load(open(os.path.join(HERE, 'edit_map.json')))
-TAIL = 4.0  # seconds of silence appended for the end card
+TAIL = 16.0  # seconds of silence appended for the end card; YouTube end-screen elements sit on its right half
 
 
 def D(t):
@@ -273,11 +273,15 @@ S("balance", D(462.65), DUR, [
     {"type": "text", "text": "c/d = **carried down**   •   b/d = **brought down**", "x": 960, "y": 165, "size": 52, "t": D(472.8), "out": D(486.1)},
     {"type": "text", "text": "May ki Cash Book yahin se continue ➡️", "x": 960, "y": 165, "size": 56, "t": D(486.2), "out": END_SPEECH + 0.2},
 ])
-# end card (over the last seconds)
-S("end", END_SPEECH + 0.2, DUR, [
-    {"type": "text", "text": "Thank you bacchon 🙏", "font": "head", "x": 960, "y": 330, "size": 100, "t": END_SPEECH + 0.3},
-    {"type": "text", "text": "Practice: ye question khud banao ✍️", "x": 960, "y": 520, "size": 64, "t": END_SPEECH + 0.8, "dur": 0.9},
-    {"type": "stamp", "text": "Answer check: Balance = ₹2,012", "x": 960, "y": 700, "size": 46, "color": "green", "rot": -3, "t": END_SPEECH + 1.9},
+# end card (over the last seconds). Content stays on the left half: YouTube's end-screen elements
+# (next-video tile + subscribe button) are placed over the empty right half in YouTube Studio.
+E = END_SPEECH
+S("end", E + 0.2, DUR, [
+    {"type": "text", "text": "Thank you bacchon 🙏", "font": "head", "x": 610, "y": 250, "size": 80, "t": E + 0.3},
+    {"type": "text", "text": "Practice: ye question khud banao ✍️", "x": 610, "y": 410, "size": 50, "t": E + 0.8, "dur": 0.9},
+    {"type": "stamp", "text": "Answer check: Balance = ₹2,012", "x": 610, "y": 550, "size": 44, "color": "green", "rot": -3, "t": E + 1.9},
+    {"type": "text", "text": "Agla video yahan dekho 👉", "font": "head", "x": 610, "y": 740, "size": 60, "color": "red", "t": E + 3.0},
+    {"type": "text", "text": "Subscribe karo 🔔 taaki agla sawaal miss na ho", "x": 610, "y": 860, "size": 38, "color": "#444", "t": E + 3.6},
 ])
 # the balance scene ends where the end card starts
 scenes[-2]["end"] = END_SPEECH + 0.2

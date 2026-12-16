@@ -15,8 +15,8 @@ This is the plan for creating the channel this weekend. It covers what to name i
 5. [ ] **Paste the description** from section 4, add the channel keywords from section 5, and add contact links.
 6. [ ] **Set upload defaults** (section 6) once, so every upload inherits them.
 7. [ ] **Create playlists** (section 7) before uploading, so each video goes into one on day 1.
-8. [ ] **Upload Ep01 and Ep02** after Mom approves them. Use the titles and descriptions in each `episodes/epXX/youtube_metadata.md`, add end screens, and pin a comment.
-9. [ ] **Set the channel trailer** (Ep01 for now) and a **watermark** (the profile logo, shown "at end of video" or "entire video").
+8. [ ] **Upload Ep02 as the first video** (Ep01 is shelved because of its voice quality). Follow `episodes/ep02/youtube_metadata.md` step by step.
+9. [ ] **Set the channel trailer** (Ep02 for now) and a **watermark** (the profile logo, shown "at end of video" or "entire video").
 10. [x] Ep01 and Ep02 are re-rendered with the "Ma'am ki Copy ✏️" brand mark (done 16 Dec).
 
 ---
@@ -132,7 +132,7 @@ Channel keywords are a minor signal, but they're free and help YouTube classify 
 - **Country:** India. This matters for local discovery and payments later.
 
 **Studio → Customization**
-- **Layout:** set the trailer (Ep01) for non-subscribers, a featured video for returning viewers, and featured sections: playlists in order (Class 11 Accounts, Class 12 Accounts, …).
+- **Layout:** set the trailer (Ep02) for non-subscribers, a featured video for returning viewers, and featured sections: playlists in order (Class 11 Accounts, Class 12 Accounts, …).
 - **Branding:** profile picture, banner, watermark.
 - **Basic info:** name, handle, description, links (Instagram later), contact email.
 
@@ -197,7 +197,7 @@ CBSE Class 12 boards run about **16 Feb – 9 Apr 2027**. Search interest in Cla
 | Video | Title |
 |---|---|
 | Ep01 | Accountancy Kya Hai? Basics Ekdum Shuru Se 📒 \| Class 11 Accountancy Chapter 1 |
-| Ep02 | Simple Cash Book Kaise Banate Hain? Q.1 Solved \| Class 11 Accountancy (shorter alternative to the one in `ep02/youtube_metadata.md`; test both) |
+| Ep02 | Simple Cash Book Kaise Banate Hain? Q.1 Solved \| Class 11 Accountancy (the final title; see `ep02/youtube_metadata.md`) |
 | Next | Journal Entry Kaise Karein? Dr/Cr Ka Easy Rule \| Class 11 Accountancy |
 | Next | Ledger Posting Step by Step \| Journal se Ledger \| Class 11 Accounts |
 | Next | Goodwill Kaise Calculate Karein? Super Profit Method \| Class 12 Accountancy |
