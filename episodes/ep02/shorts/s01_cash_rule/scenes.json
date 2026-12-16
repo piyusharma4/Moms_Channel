@@ -1,0 +1,262 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "duration": 41.26,
+ "brand": "Ma'am ki Copy ✏️",
+ "captionWords": 6,
+ "hideProgress": true,
+ "css": "\n#caption { bottom: 430px; max-width: 900px; font-size: 52px; padding: 12px 28px 14px; }\n#brand { top: 180px; left: 50%; right: auto; transform: translateX(-50%); font-size: 34px; }\n",
+ "scenes": [
+  {
+   "id": "rule",
+   "start": -0.5,
+   "end": 38.06,
+   "items": [
+    {
+     "type": "text",
+     "text": "Cash Book entry:",
+     "font": "head",
+     "x": 540,
+     "y": 330,
+     "size": 70,
+     "t": 0.0,
+     "write": false,
+     "out": 3.8
+    },
+    {
+     "type": "text",
+     "text": "**Debit** ya __Credit__? 🤔",
+     "font": "head",
+     "x": 540,
+     "y": 440,
+     "size": 84,
+     "t": 0.0,
+     "write": false,
+     "out": 3.8
+    },
+    {
+     "type": "emoji",
+     "text": "📒",
+     "x": 540,
+     "y": 800,
+     "size": 240,
+     "t": -0.5,
+     "out": 1.6
+    },
+    {
+     "type": "emoji",
+     "text": "💰",
+     "x": 540,
+     "y": 760,
+     "size": 220,
+     "t": 1.9,
+     "out": 3.8
+    },
+    {
+     "type": "text",
+     "text": "Cash = **Asset**",
+     "font": "head",
+     "x": 540,
+     "y": 1000,
+     "size": 96,
+     "t": 2.1,
+     "dur": 0.6,
+     "out": 3.8
+    },
+    {
+     "type": "text",
+     "text": "Cash = **Asset** 💰",
+     "font": "head",
+     "x": 540,
+     "y": 300,
+     "size": 76,
+     "t": 3.87
+    },
+    {
+     "type": "card",
+     "title": "⬆️ Debit (Dr.)",
+     "sub": "left side",
+     "icon": "",
+     "color": "blue",
+     "x": 110,
+     "y": 400,
+     "w": 860,
+     "h": 360,
+     "t": 11.01,
+     "tilt": -1,
+     "hl": [
+      [
+       11.01,
+       15.0
+      ],
+      [
+       23.18,
+       30.3
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Asset **increase**",
+       "t": 12.0
+      },
+      {
+       "text": "Cash **aaya** business mein 💵",
+       "t": 25.2
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "⬇️ Credit (Cr.)",
+     "sub": "right side",
+     "icon": "",
+     "color": "red",
+     "x": 110,
+     "y": 800,
+     "w": 860,
+     "h": 360,
+     "t": 15.11,
+     "tilt": 0.8,
+     "hl": [
+      [
+       15.11,
+       17.7
+      ],
+      [
+       30.61,
+       38.0
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Asset __decrease__",
+       "t": 15.9
+      },
+      {
+       "text": "Cash __gaya__ business se 💸",
+       "t": 32.3
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Cash Book ka rule ✅",
+     "x": 540,
+     "y": 1240,
+     "size": 44,
+     "color": "purple",
+     "rot": -3,
+     "t": 18.3
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 38.06,
+   "end": 41.76,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab aap batao 👇",
+     "font": "head",
+     "x": 540,
+     "y": 420,
+     "size": 84,
+     "t": 38.11,
+     "dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Cash **bank** mein jama kiya 🏦",
+     "x": 540,
+     "y": 620,
+     "size": 64,
+     "t": 38.46,
+     "dur": 0.6
+    },
+    {
+     "type": "text",
+     "text": "**Dr.** ya __Cr.__?",
+     "font": "head",
+     "x": 540,
+     "y": 790,
+     "size": 120,
+     "t": 38.96,
+     "dur": 0.4
+    },
+    {
+     "type": "stamp",
+     "text": "Comment karo 💬",
+     "x": 540,
+     "y": 1010,
+     "size": 56,
+     "color": "green",
+     "rot": -4,
+     "t": 39.56
+    },
+    {
+     "type": "text",
+     "text": "Poora Q.1 solved: channel par 📒",
+     "x": 540,
+     "y": 1200,
+     "size": 44,
+     "color": "#555",
+     "t": 39.260000000000005,
+     "dur": 0.7
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.0,
+   "e": 1.87,
+   "text": "Bataiye, Cash hamara kya hai?"
+  },
+  {
+   "s": 1.87,
+   "e": 3.78,
+   "text": "Cash hamara **Asset** hai."
+  },
+  {
+   "s": 3.87,
+   "e": 10.92,
+   "text": "Aur Accounting Rule ke according, Cash agar hamara Asset hai, toh Assets ka rule hota hai"
+  },
+  {
+   "s": 11.01,
+   "e": 14.92,
+   "text": "ki jab Assets **increase** hoti hain, toh wo **Debit side** aati hain,"
+  },
+  {
+   "s": 15.11,
+   "e": 17.68,
+   "text": "aur jab wo __decrease__ hoti hain, toh wo __Credit side__ aati hain."
+  },
+  {
+   "s": 17.97,
+   "e": 22.89,
+   "text": "Toh hum Cash Book mein transactions Debit aur Credit ke rule ke hisaab se daalte hain."
+  },
+  {
+   "s": 23.18,
+   "e": 28.99,
+   "text": "Jis transaction se hamara Cash **increase** ho raha hai, business mein badh raha hai,"
+  },
+  {
+   "s": 29.09,
+   "e": 30.23,
+   "text": "use hum **Debit side** lenge,"
+  },
+  {
+   "s": 30.61,
+   "e": 35.85,
+   "text": "aur jis transaction se Cash business se bahar ja raha hai, __decrease__ ho raha hai,"
+  },
+  {
+   "s": 35.94,
+   "e": 37.94,
+   "text": "use hum __Credit side__ lenge."
+  }
+ ]
+}

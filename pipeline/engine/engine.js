@@ -6,6 +6,8 @@
   const W = S.width || 1920, H = S.height || 1080;
   const stage = document.getElementById('stage');
   stage.style.width = W + 'px'; stage.style.height = H + 'px';
+  // optional per-video CSS (e.g. vertical Shorts move captions/brand into the phone safe zone)
+  if (S.css) { const st = document.createElement('style'); st.textContent = S.css; document.head.appendChild(st); }
   const C = { blue: 'var(--blue)', red: 'var(--red)', green: 'var(--green)', orange: 'var(--orange)', purple: 'var(--purple)', ink: 'var(--ink)' };
   const col = c => C[c] || c || 'var(--ink)';
   const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
