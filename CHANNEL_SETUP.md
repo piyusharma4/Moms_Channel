@@ -1,4 +1,4 @@
-# Channel Setup Playbook — "Ma'am ki Diary"
+# Channel Setup Playbook — "Red Pen Ma'am"
 
 This is the plan for creating the channel this weekend. It covers what to name it, how to set it up, and how to title, describe and thumbnail every video. Sources are listed at the bottom. Where research disagrees, the conflict is noted and the choice explained.
 
@@ -8,7 +8,7 @@ This is the plan for creating the channel this weekend. It covers what to name i
 
 ## 0. Weekend checklist (do these in order)
 
-1. [ ] **Search YouTube for "Ma'am ki Diary"** (and the handle `@MaamKiDiary`) right before creating, to confirm it's still free.
+1. [ ] **Claim the handle `@RedPenMaam` first** (and the Instagram username `redpenmaam`). Handles are first come, first served.
 2. [ ] **Create the channel as a Brand Account**, not as your personal name. In YouTube, go to *Settings → Add or manage your channel(s) → Create a channel*. This gives the channel its own name, and you can later add managers (you, your mom, an editor) without sharing a password.
 3. [ ] **Verify with a phone number** at youtube.com/verify. This unlocks custom thumbnails, videos longer than 15 minutes, and pinned comments/links.
 4. [ ] **Upload the profile picture** (`branding/profile.png`, 800×800) and the **banner** (`branding/banner.png`, 2560×1440).
@@ -23,29 +23,39 @@ This is the plan for creating the channel this weekend. It covers what to name i
 
 ## 1. Channel name
 
-### Recommendation: **Ma'am ki Diary** ✏️ — handle `@MaamKiDiary`
+### Recommendation: **Red Pen Ma'am** ✏️ — handle `@RedPenMaam`
 
-Why this name:
+*Updated 16 Dec 2026:* the first pick, "Ma'am ki Diary", is out. The handle `@Maamkidiary` belongs to **"Maamkidiary24"**, a teacher-life vlog channel started in August 2026 that also uses the same name on Instagram. YouTube search also treats "maam ki diary" as "maa ki diary", which returns 20+ unrelated "Maa ki Diary" channels. Two teacher channels with one name would split search results and word of mouth.
+
+Why "Red Pen Ma'am":
 
 | Criterion | Why it fits |
 |---|---|
-| **Unique / searchable** | A NexLev YouTube search found **no channel with this name**; the closest is an unrelated "Mama ki Dairy". A unique name makes the channel #1 when someone searches it, which a generic name never achieves. |
-| **Not boxed in** | Covers Accounts, BST, Eco, Maths *and* the counselling/"life advice" pillar. "Ma'am ki Diary" literally becomes the name of that series. |
-| **Faceless-friendly persona** | "Ma'am" says teacher; "Diary" says personal, warm, handwritten. That matches the notebook-paper visual style already used in the videos. |
-| **Easy to say and remember** | Three short words, Hinglish, easy to say aloud ("Ma'am ki Diary pe dekha"). Word of mouth matters in school/WhatsApp groups. |
-| **Keywords go elsewhere** | Research is consistent: the **channel name is a weak SEO lever**. Video titles and descriptions do the ranking. So the subject keywords go in the banner, the description and the channel keywords, not the name. |
+| **Free** | The handle `@RedPenMaam` has no channel, and a YouTube channel search for "red pen maam" in India shows no teacher or education channel. |
+| **Instantly says "teacher"** | Every Indian student knows the red pen: copy checking, ticks, board-exam marking. It promises "a teacher who checks your work and catches your mistakes", which is exactly what solved-question videos do. |
+| **Not boxed in** | Works for Accounts, BST, Eco, Maths and the counselling series alike. |
+| **Fits the brand we already have** | The logo's red ✓, red accents in the videos, notebook-paper style. Nothing needs redesigning. |
+| **Short, easy to say and spell** | 3 short words, works in Hindi and English, easy to say in a WhatsApp group ("Red Pen Ma'am ka video dekh"). |
+| **Keywords go elsewhere** | Research is consistent: the **channel name is a weak SEO lever**. Video titles and descriptions do the ranking, so subject keywords go in the banner, description and channel keywords. |
 
-### Names that were checked and are already taken or crowded (avoid)
+"Ma'am ki Diary" stays as the name of the **counselling series/playlist** inside the channel. A playlist name doesn't compete with the other channel the way a channel name would.
+
+### Names that were checked and are taken or crowded (avoid)
 - **"Ma'am ki Class"** is **taken** by an existing channel. This is the current working name in the videos, so it must change before publishing.
+- **"Ma'am ki Diary"**: the handle `@Maamkidiary` is taken by a teacher-vlog channel, and search confuses the name with "Maa ki Diary".
 - "Seedha Hisaab" and "HisaabKitaab" are taken many times.
-- "X Ma'am" / "X wali Ma'am" is a crowded pattern; it's hard to stand out.
 
-### Alternatives (also appeared free)
-- **Ledger Wali Ma'am**: very keyword-rich and instantly says "accounts", but it boxes the channel into accounts only.
-- **Ma'am Ka Register**: same school-notebook feel, slightly less warm than "Diary".
+### Alternatives (handles had no channel on 16 Dec 2026)
+| Name | Handle | Note |
+|---|---|---|
+| **Lal Pen Wali Ma'am** | `@LalPenWaliMaam` | Same idea in Hindi; warmer, but longer and "X wali Ma'am" is a crowded pattern |
+| **Ma'am ki Copy** | `@MaamKiCopy` | Very Indian-school ("copy check karwao"), but "copy" can read as copy-paste |
+| **Ledger Wali Ma'am** | `@LedgerWaliMaam` | Keyword-rich, but accounts-only |
+| **Ma'am Ka Register** | `@MaamKaRegister` | Search results for it are full of "SEBI registered" finance channels |
+| **Ma'am ki Notebook** | `@MaamKiNotebook` | Safe, but plain |
 
 ### Handle rules
-Handles are 3–30 characters: letters, numbers, `.`, `_` and `-`. Keep it identical to the name: `@MaamKiDiary`. Fallbacks: `@MaamKiDiary.Official`, `@MaamKiDiaryClasses`.
+Handles are 3–30 characters: letters, numbers, `.`, `_` and `-`. Keep it identical to the name: `@RedPenMaam`. If it gets taken before you claim it, the fallbacks are `@RedPenMaam.Official` and `@RedPenMaamClasses`. **Claim the matching Instagram username the same day**, even if Reels start later.
 
 ---
 
@@ -96,7 +106,7 @@ Subscribe karein aur bell 🔔 dabayein taaki naya lesson miss na ho.
 ## 5. Channel keywords (Studio → Settings → Channel → Basic info)
 
 ```
-class 11 accountancy, class 12 accountancy, accounts in hindi, accountancy hinglish, cash book, journal entry, ledger, partnership class 12, business studies class 12, economics class 12, class 11 maths, cbse commerce, board exam 2027, commerce classes, accounts by maam, maam ki diary
+class 11 accountancy, class 12 accountancy, accounts in hindi, accountancy hinglish, cash book, journal entry, ledger, partnership class 12, business studies class 12, economics class 12, class 11 maths, cbse commerce, board exam 2027, commerce classes, accounts by maam, red pen maam
 ```
 
 Channel keywords are a minor signal, but they're free and help YouTube classify a brand-new channel faster.
@@ -215,7 +225,7 @@ Is video mein Ma'am step by step <what> samjhaengi, ek solved question ke saath.
 ▶️ Pichhla video: <link>  |  Agla video: <link>
 
 ──────────
-Ma'am ki Diary — Class 11-12 Accountancy, Business Studies, Economics & Maths, aasaan Hinglish mein. 25 saal ki teaching, ab aapke phone par.
+Red Pen Ma'am — Class 11-12 Accountancy, Business Studies, Economics & Maths, aasaan Hinglish mein. 25 saal ki teaching, ab aapke phone par.
 Subscribe 🔔 | Doubts comment mein likhiye.
 
 #Class11Accountancy #CashBook #Accountancy
