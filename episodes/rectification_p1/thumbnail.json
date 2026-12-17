@@ -1,0 +1,96 @@
+{
+ "brand": "Ma'am ki Copy ✏️",
+ "captions": [],
+ "duration": 10,
+ "hideProgress": true,
+ "scenes": [
+  {
+   "id": "thumb",
+   "start": 0,
+   "end": 99,
+   "items": [
+    {
+     "type": "text",
+     "text": "RECTIFICATION",
+     "font": "head",
+     "x": 760,
+     "y": 200,
+     "size": 190,
+     "color": "blue",
+     "t": 0,
+     "write": false,
+     "overlapOK": true
+    },
+    {
+     "type": "text",
+     "text": "of Errors ✂️ galti sudharo",
+     "x": 760,
+     "y": 395,
+     "size": 100,
+     "t": 0,
+     "write": false
+    },
+    {
+     "type": "jbox",
+     "title": "Class 11 • Simple Errors",
+     "color": "red",
+     "x": 110,
+     "y": 510,
+     "w": 1260,
+     "fs": 92,
+     "t": 0,
+     "rows": [
+      {
+       "text": "Raman's A/c Dr.",
+       "dr": "2,000",
+       "cr": "",
+       "t": 0,
+       "strike": 0
+      },
+      {
+       "text": "Ram's A/c Dr. ✅",
+       "dr": "2,000",
+       "cr": "",
+       "t": 0,
+       "hl": [
+        [
+         0,
+         99
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "emoji",
+     "text": "🛠️",
+     "x": 1640,
+     "y": 430,
+     "size": 300,
+     "t": 0
+    },
+    {
+     "type": "stamp",
+     "text": "Part 1",
+     "x": 1630,
+     "y": 800,
+     "size": 92,
+     "color": "green",
+     "rot": -8,
+     "t": 0
+    },
+    {
+     "type": "stamp",
+     "text": "6 examples solved",
+     "x": 740,
+     "y": 975,
+     "size": 58,
+     "color": "purple",
+     "rot": -2,
+     "t": 0
+    }
+   ]
+  }
+ ],
+ "css": ".jb-row { grid-template-columns: minmax(0,1fr) 300px 60px !important; } .jb-hd > div:nth-child(3) { visibility: hidden; }"
+}

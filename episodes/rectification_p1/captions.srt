@@ -1,0 +1,528 @@
+1
+00:00:00,000 --> 00:00:02,120
+Hello bacchon, kaise ho aap?
+
+2
+00:00:02,220 --> 00:00:05,680
+Aaj hum jo chapter karne wale hain, uska naam hai Rectification of Errors.
+
+3
+00:00:05,680 --> 00:00:08,180
+Rectification of Errors ka kya matlab hota hai?
+
+4
+00:00:08,180 --> 00:00:10,010
+Iska matlab hota hai: galtiyon ko sudharna.
+
+5
+00:00:10,390 --> 00:00:14,140
+Hum jab accounts banate hain, toh bahut baar galtiyan ho jaati hain.
+
+6
+00:00:14,140 --> 00:00:18,090
+Jab galtiyan ho jaati hain, toh usko hum ya toh theek karne ke liye
+
+7
+00:00:18,090 --> 00:00:20,870
+uske upar whitener laga dein, dobara se likh dein,
+
+8
+00:00:20,870 --> 00:00:23,860
+wo kaat dein, uske upar overwrite kar dein...
+
+9
+00:00:23,860 --> 00:00:25,970
+lekin accounts mein aisa allowed nahi hota hai.
+
+10
+00:00:25,970 --> 00:00:31,360
+Isliye hum kya karte hain? Uske liye alag se Journal Entries pass kar dete hain,
+
+11
+00:00:31,360 --> 00:00:34,630
+un galtiyon ko sudharne ke liye, rectify karne ke liye.
+
+12
+00:00:34,630 --> 00:00:40,680
+Toh hum is chapter mein wahi padhenge, ki kis tarah se accounts mein ki gayi galtiyon ko rectify kiya jaata hai.
+
+13
+00:00:40,680 --> 00:00:44,720
+Accounts mein jab hum galtiyan karte hain, toh humein Journal Entry karni hoti hai.
+
+14
+00:00:44,720 --> 00:00:49,620
+Isliye is chapter ko samajhne ke liye aapko Journal Entry aana bahut zaroori hai.
+
+15
+00:00:49,850 --> 00:00:54,010
+Is chapter ko karne ke liye hum saare errors ko four categories mein divide karenge,
+
+16
+00:00:54,010 --> 00:00:59,670
+aur har category ke alag-alag example karke aapko main samjhaungi.
+
+17
+00:01:00,370 --> 00:01:04,310
+Pehli type ka jo error hota hai, use hum Simple Error bolte hain.
+
+18
+00:01:04,310 --> 00:01:09,190
+Ye aisa error hota hai, ye aisi galti hoti hai, jo sirf ek account par
+
+19
+00:01:09,190 --> 00:01:15,460
+effect daalti hai, aur usse related jitne bhi account hote hain, un par iska koi effect nahi hota hai.
+
+20
+00:01:15,560 --> 00:01:20,460
+Is cheez ko samjhane ke liye main aapko ye chaar-paanch example batati hoon,
+
+21
+00:01:20,460 --> 00:01:24,790
+aur aap mere saath-saath isko kariye, toh aapko samajh aa jaayega.
+
+22
+00:01:25,500 --> 00:01:26,560
+Example number 1:
+
+23
+00:01:27,070 --> 00:01:34,280
+A credit sale of ₹2,000 to Ram was posted to Raman's account.
+
+24
+00:01:34,280 --> 00:01:39,280
+Dekhiye, a credit sale of ₹2,000 to Ram... jo bhi aapko aisa question milega,
+
+25
+00:01:39,280 --> 00:01:42,260
+jab bhi aap rectification ka question karenge,
+
+26
+00:01:42,260 --> 00:01:46,390
+aapko jo starting ka first half hai, usmein correct entry mil jaayegi,
+
+27
+00:01:46,390 --> 00:01:49,630
+ki humein actually mein karna kya chahiye tha.
+
+28
+00:01:49,630 --> 00:01:54,010
+Toh jab aap ye question solve karenge, toh aap kya karenge? Working note mein,
+
+29
+00:01:54,010 --> 00:01:59,260
+correct entry banayenge, uske baad aap wrong entry banayenge,
+
+30
+00:01:59,260 --> 00:02:03,630
+phir un dono entry ke base par hum rectified entry banayenge.
+
+31
+00:02:03,630 --> 00:02:08,090
+Toh sabse pehle correct entry banane ke liye aap kya karenge? Ye jo question aapko diya,
+
+32
+00:02:08,090 --> 00:02:10,400
+iske first half mein aapko correct entry mil jaayegi.
+
+33
+00:02:10,400 --> 00:02:12,710
+Aap sabse pehle aage na padhein, aur uski correct entry pass kar dein.
+
+34
+00:02:12,760 --> 00:02:16,160
+A credit sale of ₹2,000 to Ram:
+
+35
+00:02:16,460 --> 00:02:21,580
+credit sale ki hai Ram ko, hamari correct entry banegi: Ram's A/c Dr. To Sales,
+
+36
+00:02:21,580 --> 00:02:25,730
+₹2,000. 2,000 debit mein aayega, 2,000 credit mein aayega.
+
+37
+00:02:25,730 --> 00:02:30,540
+Aage question hai: posted to Raman's account. Humne kya galti kar di?
+
+38
+00:02:30,540 --> 00:02:35,350
+Humne usko Raman ke account mein post kar diya, Raman ke account mein post kar diya,
+
+39
+00:02:35,350 --> 00:02:38,240
+jabki humne Ram ke account mein likhna tha.
+
+40
+00:02:38,240 --> 00:02:41,990
+Toh iska matlab kya hua? Ki jo Ram humne name likhna tha,
+
+41
+00:02:41,990 --> 00:02:46,790
+ab uski jagah wrong entry hum karenge. Toh usmein hum likhenge:
+
+42
+00:02:46,890 --> 00:02:52,270
+Raman Dr. To Sales, 2,000, 2,000. Dono mein aa jaayega, debit aur credit mein.
+
+43
+00:02:52,310 --> 00:02:56,420
+Ab dekhein, isko rectify kaise karna hai? Is entry mein kuch common hai:
+
+44
+00:02:56,420 --> 00:03:01,770
+To Sales 2,000 pehli entry mein bhi credit ho raha hai, aur To Sales 2,000
+
+45
+00:03:01,770 --> 00:03:04,950
+doosri entry mein bhi credit ho raha hai. Matlab correct entry mein bhi
+
+46
+00:03:04,950 --> 00:03:10,330
+To Sales credit ho raha hai, aur wrong entry mein bhi To Sales credit ho raha hai. Aap ise hata dijiye.
+
+47
+00:03:10,430 --> 00:03:15,620
+Agar aap ise hatate hain, toh ab hamare paas bachta hai Ram Dr. 2,000 aur Raman Dr. 2,000.
+
+48
+00:03:15,620 --> 00:03:21,490
+Ab dekhein, agar hamari galti hui hai, toh jo correct hai, use toh humein correct hi rakhna padega,
+
+49
+00:03:21,560 --> 00:03:25,680
+means wo jis place par hai, jahan hai: debit hai toh debit hi karna hoga,
+
+50
+00:03:25,680 --> 00:03:30,160
+credit hai toh credit hi karna hoga. Lekin jo wrong hai, uski side humein
+
+51
+00:03:30,160 --> 00:03:34,240
+change karni padegi. Tab hi wo rectify hoga, tab hi wo galti sudhregi.
+
+52
+00:03:34,240 --> 00:03:37,740
+Ki ye debit tha, ab hum use credit karte hain; credit hai, toh use debit karte hain.
+
+53
+00:03:37,740 --> 00:03:41,430
+Toh hamara sahi ho jaayega, jo galti humne kari thi.
+
+54
+00:03:41,430 --> 00:03:44,410
+Toh ab is entry mein hamare paas Ram Dr. bacha hai.
+
+55
+00:03:44,410 --> 00:03:49,370
+Toh aap sabse pehle correct entry ki taraf dhyaan denge: Ram debit hai, use aapko nahi hilana hai.
+
+56
+00:03:49,370 --> 00:03:53,220
+Toh hum rectified entry bana rahe hain: Ram's A/c Dr.,
+
+57
+00:03:53,220 --> 00:03:58,020
+aur jo Raman Dr. bacha hua tha, usko aap credit kar denge: To Raman. Theek hai?
+
+58
+00:03:58,220 --> 00:04:01,490
+2,000, 2,000. Aur ye hamari ban gayi rectified entry.
+
+59
+00:04:01,680 --> 00:04:05,430
+Aapko exam mein marks sirf is rectified entry ke milenge.
+
+60
+00:04:05,430 --> 00:04:09,270
+Ye correct entry aur wrong entry, jo aapko banani hai, ye working note mein banani hai,
+
+61
+00:04:09,270 --> 00:04:14,080
+ye aapki apni calculation ya help ke liye hai. Theek hai?
+
+62
+00:04:14,080 --> 00:04:18,500
+Ab aapne rectified entry banayi hai: Ram Dr. To Raman, 2,000, 2,000.
+
+63
+00:04:18,680 --> 00:04:23,700
+Iski aap narration likh denge: A credit sale of ₹2,000 to Ram was posted to Raman's account,
+
+64
+00:04:23,700 --> 00:04:27,520
+aur ek word aur add kar denge: now corrected,
+
+65
+00:04:28,240 --> 00:04:32,200
+ki ye humne correct kar diya hai, jo gadbad hui thi, usko humne correct kar diya hai.
+
+66
+00:04:32,200 --> 00:04:35,240
+Narration mein aapko ye add karna padega.
+
+67
+00:04:35,690 --> 00:04:42,900
+Example: A credit sale of old furniture to Prem for ₹5,000 was credited to Sales account.
+
+68
+00:04:42,900 --> 00:04:47,710
+Humne credit sale kiya tha old furniture ka, Prem ko,
+
+69
+00:04:47,710 --> 00:04:53,670
+₹5,000 ka. Wo humne kya kara? Galti se credit kar diya Sales account ko.
+
+70
+00:04:53,670 --> 00:04:58,190
+Furniture becha tha, aur humne Sales account ko credit kar diya.
+
+71
+00:04:58,190 --> 00:05:02,940
+Toh pehle hum correct entry karenge: a credit sale of old furniture to Prem. Toh entry banegi:
+
+72
+00:05:02,940 --> 00:05:09,250
+Humne Prem ko kiya hai, Prem receiver ho gaya: Prem Dr. To Furniture A/c, 5,000, 5,000.
+
+73
+00:05:09,830 --> 00:05:15,510
+Wrong entry banegi: Prem Dr. To Sales A/c, kyunki humne Furniture likhna tha,
+
+74
+00:05:15,510 --> 00:05:18,980
+humne galti se uski jagah Sales account ko credit kar diya hai.
+
+75
+00:05:18,980 --> 00:05:24,260
+Ye hamari wrong entry ban gayi. Ab dekhiye wrong entry aur correct entry, dono mein common kya hai:
+
+76
+00:05:25,090 --> 00:05:28,670
+Kya hai hamare paas common? Prem Dr., Prem Dr.,
+
+77
+00:05:28,670 --> 00:05:32,310
+dono mein debit, debit ho raha hai 5,000 se. Ye common hai,
+
+78
+00:05:32,310 --> 00:05:36,620
+ise aap hata dein. Ab dekhiye aapke paas kya bach gaya:
+
+79
+00:05:36,620 --> 00:05:40,310
+correct entry mein bacha To Furniture A/c, aur wrong entry mein bacha To Sales A/c.
+
+80
+00:05:40,310 --> 00:05:45,790
+Ab aap dekhein, humne isse banani hai rectified entry.
+
+81
+00:05:45,790 --> 00:05:49,740
+Rectified entry mein pehle correct entry ki taraf dhyaan dete hain: usmein Furniture credit ho raha hai,
+
+82
+00:05:49,740 --> 00:05:53,390
+toh Furniture toh credit hi hoga. Toh aapko Sales ko kya karna padega?
+
+83
+00:05:53,490 --> 00:05:58,870
+Debit karna padega. Sales waise bhi humne galti se credit kiya tha, agar uske effect ko khatam karna hai,
+
+84
+00:05:58,890 --> 00:06:02,160
+aapko kya karna hai? Aapko dhyaan dena hai ki correct entry mein jo cheez hai,
+
+85
+00:06:02,160 --> 00:06:05,340
+use nahi hilana hai, usko uske place par hi rakhna hai.
+
+86
+00:06:05,340 --> 00:06:10,340
+Toh To Furniture credit hai, usko credit hi rakha, aur Sales ko humne debit kar diya: 5,000, 5,000.
+
+87
+00:06:10,430 --> 00:06:12,840
+Toh hamari ye ban gayi rectified entry.
+
+88
+00:06:13,150 --> 00:06:18,170
+Paid wages for construction of building, debited to Wages account, ₹20,000.
+
+89
+00:06:18,650 --> 00:06:22,980
+Humne wages pay kari hain, kyunki building ki construction ho rahi hai.
+
+90
+00:06:22,980 --> 00:06:26,530
+Par galti se humne Wages account ko hi debit kar diya.
+
+91
+00:06:26,530 --> 00:06:31,630
+Dekhne mein toh yahi lagta hai ki construction ke liye wages diya hai, toh wages hi debit hone chahiye,
+
+92
+00:06:31,630 --> 00:06:35,480
+lekin ye wrong hai. Yahan pe galti humne ye kari hai,
+
+93
+00:06:35,480 --> 00:06:41,150
+ki agar humne building pe koi kharcha kiya hai, uski wages pe, toh humein Building ko debit karna chahiye tha.
+
+94
+00:06:41,150 --> 00:06:47,500
+Toh hamari pehle correct entry banegi: Building A/c Dr. To Cash, 20,000.
+
+95
+00:06:47,500 --> 00:06:53,650
+Ye hamari correct entry hai. Humne galti se Wages ko debit kar diya, toh wrong entry: Wages A/c Dr. To Cash A/c.
+
+96
+00:06:53,650 --> 00:07:01,630
+Ab isse hum rectified entry banayenge. Dono mein Cash common hai, isko hum hata denge. Toh hamare paas kya bacha?
+
+97
+00:07:01,730 --> 00:07:06,440
+Hamare paas Building Dr. bacha correct entry mein, aur wrong entry mein bacha Wages Dr.
+
+98
+00:07:06,440 --> 00:07:10,860
+Toh rectified entry banegi... kyunki correct ko nahi hilana hai: Building debit ho rahi hai correct entry mein,
+
+99
+00:07:10,860 --> 00:07:16,630
+toh hum entry karenge: Building A/c Dr. To Wages A/c, 20,000, 20,000.
+
+100
+00:07:16,630 --> 00:07:22,690
+Narration likh denge, aur uske baad last mein likh denge: now corrected.
+
+101
+00:07:22,800 --> 00:07:28,550
+Example 4: ₹10,000 paid for rent, debited to Landlord account.
+
+102
+00:07:28,550 --> 00:07:35,090
+Yahan bhi galti ho gayi: humein Rent account ko debit karna chahiye tha, humne Landlord account ko debit kar diya.
+
+103
+00:07:35,090 --> 00:07:38,930
+Toh hum correct entry karenge: Rent A/c Dr. To Cash, 10,000, 10,000.
+
+104
+00:07:38,930 --> 00:07:43,550
+Wrong entry: Landlord A/c Dr. To Cash, 10,000, 10,000.
+
+105
+00:07:43,550 --> 00:07:46,240
+Cash dono mein common hai, hata dijiye.
+
+106
+00:07:46,340 --> 00:07:50,030
+Rectified entry banegi: Rent A/c Dr. To Landlord A/c,
+
+107
+00:07:50,030 --> 00:07:53,400
+kyunki jo correct entry mein debit tha, Rent, wo toh as it is rahega.
+
+108
+00:07:53,400 --> 00:07:58,400
+Jo wrong entry mein Landlord ko humne debit kiya hua tha, us Landlord ko humne credit kar diya.
+
+109
+00:07:58,400 --> 00:08:01,860
+Narration likh denge, aur last mein add kar denge: now corrected.
+
+110
+00:08:02,130 --> 00:08:09,980
+An amount of ₹15,000 withdrawn by the proprietor for his personal use has been debited to the Trade Expenses account.
+
+111
+00:08:11,330 --> 00:08:16,710
+An amount of 15,000 withdrawn by the proprietor for personal use.
+
+112
+00:08:16,710 --> 00:08:21,130
+Yahan 'personal use' word likha hai, it means ye Drawings ban jaayenge hamari.
+
+113
+00:08:21,130 --> 00:08:25,650
+Jab ye hamari drawings ban gayi, toh pehle hum itne part se apni correct entry bana lenge:
+
+114
+00:08:25,650 --> 00:08:28,730
+Drawings A/c Dr. To Cash, 15,000.
+
+115
+00:08:29,080 --> 00:08:35,620
+Galti kya hui hai? Humne usko Drawings na likh ke Trade Expenses mein daal diya.
+
+116
+00:08:35,620 --> 00:08:39,560
+Toh ye hamari wrong entry banegi: Trade Expenses A/c Dr. To Cash.
+
+117
+00:08:39,560 --> 00:08:43,020
+Cash dono mein common, hata dijiye. Rectified entry ban jaayegi:
+
+118
+00:08:43,020 --> 00:08:47,450
+Drawings Dr. To Trade Expenses. Correct entry mein Drawings debit hain,
+
+119
+00:08:47,450 --> 00:08:51,700
+toh debit hi rahenge. Wrong entry mein Trade Expenses debit ho rahe hain, toh unhe credit kar denge.
+
+120
+00:08:51,700 --> 00:08:54,590
+Aur ye hamari rectified entry ban jaayegi.
+
+121
+00:08:54,670 --> 00:09:05,330
+Example 6: A credit sale of old furniture to Mahesh for ₹1,500 omitted to be recorded.
+
+122
+00:09:05,780 --> 00:09:10,780
+Ye hamari entry kehti hai, ki jo old furniture humne Mahesh ko becha tha, credit
+
+123
+00:09:10,780 --> 00:09:15,390
+sale kari thi, wo hum books mein entry karna hi bhool gaye, record karna
+
+124
+00:09:15,390 --> 00:09:19,910
+hi bhool gaye. 'Omitted to be recorded': hum bhool gaye, entry hamari wo chhoot gayi.
+
+125
+00:09:19,910 --> 00:09:24,580
+Ab dekhiye iski correct entry kya banegi. Humne Mahesh ko old furniture
+
+126
+00:09:24,580 --> 00:09:29,940
+sale kiya hai, toh entry banegi: Mahesh Dr. To Furniture A/c. Mahesh ko sale
+
+127
+00:09:29,940 --> 00:09:34,270
+kara, wo receiver ho gaya, aur furniture humne sale kara, toh Furniture credit ho
+
+128
+00:09:34,270 --> 00:09:38,210
+gaya: 1,500 debit, 1,500 credit. Ab iski wrong entry kya banegi?
+
+129
+00:09:38,880 --> 00:09:43,710
+Koi wrong entry banayi hi nahi, kyunki unhone toh entry ki hi nahi books mein. Toh wrong entry koi bhi nahi bani.
+
+130
+00:09:44,000 --> 00:09:50,050
+Toh ab rectified entry kya banegi? Rectified entry wahi entry ho jaayegi, jo hamari correct entry thi:
+
+131
+00:09:50,090 --> 00:09:54,180
+Mahesh's A/c Dr. To Furniture A/c, 1,500.
+
+132
+00:09:54,180 --> 00:09:57,450
+Aur ye last mein hum likhenge: now recorded in books.
+

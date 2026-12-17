@@ -41,7 +41,7 @@
   }
 
   const scenes = S.scenes.map(sc => {
-    const root = el('div', 'scene'); stage.appendChild(root);
+    const root = el('div', 'scene'); root.dataset.id = sc.id || ''; stage.appendChild(root);
     const items = sc.items.map(it => build(it, root));
     return { sc, root, items };
   });
@@ -50,7 +50,10 @@
   function place(node, it) {
     node.style.left = it.x + 'px'; node.style.top = it.y + 'px';
     if (it.w) node.style.width = it.w + 'px';
-    node.dataset.anchor = it.anchor || (['card', 'rule', 'table', 'journal', 'jbox', 'cashbook', 'txns', 'qlist', 'sum'].includes(it.type) ? 'tl' : 'c');
+    node.dataset.anchor = it.anchor || (['card', 'rule', 'table', 'journal', 'jbox', 'question', 'cashbook', 'txns', 'qlist', 'sum'].includes(it.type) ? 'tl' : 'c');
+    // for pipeline/check_layout.js: a readable name, and an opt-out for overlaps that are on purpose
+    node.dataset.label = it.type + ': ' + String(it.text || it.title || it.label || '').replace(/<[^>]+>|\*\*|__/g, '').slice(0, 48);
+    if (it.overlapOK) node.dataset.ok = '1';
   }
 
   function build(it, root) {
@@ -87,14 +90,25 @@
         n.appendChild(tb); break;
       }
       case 'jbox': {
-        // titled journal entry box: rows write in, can be struck out (common account) and highlighted
+        // titled journal entry box: rows write in, can be struck out (common account) and highlighted.
+        // The title shares the header line with the Dr./Cr. labels; it.fs sets the row font size (rows shrink to fit if needed).
         n = el('div', 'item jbox'); n.style.setProperty('--c', col(it.color || 'ink'));
-        n.appendChild(el('div', 'jb-title', fmt(it.title || '')));
-        const hd = el('div', 'jb-row jb-hd'); ['Particulars', 'Dr. (₹)', 'Cr. (₹)'].forEach(h => hd.appendChild(el('div', null, h))); n.appendChild(hd);
+        if (it.fs) n.style.setProperty('--fs', it.fs + 'px');
+        const hd = el('div', 'jb-row jb-hd'); hd.append(el('div', 'jb-title', fmt(it.title || '')), el('div', null, 'Dr. (₹)'), el('div', null, 'Cr. (₹)')); n.appendChild(hd);
         parts.rows = (it.rows || []).map(r => { const row = el('div', 'jb-row');
-          row.append(el('div', null, (r.indent ? '&nbsp;&nbsp;&nbsp;&nbsp;' : '') + fmt(r.text)), el('div', null, r.dr || ''), el('div', null, r.cr || ''));
+          row.append(el('div', null, (r.indent ? '&nbsp;&nbsp;&nbsp;' : '') + fmt(r.text)), el('div', null, r.dr || ''), el('div', null, r.cr || ''));
           const st = el('div', 'jb-strike'); row.appendChild(st); n.appendChild(row); return { row, st, r }; });
         if (it.narration) { parts.narr = el('div', 'jb-narr', fmt(it.narration.text)); parts.narrT = it.narration.t; n.appendChild(parts.narr); }
+        parts.glow = el('div', 'glow'); n.appendChild(parts.glow);
+        break;
+      }
+      case 'question': {
+        // the exam question, set apart: yellow card, big printed text, example badge, and a red chip naming the mistake
+        n = el('div', 'item qcard');
+        const badge = el('div', 'q-badge', `<span>${it.label || 'Ex.'}</span><b>${it.num ?? ''}</b>`);
+        parts.text = el('div', 'q-text', fmt(it.text)); parts.galti = el('div', 'q-galti', fmt(it.galti || ''));
+        if (!it.galti) parts.galti.style.display = 'none';
+        parts.glow = el('div', 'glow'); n.append(badge, parts.text, parts.galti, parts.glow);
         break;
       }
       case 'journal': {
@@ -170,7 +184,7 @@
         tf += `scale(${1 + 0.03 * h})`; break;
       }
       case 'emoji': { const bp = ease.back(p); tf += `scale(${bp}) translateY(${Math.sin(t * 2.2 + it.x) * 8}px) rotate(${Math.sin(t * 1.3) * 4}deg)`; op = a * clamp(p * 3); break; }
-      case 'stamp': { const s = 1 + 1.2 * (1 - ease.out(prog(t, it.t, 0.28))); tf += `rotate(${it.rot || -6}deg) scale(${s})`; op = a * clamp(p * 4); break; }
+      case 'stamp': { const s = 1 + (it.slam ?? 1.2) * (1 - ease.out(prog(t, it.t, 0.28))); tf += `rotate(${it.rot || -6}deg) scale(${s})`; op = a * clamp(p * 4); break; }
       case 'card': case 'rule': {
         const bp = ease.back(prog(t, it.t, 0.55)); tf += `translateY(${(1 - bp) * 60}px) rotate(${(it.tilt || 0)}deg) scale(${1 + 0.025 * h})`; op = a * clamp(p * 2.5);
         parts.glow.style.opacity = h;
@@ -224,6 +238,11 @@
       }
       case 'jbox': {
         const bp = ease.out(prog(t, it.t, 0.45)); tf += `translateY(${(1 - bp) * 40}px) scale(${1 + 0.015 * h})`; op = a * bp;
+        if (!parts.fitted && document.fonts.status === 'loaded') { // shrink the rows once if a long account name would overflow
+          let k = 1; for (const { row } of parts.rows) for (const c of row.children) if (c.scrollWidth > c.clientWidth + 1) k = Math.min(k, c.clientWidth / c.scrollWidth);
+          if (k < 1) n.style.setProperty('--fs', Math.floor(parseFloat(getComputedStyle(n).getPropertyValue('--fs')) * k * 0.97) + 'px');
+          parts.fitted = true;
+        }
         parts.rows.forEach(({ row, st, r }) => {
           const rp = prog(t, r.t ?? it.t, 0.6), sp = ease.out(prog(t, r.strike ?? 1e9, 0.4)), rh = hlLevel(r, t);
           row.style.opacity = rp; for (const c of row.children) if (c !== st) c.style.opacity = 1 - 0.6 * sp;
@@ -231,7 +250,14 @@
           st.style.transform = `scaleX(${sp})`; row.style.background = rh ? `rgba(255,224,0,${0.55 * rh})` : '';
         });
         if (parts.narr) parts.narr.style.opacity = prog(t, parts.narrT, 0.5);
-        if (parts.glow) parts.glow.style.opacity = h;
+        parts.glow.style.opacity = h;
+        break;
+      }
+      case 'question': {
+        const bp = ease.back(prog(t, it.t, 0.5)); tf += `translateY(${(1 - bp) * -40}px) scale(${1 + 0.015 * h})`; op = a * clamp(p * 2.5);
+        const pulse = t >= it.t ? 1 - prog(t, it.t + 0.6, 1.4) : 0; // glows as it lands, and again on it.hl (when she re-reads it)
+        parts.glow.style.opacity = Math.max(h, pulse);
+        const gp = prog(t, it.gt ?? 1e9, 0.35); parts.galti.style.opacity = gp; parts.galti.style.transform = `scale(${0.6 + 0.4 * ease.back(gp)})`;
         break;
       }
       case 'journal': {

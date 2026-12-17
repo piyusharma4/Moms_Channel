@@ -2,6 +2,7 @@
  "brand": "Ma'am ki Copy ✏️",
  "topic": "Class 11 • Accountancy • Rectification of Errors • Part 1",
  "captionWords": 8,
+ "css": "#stage { --capfs: 46px; }",
  "duration": 613.45,
  "scenes": [
   {
@@ -48,7 +49,7 @@
      "y": 520,
      "size": 76,
      "t": 8.57,
-     "out": 13.95
+     "out": 10.2
     },
     {
      "type": "text",
@@ -103,10 +104,11 @@
      "type": "stamp",
      "text": "Accounts mein ❌ NOT ALLOWED",
      "x": 960,
-     "y": 720,
+     "y": 770,
      "size": 60,
      "color": "red",
      "rot": -4,
+     "slam": 0.5,
      "t": 24.14,
      "out": 25.88
     }
@@ -132,10 +134,10 @@
      "sub": "isi ko kehte hain Rectifying Entry",
      "icon": "📒",
      "color": "green",
-     "x": 460,
+     "x": 410,
      "y": 290,
-     "w": 1000,
-     "h": 420,
+     "w": 1100,
+     "h": 480,
      "t": 27.8,
      "lines": [
       {
@@ -152,10 +154,11 @@
      "type": "stamp",
      "text": "Pehle Journal Entries pakki karo 💪",
      "x": 960,
-     "y": 820,
+     "y": 860,
      "size": 46,
      "color": "purple",
      "rot": -2,
+     "slam": 0.5,
      "t": 45.3
     }
    ]
@@ -184,7 +187,7 @@
      "x": 110,
      "y": 300,
      "w": 400,
-     "h": 330,
+     "h": 390,
      "t": 51.82,
      "tilt": -1,
      "hl": [
@@ -204,7 +207,7 @@
      "x": 560,
      "y": 300,
      "w": 400,
-     "h": 330,
+     "h": 390,
      "t": 52.3,
      "out": 60.38
     },
@@ -217,7 +220,7 @@
      "x": 1010,
      "y": 300,
      "w": 400,
-     "h": 330,
+     "h": 390,
      "t": 52.69,
      "out": 60.38
     },
@@ -230,7 +233,7 @@
      "x": 1460,
      "y": 300,
      "w": 400,
-     "h": 330,
+     "h": 390,
      "t": 53.07,
      "out": 60.38
     },
@@ -238,7 +241,7 @@
      "type": "text",
      "text": "Har category ➜ alag-alag examples ✍️",
      "x": 960,
-     "y": 760,
+     "y": 790,
      "size": 54,
      "color": "#444",
      "t": 55.28,
@@ -251,7 +254,7 @@
      "x": 960,
      "y": 185,
      "size": 82,
-     "t": 60.37
+     "t": 60.56
     },
     {
      "type": "card",
@@ -279,10 +282,11 @@
      "type": "stamp",
      "text": "Copy-pen lo, saath mein karo ✍️",
      "x": 960,
-     "y": 780,
+     "y": 800,
      "size": 50,
      "color": "green",
      "rot": -3,
+     "slam": 0.5,
      "t": 80.75
     }
    ]
@@ -293,21 +297,24 @@
    "end": 275.41,
    "items": [
     {
-     "type": "txns",
-     "x": 110,
-     "y": 95,
-     "w": 1700,
+     "type": "question",
+     "num": 1,
+     "text": "A credit sale of **₹2,000** to Ram was posted to Raman's A/c.",
+     "galti": "Galti: Ram ki jagah Raman ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
      "t": 85.5,
-     "items": [
-      {
-       "t": 85.5,
-       "date": "Ex. 1",
-       "text": "Credit sale of ₹2,000 to Ram was posted to Raman's A/c",
-       "amt": "2,000",
-       "verdict": "Galti: Ram ki jagah Raman ❌",
-       "vt": 149.01,
-       "side": "cr"
-      }
+     "gt": 149.01,
+     "hl": [
+      [
+       132.76,
+       136.16
+      ],
+      [
+       145.73,
+       150.54
+      ]
      ]
     },
     {
@@ -366,11 +373,11 @@
      "icon": "",
      "color": "purple",
      "x": 560,
-     "y": 500,
+     "y": 480,
      "w": 800,
      "h": 440,
      "t": 110.05,
-     "out": 136.16,
+     "out": 130.21,
      "lines": [
       {
        "text": "1. Correct entry ✅",
@@ -389,21 +396,23 @@
     {
      "type": "stamp",
      "text": "Aage mat padho! Pehle correct entry ✋",
-     "x": 1450,
-     "y": 800,
-     "size": 36,
+     "x": 960,
+     "y": 650,
+     "size": 44,
      "color": "red",
-     "rot": 4,
-     "t": 130.49,
+     "rot": -2,
+     "slam": 0.5,
+     "t": 130.59,
      "out": 136.16
     },
     {
      "type": "jbox",
      "title": "✅ Correct entry",
      "color": "green",
-     "x": 110,
-     "y": 270,
-     "w": 830,
+     "x": 60,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 136.5,
      "rows": [
       {
@@ -444,8 +453,9 @@
      "title": "❌ Wrong entry",
      "color": "red",
      "x": 980,
-     "y": 270,
-     "w": 830,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 162.08,
      "rows": [
       {
@@ -485,20 +495,21 @@
      "type": "stamp",
      "text": "To Sales dono mein ➜ hatao ✂️",
      "x": 960,
-     "y": 560,
-     "size": 40,
+     "y": 570,
+     "size": 34,
      "color": "red",
-     "rot": -3,
+     "rot": -1.5,
+     "slam": 0.15,
      "t": 186.39,
-     "out": 197.35
+     "out": 190.81
     },
     {
      "type": "text",
      "text": "Bacha: **Ram Dr.** (correct)  •  __Raman Dr.__ (wrong)",
      "x": 960,
-     "y": 560,
-     "size": 48,
-     "t": 191.58,
+     "y": 570,
+     "size": 46,
+     "t": 191.39,
      "out": 197.35
     },
     {
@@ -528,9 +539,10 @@
      "type": "jbox",
      "title": "🛠️ Rectified entry  (answer)",
      "color": "blue",
-     "x": 360,
-     "y": 610,
-     "w": 1200,
+     "x": 260,
+     "y": 620,
+     "w": 1400,
+     "fs": 58,
      "t": 229.56,
      "rows": [
       {
@@ -575,10 +587,11 @@
      "type": "stamp",
      "text": "Exam mein answer = sirf Rectified entry 🎯",
      "x": 960,
-     "y": 565,
+     "y": 570,
      "size": 34,
      "color": "purple",
-     "rot": -2,
+     "rot": -1.5,
+     "slam": 0.15,
      "t": 241.77,
      "out": 253.99
     }
@@ -590,22 +603,16 @@
    "end": 373.05,
    "items": [
     {
-     "type": "txns",
-     "x": 110,
-     "y": 95,
-     "w": 1700,
+     "type": "question",
+     "num": 2,
+     "text": "A credit sale of old furniture to Prem for **₹5,000** was credited to Sales A/c.",
+     "galti": "Galti: Furniture ki jagah Sales ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
      "t": 275.69,
-     "items": [
-      {
-       "t": 275.69,
-       "date": "Ex. 2",
-       "text": "Credit sale of old furniture to Prem, credited to Sales A/c",
-       "amt": "5,000",
-       "verdict": "Galti: Furniture ki jagah Sales ❌",
-       "vt": 289.73,
-       "side": "cr"
-      }
-     ]
+     "gt": 289.73,
+     "hl": []
     },
     {
      "type": "text",
@@ -620,9 +627,10 @@
      "type": "jbox",
      "title": "✅ Correct entry",
      "color": "green",
-     "x": 110,
-     "y": 270,
-     "w": 830,
+     "x": 60,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 298.19,
      "rows": [
       {
@@ -667,8 +675,9 @@
      "title": "❌ Wrong entry",
      "color": "red",
      "x": 980,
-     "y": 270,
-     "w": 830,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 309.83,
      "rows": [
       {
@@ -712,10 +721,11 @@
      "type": "stamp",
      "text": "Prem Dr. dono mein ➜ hatao ✂️",
      "x": 960,
-     "y": 560,
-     "size": 40,
+     "y": 570,
+     "size": 34,
      "color": "red",
-     "rot": -3,
+     "rot": -1.5,
+     "slam": 0.15,
      "t": 328.5,
      "out": 340.31
     },
@@ -723,9 +733,10 @@
      "type": "jbox",
      "title": "🛠️ Rectified entry  (answer)",
      "color": "blue",
-     "x": 360,
-     "y": 610,
-     "w": 1200,
+     "x": 260,
+     "y": 620,
+     "w": 1400,
+     "fs": 58,
      "t": 340.5,
      "rows": [
       {
@@ -752,10 +763,11 @@
      "type": "stamp",
      "text": "Sales galti se Cr. hua tha ➜ ab Dr. 🔁",
      "x": 960,
-     "y": 565,
+     "y": 570,
      "size": 34,
      "color": "purple",
-     "rot": -2,
+     "rot": -1.5,
+     "slam": 0.15,
      "t": 355.31,
      "out": 358.89
     }
@@ -767,22 +779,16 @@
    "end": 442.71,
    "items": [
     {
-     "type": "txns",
-     "x": 110,
-     "y": 95,
-     "w": 1700,
+     "type": "question",
+     "num": 3,
+     "text": "Paid wages for construction of building **₹20,000**, debited to Wages A/c.",
+     "galti": "Galti: Building ki jagah Wages ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
      "t": 373.15,
-     "items": [
-      {
-       "t": 373.15,
-       "date": "Ex. 3",
-       "text": "Paid wages for construction of building, debited to Wages A/c",
-       "amt": "20,000",
-       "verdict": "Galti: Building ki jagah Wages ❌",
-       "vt": 383.17,
-       "side": "cr"
-      }
-     ]
+     "gt": 383.17,
+     "hl": []
     },
     {
      "type": "text",
@@ -807,9 +813,10 @@
      "type": "jbox",
      "title": "✅ Correct entry",
      "color": "green",
-     "x": 110,
-     "y": 270,
-     "w": 830,
+     "x": 60,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 401.15,
      "rows": [
       {
@@ -844,8 +851,9 @@
      "title": "❌ Wrong entry",
      "color": "red",
      "x": 980,
-     "y": 270,
-     "w": 830,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 407.5,
      "rows": [
       {
@@ -875,10 +883,11 @@
      "type": "stamp",
      "text": "Cash dono mein ➜ hatao ✂️",
      "x": 960,
-     "y": 560,
-     "size": 40,
+     "y": 570,
+     "size": 34,
      "color": "red",
-     "rot": -3,
+     "rot": -1.5,
+     "slam": 0.15,
      "t": 416.53,
      "out": 426.44
     },
@@ -886,9 +895,10 @@
      "type": "jbox",
      "title": "🛠️ Rectified entry  (answer)",
      "color": "blue",
-     "x": 360,
-     "y": 610,
-     "w": 1200,
+     "x": 260,
+     "y": 620,
+     "w": 1400,
+     "fs": 58,
      "t": 426.53,
      "rows": [
       {
@@ -919,30 +929,25 @@
    "end": 481.94,
    "items": [
     {
-     "type": "txns",
-     "x": 110,
-     "y": 95,
-     "w": 1700,
+     "type": "question",
+     "num": 4,
+     "text": "**₹10,000** paid for rent, debited to Landlord's A/c.",
+     "galti": "Galti: Rent ki jagah Landlord ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
      "t": 442.8,
-     "items": [
-      {
-       "t": 442.8,
-       "date": "Ex. 4",
-       "text": "Paid for rent, debited to Landlord's A/c",
-       "amt": "10,000",
-       "verdict": "Galti: Rent ki jagah Landlord ❌",
-       "vt": 451.24,
-       "side": "cr"
-      }
-     ]
+     "gt": 451.24,
+     "hl": []
     },
     {
      "type": "jbox",
      "title": "✅ Correct entry",
      "color": "green",
-     "x": 110,
-     "y": 270,
-     "w": 830,
+     "x": 60,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 455.09,
      "rows": [
       {
@@ -973,8 +978,9 @@
      "title": "❌ Wrong entry",
      "color": "red",
      "x": 980,
-     "y": 270,
-     "w": 830,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 458.93,
      "rows": [
       {
@@ -1004,10 +1010,11 @@
      "type": "stamp",
      "text": "Cash dono mein ➜ hatao ✂️",
      "x": 960,
-     "y": 560,
-     "size": 40,
+     "y": 570,
+     "size": 34,
      "color": "red",
-     "rot": -3,
+     "rot": -1.5,
+     "slam": 0.15,
      "t": 463.74,
      "out": 466.38
     },
@@ -1015,9 +1022,10 @@
      "type": "jbox",
      "title": "🛠️ Rectified entry  (answer)",
      "color": "blue",
-     "x": 360,
-     "y": 610,
-     "w": 1200,
+     "x": 260,
+     "y": 620,
+     "w": 1400,
+     "fs": 58,
      "t": 466.38,
      "rows": [
       {
@@ -1048,21 +1056,20 @@
    "end": 534.61,
    "items": [
     {
-     "type": "txns",
-     "x": 110,
-     "y": 95,
-     "w": 1700,
+     "type": "question",
+     "num": 5,
+     "text": "**₹15,000** withdrawn by the proprietor for personal use, debited to Trade Expenses A/c.",
+     "galti": "Galti: Drawings ki jagah Trade Exp. ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
      "t": 482.19,
-     "items": [
-      {
-       "t": 482.19,
-       "date": "Ex. 5",
-       "text": "Withdrawn for personal use, debited to Trade Expenses A/c",
-       "amt": "15,000",
-       "verdict": "Galti: Drawings ki jagah Trade Exp. ❌",
-       "vt": 509.27,
-       "side": "cr"
-      }
+     "gt": 509.27,
+     "hl": [
+      [
+       491.33,
+       496.71
+      ]
      ]
     },
     {
@@ -1079,9 +1086,10 @@
      "type": "jbox",
      "title": "✅ Correct entry",
      "color": "green",
-     "x": 110,
-     "y": 270,
-     "w": 830,
+     "x": 60,
+     "y": 290,
+     "w": 780,
+     "fs": 54,
      "t": 501.23,
      "rows": [
       {
@@ -1111,9 +1119,10 @@
      "type": "jbox",
      "title": "❌ Wrong entry",
      "color": "red",
-     "x": 980,
-     "y": 270,
-     "w": 830,
+     "x": 880,
+     "y": 290,
+     "w": 980,
+     "fs": 54,
      "t": 515.62,
      "rows": [
       {
@@ -1143,10 +1152,11 @@
      "type": "stamp",
      "text": "Cash dono mein ➜ hatao ✂️",
      "x": 960,
-     "y": 560,
-     "size": 40,
+     "y": 570,
+     "size": 34,
      "color": "red",
-     "rot": -3,
+     "rot": -1.5,
+     "slam": 0.15,
      "t": 519.66,
      "out": 522.74
     },
@@ -1154,9 +1164,10 @@
      "type": "jbox",
      "title": "🛠️ Rectified entry  (answer)",
      "color": "blue",
-     "x": 360,
-     "y": 610,
-     "w": 1200,
+     "x": 260,
+     "y": 620,
+     "w": 1400,
+     "fs": 58,
      "t": 520.81,
      "rows": [
       {
@@ -1187,22 +1198,16 @@
    "end": 597.6500000000001,
    "items": [
     {
-     "type": "txns",
-     "x": 110,
-     "y": 95,
-     "w": 1700,
+     "type": "question",
+     "num": 6,
+     "text": "A credit sale of old furniture to Mahesh for **₹1,500** was omitted to be recorded.",
+     "galti": "Galti: entry hi nahi hui 🙈",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
      "t": 534.67,
-     "items": [
-      {
-       "t": 534.67,
-       "date": "Ex. 6",
-       "text": "Credit sale of old furniture to Mahesh: omitted to be recorded",
-       "amt": "1,500",
-       "verdict": "Galti: entry hi nahi hui 🙈",
-       "vt": 552.99,
-       "side": "cr"
-      }
-     ]
+     "gt": 552.99,
+     "hl": []
     },
     {
      "type": "text",
@@ -1217,9 +1222,10 @@
      "type": "jbox",
      "title": "✅ Correct entry",
      "color": "green",
-     "x": 110,
-     "y": 270,
-     "w": 830,
+     "x": 60,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 560.01,
      "rows": [
       {
@@ -1255,8 +1261,9 @@
      "title": "❌ Wrong entry",
      "color": "red",
      "x": 980,
-     "y": 270,
-     "w": 830,
+     "y": 290,
+     "w": 880,
+     "fs": 54,
      "t": 575.81,
      "rows": [
       {
@@ -1278,7 +1285,7 @@
      "type": "text",
      "text": "Wrong entry nahi ➜ Rectified = **Correct entry** hi",
      "x": 960,
-     "y": 560,
+     "y": 570,
      "size": 46,
      "t": 586.11,
      "out": 590.05
@@ -1287,9 +1294,10 @@
      "type": "jbox",
      "title": "🛠️ Rectified entry  (answer)",
      "color": "blue",
-     "x": 360,
-     "y": 610,
-     "w": 1200,
+     "x": 260,
+     "y": 620,
+     "w": 1400,
+     "fs": 58,
      "t": 590.09,
      "rows": [
       {

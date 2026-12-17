@@ -180,33 +180,46 @@ captions = [{"s": T(s), "e": T(e), "text": txt} for s, e, txt in CAP]
 # ------------------------------------------------------------------ building blocks
 scenes = []
 S = lambda id, a, b, items: scenes.append({"id": id, "start": a, "end": b, "items": items})
-ROWS_Y, RECT_Y = 270, 610
+# Layout (1920x1080), sized for a viewer with weak eyesight. One thing per band, nothing shares a band at the same time:
+#   y  84-235  question card          y 290-525  correct (left) + wrong (right) entries, 54 px rows
+#   y 535-605  NOTE LANE: one stamp or note at a time      y 620-905  rectified entry (the answer), 58 px rows
+#   y 915-1052 captions (46 px)
+ROWS_Y, LANE_Y, RECT_Y = 290, 570, 620
 
 
-def q(num, text, amt, galti, t, vt):
-    """Question strip at the top: example number, question, amount, and a red chip naming the mistake."""
-    return {"type": "txns", "x": 110, "y": 95, "w": 1700, "t": T(t),
-            "items": [{"t": T(t), "date": f"Ex. {num}", "text": text, "amt": amt, "verdict": galti, "vt": T(vt), "side": "cr"}]}
+def q(num, text, galti, t, gt, hl=()):
+    """The exam question, set apart in a yellow card: example badge, the question (amount in it), a red chip naming the mistake.
+    hl: windows (src seconds) when she reads the question again, so it glows."""
+    return {"type": "question", "num": num, "text": text, "galti": galti, "x": 90, "y": 84, "w": 1740, "t": T(t), "gt": T(gt),
+            "hl": [[T(a), T(b)] for a, b in hl]}
 
 
 def box(kind, rows, t, **kw):
     """kind: correct | wrong | rect. rows: (particulars, dr, cr, appear, strike or None, hl windows)."""
-    title, color, x, y, w = {"correct": ("✅ Correct entry", "green", 110, ROWS_Y, 830),
-                             "wrong": ("❌ Wrong entry", "red", 980, ROWS_Y, 830),
-                             "rect": ("🛠️ Rectified entry  (answer)", "blue", 360, RECT_Y, 1200)}[kind]
+    title, color, x, y, w, fs = {"correct": ("✅ Correct entry", "green", 60, ROWS_Y, 880, 54),
+                                 "wrong": ("❌ Wrong entry", "red", 980, ROWS_Y, 880, 54),
+                                 "rect": ("🛠️ Rectified entry  (answer)", "blue", 260, RECT_Y, 1400, 58)}[kind]
     rs = []
     for i, (p, dr, cr, ta, st, hl) in enumerate(rows):
         r = {"text": p, "dr": dr, "cr": cr, "indent": 1 if p.startswith("To ") else 0, "t": T(ta)}
         if st is not None: r["strike"] = T(st)
         if hl: r["hl"] = [[T(a), T(b)] for a, b in hl]
         rs.append(r)
-    it = {"type": "jbox", "title": title, "color": color, "x": x, "y": y, "w": w, "t": T(t), "rows": rs}
+    it = {"type": "jbox", "title": title, "color": color, "x": x, "y": y, "w": w, "fs": fs, "t": T(t), "rows": rs}
     it.update(kw)
     return it
 
 
-def common_stamp(t, out, text="Common ➜ hatao ✂️"):
-    return {"type": "stamp", "text": text, "x": 960, "y": 560, "size": 40, "color": "red", "rot": -3, "t": T(t), "out": T(out)}
+def lane_stamp(t, out, text, color="red"):
+    """A stamp in the note lane between the entry boxes and the answer box."""
+    return {"type": "stamp", "text": text, "x": 960, "y": LANE_Y, "size": 34, "color": color, "rot": -1.5, "slam": 0.15, "t": T(t), "out": T(out)}
+
+
+def lane_text(t, out, text):
+    return {"type": "text", "text": text, "x": 960, "y": LANE_Y, "size": 46, "t": T(t), "out": T(out)}
+
+
+common_stamp = lane_stamp
 
 
 # ------------------------------------------------------------------ 1. intro: what rectification is
@@ -214,56 +227,56 @@ S("intro", 0, T(27.62), [
     {"type": "text", "text": "Aaj ka chapter 📖", "x": 960, "y": 200, "size": 58, "color": "#555", "t": T(1.0), "out": T(11.4)},
     {"type": "text", "text": "**Rectification** of Errors", "font": "head", "x": 960, "y": 340, "size": 120, "t": T(4.4), "dur": 1.0, "out": T(11.4)},
     {"type": "stamp", "text": "Part 1 of 4", "x": 960, "y": 500, "size": 46, "color": "purple", "rot": -3, "t": T(5.6), "out": T(9.1)},
-    {"type": "text", "text": "= **galtiyon ko sudharna** 🛠️", "x": 960, "y": 520, "size": 76, "t": T(9.6), "out": T(15.2)},
+    {"type": "text", "text": "= **galtiyon ko sudharna** 🛠️", "x": 960, "y": 520, "size": 76, "t": T(9.6), "out": T(11.3)},
     {"type": "text", "text": "Accounts mein galti ho gayi... ab kya karein? 🤔", "x": 960, "y": 470, "size": 58, "color": "#444", "t": T(11.6), "out": T(19.4)},
     {"type": "card", "title": "Whitener", "sub": "upar se safed kar do", "icon": "🧴", "color": "red", "x": 150, "y": 330, "w": 500, "h": 300, "t": T(19.9), "tilt": -1},
     {"type": "card", "title": "Kaat ke likho", "sub": "kaat do, dobara likh do", "icon": "✂️", "color": "red", "x": 710, "y": 330, "w": 500, "h": 300, "t": T(21.6), "tilt": 0.6},
     {"type": "card", "title": "Overwrite", "sub": "upar hi likh do", "icon": "✍️", "color": "red", "x": 1270, "y": 330, "w": 500, "h": 300, "t": T(24.1), "tilt": -0.6},
-    {"type": "stamp", "text": "Accounts mein ❌ NOT ALLOWED", "x": 960, "y": 720, "size": 60, "color": "red", "rot": -4, "t": T(25.8), "out": T(27.6)},
+    {"type": "stamp", "text": "Accounts mein ❌ NOT ALLOWED", "x": 960, "y": 770, "size": 60, "color": "red", "rot": -4, "slam": 0.5, "t": T(25.8), "out": T(27.6)},
 ])
 S("intro2", T(27.62), T(52.41), [
     {"type": "text", "text": "Toh galti kaise sudharein? ✅", "font": "head", "x": 960, "y": 190, "size": 74, "t": T(27.8)},
-    {"type": "card", "title": "Ek nayi Journal Entry", "sub": "isi ko kehte hain Rectifying Entry", "icon": "📒", "color": "green", "x": 460, "y": 290, "w": 1000, "h": 420,
+    {"type": "card", "title": "Ek nayi Journal Entry", "sub": "isi ko kehte hain Rectifying Entry", "icon": "📒", "color": "green", "x": 410, "y": 290, "w": 1100, "h": 480,
      "t": T(29.6), "lines": [{"text": "Purani entry ko chhedna nahi", "t": T(31.4)}, {"text": "Alag se entry pass karke **rectify** karo", "t": T(34.0)}]},
-    {"type": "stamp", "text": "Pehle Journal Entries pakki karo 💪", "x": 960, "y": 820, "size": 46, "color": "purple", "rot": -2, "t": T(47.8)},
+    {"type": "stamp", "text": "Pehle Journal Entries pakki karo 💪", "x": 960, "y": 860, "size": 46, "color": "purple", "rot": -2, "slam": 0.5, "t": T(47.8)},
 ])
 
 # ------------------------------------------------------------------ 2. four categories, simple error
 S("categories", T(440.51), T(478.85), [
     {"type": "text", "text": "Errors ki **4** categories", "font": "head", "x": 960, "y": 185, "size": 78, "t": T(441.6), "out": T(452.3)},
-    {"type": "card", "title": "Simple Error", "sub": "Part 1 • aaj", "icon": "1️⃣", "color": "blue", "x": 110, "y": 300, "w": 400, "h": 330, "t": T(443.4), "tilt": -1,
+    {"type": "card", "title": "Simple Error", "sub": "Part 1 • aaj", "icon": "1️⃣", "color": "blue", "x": 110, "y": 300, "w": 400, "h": 390, "t": T(443.4), "tilt": -1,
      "hl": [[T(446.5), T(452.3)]], "out": T(452.3)},
-    {"type": "card", "title": "Category 2", "sub": "agle part mein 🔒", "icon": "2️⃣", "color": "#999", "x": 560, "y": 300, "w": 400, "h": 330, "t": T(443.9), "out": T(452.3)},
-    {"type": "card", "title": "Category 3", "sub": "agle part mein 🔒", "icon": "3️⃣", "color": "#999", "x": 1010, "y": 300, "w": 400, "h": 330, "t": T(444.3), "out": T(452.3)},
-    {"type": "card", "title": "Category 4", "sub": "agle part mein 🔒", "icon": "4️⃣", "color": "#999", "x": 1460, "y": 300, "w": 400, "h": 330, "t": T(444.7), "out": T(452.3)},
-    {"type": "text", "text": "Har category ➜ alag-alag examples ✍️", "x": 960, "y": 760, "size": 54, "color": "#444", "t": T(447.0), "out": T(452.3)},
-    {"type": "text", "text": "Type 1: **Simple Error**", "font": "head", "x": 960, "y": 185, "size": 82, "t": T(452.6)},
+    {"type": "card", "title": "Category 2", "sub": "agle part mein 🔒", "icon": "2️⃣", "color": "#999", "x": 560, "y": 300, "w": 400, "h": 390, "t": T(443.9), "out": T(452.3)},
+    {"type": "card", "title": "Category 3", "sub": "agle part mein 🔒", "icon": "3️⃣", "color": "#999", "x": 1010, "y": 300, "w": 400, "h": 390, "t": T(444.3), "out": T(452.3)},
+    {"type": "card", "title": "Category 4", "sub": "agle part mein 🔒", "icon": "4️⃣", "color": "#999", "x": 1460, "y": 300, "w": 400, "h": 390, "t": T(444.7), "out": T(452.3)},
+    {"type": "text", "text": "Har category ➜ alag-alag examples ✍️", "x": 960, "y": 790, "size": 54, "color": "#444", "t": T(447.0), "out": T(452.3)},
+    {"type": "text", "text": "Type 1: **Simple Error**", "font": "head", "x": 960, "y": 185, "size": 82, "t": T(452.8)},
     {"type": "card", "title": "Galti sirf ek account mein", "sub": "", "icon": "🎯", "color": "blue", "x": 410, "y": 290, "w": 1100, "h": 420, "t": T(458.6),
      "lines": [{"text": "**Ek** account galat likha gaya", "t": T(459.4)}, {"text": "Related doosre accounts par koi effect nahi", "t": T(463.0)}]},
-    {"type": "stamp", "text": "Copy-pen lo, saath mein karo ✍️", "x": 960, "y": 780, "size": 50, "color": "green", "rot": -3, "t": T(473.8)},
+    {"type": "stamp", "text": "Copy-pen lo, saath mein karo ✍️", "x": 960, "y": 800, "size": 50, "color": "green", "rot": -3, "slam": 0.5, "t": T(473.8)},
 ])
 
 # ------------------------------------------------------------------ 3. example 1: the method
-Q1 = "Credit sale of ₹2,000 to Ram was posted to Raman's A/c"
 S("ex1", T(478.85), T(680.6), [
-    q(1, Q1, "2,000", "Galti: Ram ki jagah Raman ❌", 479.0, 548.0),
+    q(1, "A credit sale of **₹2,000** to Ram was posted to Raman's A/c.", "Galti: Ram ki jagah Raman ❌", 479.0, 548.0,
+      hl=[(529.86, 533.7), (544.4, 549.6)]),
     # question split into its two halves
     {"type": "text", "text": "A credit sale of ₹2,000 to Ram", "x": 560, "y": 340, "size": 58, "t": T(489.3), "write": False,
      "hl": [[T(497.3), T(504.9)], [T(525.0), T(529.8)]], "out": T(533.8)},
     {"type": "text", "text": "was posted to Raman's A/c", "x": 1420, "y": 340, "size": 58, "color": "#777", "t": T(489.3), "write": False, "out": T(533.8)},
     {"type": "text", "text": "⬆️ First half = **Correct entry** ✅", "x": 560, "y": 440, "size": 46, "t": T(498.6), "out": T(533.8)},
     {"type": "text", "text": "⬆️ Second half = __Galti__ ❌", "x": 1420, "y": 440, "size": 46, "t": T(500.3), "out": T(533.8)},
-    {"type": "card", "title": "Working Note 📝", "sub": "rough mein, apni help ke liye", "icon": "", "color": "purple", "x": 560, "y": 500, "w": 800, "h": 440,
-     "t": T(505.4), "out": T(533.8), "lines": [{"text": "1. Correct entry ✅", "t": T(510.6)}, {"text": "2. Wrong entry ❌", "t": T(513.4)},
+    {"type": "card", "title": "Working Note 📝", "sub": "rough mein, apni help ke liye", "icon": "", "color": "purple", "x": 560, "y": 480, "w": 800, "h": 440,
+     "t": T(505.4), "out": T(527.2), "lines": [{"text": "1. Correct entry ✅", "t": T(510.6)}, {"text": "2. Wrong entry ❌", "t": T(513.4)},
                                               {"text": "3. Rectified entry 🛠️ = answer", "t": T(517.2)}]},
-    {"type": "stamp", "text": "Aage mat padho! Pehle correct entry ✋", "x": 1450, "y": 800, "size": 36, "color": "red", "rot": 4, "t": T(527.5), "out": T(533.8)},
+    {"type": "stamp", "text": "Aage mat padho! Pehle correct entry ✋", "x": 960, "y": 650, "size": 44, "color": "red", "rot": -2, "slam": 0.5, "t": T(527.6), "out": T(533.8)},
     # the three entries
     box("correct", [("Ram's A/c ...Dr.", "2,000", "", 536.0, None, [(597.6, 604.0), (624.4, 632.7)]),
                     ("To Sales A/c", "", "2,000", 538.5, 586.3, [(576.8, 586.3)])], 534.8),
     box("wrong", [("Raman's A/c ...Dr.", "2,000", "", 567.2, None, [(608.2, 620.6), (636.7, 641.7)]),
                   ("To Sales A/c", "", "2,000", 568.6, 590.4, [(583.0, 590.4)])], 561.6),
-    common_stamp(588.0, 599.4, "To Sales dono mein ➜ hatao ✂️"),
-    {"type": "text", "text": "Bacha: **Ram Dr.** (correct)  •  __Raman Dr.__ (wrong)", "x": 960, "y": 560, "size": 48, "t": T(593.4), "out": T(599.4)},
+    common_stamp(588.0, 592.6, "To Sales dono mein ➜ hatao ✂️"),
+    lane_text(593.2, 599.4, "Bacha: **Ram Dr.** (correct)  •  __Raman Dr.__ (wrong)"),
     # the rule, where the answer will go
     {"type": "rule", "label": "Rule 🔑", "color": "purple", "x": 150, "y": 620, "t": T(598.0), "out": T(632.6),
      "hl": [[T(598.0), T(632.6)]],
@@ -272,12 +285,12 @@ S("ex1", T(478.85), T(680.6), [
     box("rect", [("Ram's A/c ...Dr.", "2,000", "", 634.4, None, [(658.4, 661.0)]),
                  ("To Raman's A/c", "", "2,000", 639.6, None, [(661.0, 663.0)])], 632.9,
         narration={"text": "(A credit sale of ₹2,000 to Ram was posted to Raman's A/c, <b style=\"color:var(--red)\">now corrected</b>)", "t": T(665.0)}, hl=[[T(668.6), T(672.4)]]),
-    {"type": "stamp", "text": "Exam mein answer = sirf Rectified entry 🎯", "x": 960, "y": 565, "size": 34, "color": "purple", "rot": -2, "t": T(645.6), "out": T(658.3)},
+    lane_stamp(645.6, 658.3, "Exam mein answer = sirf Rectified entry 🎯", "purple"),
 ])
 
 # ------------------------------------------------------------------ 4.-8. examples 2-6, same layout
 S("ex2", T(247.86), T(354.62), [
-    q(2, "Credit sale of old furniture to Prem, credited to Sales A/c", "5,000", "Galti: Furniture ki jagah Sales ❌", 247.9, 262.5),
+    q(2, "A credit sale of old furniture to Prem for **₹5,000** was credited to Sales A/c.", "Galti: Furniture ki jagah Sales ❌", 247.9, 262.5),
     {"type": "text", "text": "Becha kya? **Old furniture** 🪑 (goods nahi!)", "x": 960, "y": 420, "size": 58, "t": T(266.6), "out": T(271.2)},
     box("correct", [("Prem's A/c ...Dr.", "5,000", "", 279.0, 308.8, [(299.4, 308.8)]),
                     ("To Furniture A/c", "", "5,000", 280.4, None, [(313.6, 315.5), (323.1, 331.0), (346.6, 348.5)])], 271.3),
@@ -286,11 +299,11 @@ S("ex2", T(247.86), T(354.62), [
     common_stamp(303.0, 317.4, "Prem Dr. dono mein ➜ hatao ✂️"),
     box("rect", [("Sales A/c ...Dr.", "5,000", "", 331.2, None, None), ("To Furniture A/c", "", "5,000", 347.0, None, None)], 317.6,
         narration={"text": "(Being sale of old furniture to Prem wrongly credited to Sales A/c, <b style=\"color:var(--red)\">now corrected</b>)", "t": T(351.9)}),
-    {"type": "stamp", "text": "Sales galti se Cr. hua tha ➜ ab Dr. 🔁", "x": 960, "y": 565, "size": 34, "color": "purple", "rot": -2, "t": T(333.0), "out": T(339.9)},
+    lane_stamp(333.0, 339.9, "Sales galti se Cr. hua tha ➜ ab Dr. 🔁", "purple"),
 ])
 
 S("ex3", T(102.94), T(175.32), [
-    q(3, "Paid wages for construction of building, debited to Wages A/c", "20,000", "Galti: Building ki jagah Wages ❌", 102.95, 113.4),
+    q(3, "Paid wages for construction of building **₹20,000**, debited to Wages A/c.", "Galti: Building ki jagah Wages ❌", 102.95, 113.4),
     {"type": "text", "text": "Building banane ki wages 👷 ➜ **Building ka hi kharcha** 🏗️", "x": 960, "y": 420, "size": 56, "t": T(126.3), "out": T(132.0)},
     {"type": "text", "text": "Dekhne mein lagta hai: Wages ➜ Wages A/c 🤔 ... __Wrong__!", "x": 960, "y": 420, "size": 54, "color": "#444", "t": T(117.0), "out": T(126.2)},
     box("correct", [("Building A/c ...Dr.", "20,000", "", 134.3, None, [(153.5, 156.0), (158.4, 166.0)]),
@@ -303,7 +316,7 @@ S("ex3", T(102.94), T(175.32), [
 ])
 
 S("ex4", T(54.27), T(98.58), [
-    q(4, "Paid for rent, debited to Landlord's A/c", "10,000", "Galti: Rent ki jagah Landlord ❌", 54.6, 64.0),
+    q(4, "**₹10,000** paid for rent, debited to Landlord's A/c.", "Galti: Rent ki jagah Landlord ❌", 54.6, 64.0),
     box("correct", [("Rent A/c ...Dr.", "10,000", "", 69.4, None, [(86.2, 89.7)]),
                     ("To Cash A/c", "", "10,000", 70.4, 77.6, None)], 68.0),
     box("wrong", [("Landlord's A/c ...Dr.", "10,000", "", 72.7, None, [(89.7, 94.9)]),
@@ -314,24 +327,25 @@ S("ex4", T(54.27), T(98.58), [
 ])
 
 S("ex5", T(186.02), T(242.12), [
-    q(5, "Withdrawn for personal use, debited to Trade Expenses A/c", "15,000", "Galti: Drawings ki jagah Trade Exp. ❌", 186.1, 214.6),
+    q(5, "**₹15,000** withdrawn by the proprietor for personal use, debited to Trade Expenses A/c.", "Galti: Drawings ki jagah Trade Exp. ❌", 186.1, 214.6,
+      hl=[(195.6, 201.2)]),
     {"type": "text", "text": "Personal use 🏠 = **Drawings**", "font": "head", "x": 960, "y": 420, "size": 76, "t": T(202.0), "out": T(205.7)},
     box("correct", [("Drawings A/c ...Dr.", "15,000", "", 210.5, None, [(231.0, 234.4)]),
-                    ("To Cash A/c", "", "15,000", 212.0, 225.4, None)], 205.9),
+                    ("To Cash A/c", "", "15,000", 212.0, 225.4, None)], 205.9, w=780),
     box("wrong", [("Trade Expenses A/c ...Dr.", "15,000", "", 222.0, None, [(234.4, 239.1)]),
-                  ("To Cash A/c", "", "15,000", 223.8, 225.9, None)], 221.2),
+                  ("To Cash A/c", "", "15,000", 223.8, 225.9, None)], 221.2, x=880, w=980),  # wider: long account name
     common_stamp(225.4, 228.6, "Cash dono mein ➜ hatao ✂️"),
     box("rect", [("Drawings A/c ...Dr.", "15,000", "", 229.0, None, None), ("To Trade Expenses A/c", "", "15,000", 230.2, None, None)], 226.6,
         narration={"text": "(Being drawings wrongly debited to Trade Expenses A/c, <b style=\"color:var(--red)\">now corrected</b>)", "t": T(239.2)}),
 ])
 
 S("ex6", T(359.47), END_SPEECH + 0.2, [
-    q(6, "Credit sale of old furniture to Mahesh: omitted to be recorded", "1,500", "Galti: entry hi nahi hui 🙈", 359.8, 381.0),
+    q(6, "A credit sale of old furniture to Mahesh for **₹1,500** was omitted to be recorded.", "Galti: entry hi nahi hui 🙈", 359.8, 381.0),
     {"type": "text", "text": "Omitted = **bhool gaye** 🙈  (entry hi chhoot gayi)", "x": 960, "y": 420, "size": 58, "t": T(381.2), "out": T(388.1)},
     box("correct", [("Mahesh's A/c ...Dr.", "1,500", "", 396.0, None, [(399.5, 401.0)]),
                     ("To Furniture A/c", "", "1,500", 397.4, None, [(401.0, 404.0)])], 388.3),
     box("wrong", [("— Koi entry nahi hui —", "", "", 409.0, None, [(409.0, 414.0)])], 405.6),
-    {"type": "text", "text": "Wrong entry nahi ➜ Rectified = **Correct entry** hi", "x": 960, "y": 560, "size": 46, "t": T(416.5), "out": T(420.6)},
+    lane_text(416.5, 420.6, "Wrong entry nahi ➜ Rectified = **Correct entry** hi"),
     box("rect", [("Mahesh's A/c ...Dr.", "1,500", "", 422.3, None, None), ("To Furniture A/c", "", "1,500", 423.6, None, None)], 420.7,
         narration={"text": "(Being credit sale of old furniture to Mahesh, <b style=\"color:var(--red)\">now recorded in books</b>)", "t": T(426.6)}),
 ])
@@ -348,7 +362,7 @@ S("end", E + 0.2, DUR, [
 ])
 
 out = {"brand": "Ma'am ki Copy ✏️", "topic": "Class 11 • Accountancy • Rectification of Errors • Part 1", "captionWords": 8,
-       "duration": DUR, "scenes": scenes, "captions": captions}
+       "css": "#stage { --capfs: 46px; }", "duration": DUR, "scenes": scenes, "captions": captions}
 json.dump(out, open(os.path.join(HERE, 'scenes.json'), 'w'), ensure_ascii=False, indent=1)
 print('duration', DUR, 'end of speech', END_SPEECH, 'scenes', len(scenes), 'captions', len(captions))
 for sc in scenes: print(f"  {sc['id']:10s} {sc['start']:7.2f}-{sc['end']:7.2f}")

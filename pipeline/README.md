@@ -53,6 +53,15 @@ Use `clean_audio.py --profile noisy` when there is fan/cooler hum (it finds and 
 node pipeline/render.js episodes/<slug>/scenes.json episodes/<slug>/voice_clean.wav /tmp/check.mp4 --preview 5,30,60
 ```
 
+**Required before every full render**: the layout check. It steps through the whole video every 0.25 s and lists any
+two things drawn on top of each other (including captions, the topic chip and the brand), text spilling out of its box,
+and anything off-screen. Fix everything it reports. If an overlap is truly on purpose, set `"overlapOK": true` on that item.
+It takes about 5 s for a 10-minute video.
+
+```bash
+node pipeline/check_layout.js episodes/<slug>/scenes.json
+```
+
 ```bash
 node pipeline/render.js episodes/<slug>/scenes.json episodes/<slug>/voice_clean.wav episodes/<slug>/video.mp4 --workers 4 --no-clean
 ```
@@ -76,11 +85,12 @@ it is highlighted while she talks about it).
 |---|---|---|
 | `text` | handwritten or bold text, written left to right | `text`, `font` (`hand`/`head`/`body`), `size`, `color`, `dur` |
 | `emoji` | bouncing emoji | `text`, `size` |
-| `stamp` | teacher's rubber stamp | `text`, `color`, `rot`, `size` |
+| `stamp` | teacher's rubber stamp | `text`, `color`, `rot`, `size`, `slam` (how big it starts; default 1.2, use ≤0.5 near other things) |
 | `card` | category card, lines tick in one by one | `title`, `sub`, `icon`, `color`, `w`, `h`, `lines[{text,t}]` |
 | `rule` | label + Debit/Credit rule columns with Hindi gloss | `label`, `dr`, `drT`, `drGloss`, `drGlossT`, `cr`, ... |
 | `table` | table whose cells appear on cue | `cols`, `colW`, `rows[[text, t, color]]` |
-| `jbox` | titled journal-entry box (Correct / Wrong / Rectified); rows write in, can be struck out (common account) and highlighted | `title`, `color`, `w`, `rows[{text, dr, cr, indent, t, strike, hl}]`, `narration{text,t}` |
+| `jbox` | titled journal-entry box (Correct / Wrong / Rectified); rows write in, can be struck out (common account) and highlighted; a row too long for the box shrinks the box's text to fit | `title`, `color`, `w`, `fs` (row font px, default 54), `rows[{text, dr, cr, indent, t, strike, hl}]`, `narration{text,t}` |
+| `question` | the exam question in a yellow card with an "Ex. N" badge; glows on entry and on `hl`; red mistake chip appears at `gt` | `num`, `label` (default "Ex."), `text` (put the amount in it as `**₹2,000**`), `galti`, `gt`, `w` |
 | `journal` | journal entry in exam format | `rows[{text, dr, cr, indent, t}]`, `narration{text,t}` |
 | `cashbook` | two-sided Simple Cash Book (Dr receipts / Cr payments); rows write in and flash | `title`, `rows`, `dr[{t,date,part,amt,hl}]`, `cr[...]`, `bal`, `totals{t,dr,cr}`, `bd`, `head` (9 column labels), `headT` (8 times: reveal each heading as she names it) |
 | `txns` | "current transaction" strip with a Dr/Cr verdict chip | `items[{t,date,text,amt,verdict,vt,side}]` |
@@ -92,6 +102,14 @@ In any text, `**word**` is blue/bold and `__word__` is red. Colours: `blue`, `re
 
 New visual types (ledger, T-account, graph, number line, flow chart) get added to `engine/engine.js`
 as subjects need them.
+
+## Layout rules (for weak eyesight, and no text on text)
+
+- Entries ≥ 54 px, the answer ≥ 58 px, captions 46 px (`"css": "#stage { --capfs: 46px; }"`), the question 44 px.
+- Fixed bands on a worked-example screen: question card (y 84–235) → Correct + Wrong boxes (y 290–525) → **one note lane**
+  (y≈570; only one stamp or note at a time; end one before the next starts) → answer box (y 620–905) → captions.
+  See `lane_stamp` / `lane_text` in `episodes/rectification_p1/gen_scenes.py`.
+- Then run `check_layout.js`.
 
 ## Notes
 

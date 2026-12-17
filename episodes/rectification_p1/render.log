@@ -22,8 +22,8 @@ rendering 18404 frames @30fps with 4 workers
   frame 15300 / 18404
   frame 10800 / 13803
   frame 6300 / 9202
-  frame 15600 / 18404
   frame 1800 / 4601
+  frame 15600 / 18404
   frame 11100 / 13803
   frame 6600 / 9202
   frame 2100 / 4601
@@ -53,12 +53,12 @@ rendering 18404 frames @30fps with 4 workers
   frame 8400 / 9202
   frame 17700 / 18404
   frame 13200 / 13803
-  frame 8700 / 9202
   frame 4200 / 4601
+  frame 8700 / 9202
   frame 18000 / 18404
   frame 13500 / 13803
-  frame 9000 / 9202
   frame 4500 / 4601
+  frame 9000 / 9202
   frame 18300 / 18404
   frame 13800 / 13803
-done: rectification_p1_REVIEW.mp4 in 628s
+done: episodes/rectification_p1/rectification_p1_FINAL.mp4 in 558s
