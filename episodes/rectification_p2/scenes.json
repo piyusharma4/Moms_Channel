@@ -1,0 +1,1651 @@
+{
+ "brand": "Ma'am ki Copy ✏️",
+ "topic": "Class 11 • Accountancy • Rectification of Errors • Part 2",
+ "captionWords": 8,
+ "css": "#stage { --capfs: 46px; }",
+ "duration": 568.6,
+ "scenes": [
+  {
+   "id": "intro",
+   "start": 0,
+   "end": 23.55,
+   "items": [
+    {
+     "type": "text",
+     "text": "Part 2: **Type 2 Errors** 📚",
+     "font": "head",
+     "x": 960,
+     "y": 190,
+     "size": 80,
+     "t": 0.0
+    },
+    {
+     "type": "card",
+     "title": "Type 1: Account mistake",
+     "sub": "Part 1 mein kar liya ✅",
+     "icon": "1️⃣",
+     "color": "#888",
+     "x": 130,
+     "y": 300,
+     "w": 800,
+     "h": 450,
+     "t": 9.47,
+     "tilt": -0.8,
+     "lines": [
+      {
+       "text": "Sirf **ek** account par effect",
+       "t": 12.16
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Type 2: Book mistake",
+     "sub": "aaj yahi seekhenge",
+     "icon": "📚",
+     "color": "blue",
+     "x": 990,
+     "y": 300,
+     "w": 800,
+     "h": 450,
+     "t": 5.81,
+     "tilt": 0.8,
+     "hl": [
+      [
+       14.66,
+       21.0
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Connected accounts bhi affected 🔗",
+       "t": 16.58
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Chalo, examples se samjhein ✍️",
+     "x": 960,
+     "y": 860,
+     "size": 46,
+     "color": "green",
+     "rot": -2,
+     "slam": 0.5,
+     "t": 21.29
+    }
+   ]
+  },
+  {
+   "id": "ex1",
+   "start": 23.55,
+   "end": 186.76,
+   "items": [
+    {
+     "type": "question",
+     "num": 1,
+     "text": "A credit sale to Reena for **₹20,000** was wrongly passed through the Purchases Book.",
+     "galti": "Galti: Sales Book ki jagah Purchases Book ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 23.7,
+     "gt": 63.73,
+     "hl": [
+      [
+       47.48,
+       50.55
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**'Book'** likha hai ➜ **Type 2** error 📚",
+     "x": 960,
+     "y": 420,
+     "size": 66,
+     "t": 31.97,
+     "out": 42.69
+    },
+    {
+     "type": "text",
+     "text": "(account nahi, poori **book** galat ➜ connected accounts bhi 🔗)",
+     "x": 960,
+     "y": 540,
+     "size": 46,
+     "color": "#444",
+     "t": 36.33,
+     "out": 42.69
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 24,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 175,
+     "t": 42.88,
+     "rows": [
+      {
+       "text": "Reena's A/c ...Dr.",
+       "dr": "20,000",
+       "cr": "",
+       "indent": 0,
+       "t": 45.26,
+       "hl": [
+        [
+         114.07,
+         119.16
+        ],
+        [
+         126.86,
+         133.2
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": 46.8,
+       "hl": [
+        [
+         152.53,
+         157.05
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 972,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 175,
+     "t": 79.59,
+     "rows": [
+      {
+       "text": "Purchases A/c ...Dr.",
+       "dr": "20,000",
+       "cr": "",
+       "indent": 0,
+       "t": 82.34,
+       "hl": [
+        [
+         157.34,
+         166.66
+        ]
+       ]
+      },
+      {
+       "text": "To Reena's A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": 83.59,
+       "hl": [
+        [
+         119.26,
+         120.99
+        ],
+        [
+         133.49,
+         139.64
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Type 1 mein: common ➜ hatao ✂️",
+     "x": 960,
+     "y": 557,
+     "size": 32,
+     "color": "purple",
+     "rot": -1.5,
+     "slam": 0.15,
+     "t": 91.09,
+     "out": 103.3
+    },
+    {
+     "type": "stamp",
+     "text": "Is baar common kuch nahi ❌",
+     "x": 960,
+     "y": 557,
+     "size": 32,
+     "color": "red",
+     "rot": -1.5,
+     "slam": 0.15,
+     "t": 107.24,
+     "out": 113.97
+    },
+    {
+     "type": "text",
+     "text": "**Reena**: correct mein **Dr.**  •  wrong mein __Cr.__",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 114.26,
+     "out": 120.99
+    },
+    {
+     "type": "rule",
+     "label": "Rule 🔑",
+     "color": "purple",
+     "x": 150,
+     "y": 624,
+     "t": 121.38,
+     "out": 147.14,
+     "dr": "<b>Correct ✅ ➜ side wahi</b>",
+     "drT": 126.86,
+     "drGloss": "Dr. hai toh **Dr.**, Cr. hai toh **Cr.**",
+     "drGlossT": 127.82,
+     "cr": "<i>Wrong ❌ ➜ side ulti</i>",
+     "crT": 133.49,
+     "crGloss": "Dr. tha ➜ ab __Cr.__ (aur ulta)",
+     "crGlossT": 134.45
+    },
+    {
+     "type": "text",
+     "text": "Reena 2 baar **Dr.** ➜ ek baar likho, amount **double** ✖️2",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 140.13,
+     "out": 147.24
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 54,
+     "amtw": 200,
+     "t": 147.34,
+     "rows": [
+      {
+       "text": "Reena's A/c ...Dr.",
+       "dr": "40,000",
+       "cr": "",
+       "indent": 0,
+       "t": 149.26,
+       "hl": [
+        [
+         180.13,
+         182.24
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": 153.49,
+       "hl": [
+        [
+         182.34,
+         184.16
+        ]
+       ]
+      },
+      {
+       "text": "To Purchases A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": 169.07,
+       "hl": [
+        [
+         184.26,
+         186.66
+        ]
+       ]
+      }
+     ],
+     "narration": {
+      "text": "(Being sale to Reena wrongly entered in Purchases Book, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 173.01
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "Wrong ka Purchases Dr. ➜ ab Cr. 🔁",
+     "x": 960,
+     "y": 557,
+     "size": 32,
+     "color": "purple",
+     "rot": -1.5,
+     "slam": 0.15,
+     "t": 157.53,
+     "out": 166.57
+    }
+   ]
+  },
+  {
+   "id": "ex2",
+   "start": 186.94,
+   "end": 279.38,
+   "items": [
+    {
+     "type": "question",
+     "num": 2,
+     "text": "A purchase of goods from Ramesh amounting to **₹15,000** has been wrongly passed through the Sales Book.",
+     "galti": "Galti: Purchases Book ki jagah Sales Book ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 187.28,
+     "gt": 213.7,
+     "hl": [
+      [
+       196.8,
+       203.64
+      ]
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 24,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 175,
+     "t": 203.93,
+     "rows": [
+      {
+       "text": "Purchases A/c ...Dr.",
+       "dr": "15,000",
+       "cr": "",
+       "indent": 0,
+       "t": 208.16,
+       "hl": [
+        [
+         230.66,
+         234.89
+        ],
+        [
+         263.26,
+         266.53
+        ]
+       ]
+      },
+      {
+       "text": "To Ramesh's A/c",
+       "dr": "",
+       "cr": "15,000",
+       "indent": 1,
+       "t": 210.09,
+       "hl": [
+        [
+         235.09,
+         240.09
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 972,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 175,
+     "t": 219.41,
+     "rows": [
+      {
+       "text": "Ramesh's A/c ...Dr.",
+       "dr": "15,000",
+       "cr": "",
+       "indent": 0,
+       "t": 221.14,
+       "hl": [
+        [
+         240.09,
+         244.22
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "15,000",
+       "indent": 1,
+       "t": 222.49,
+       "hl": [
+        [
+         266.82,
+         272.68
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Correct entry ke according chalo ✅",
+     "x": 960,
+     "y": 557,
+     "size": 32,
+     "color": "green",
+     "rot": -1.5,
+     "slam": 0.15,
+     "t": 226.53,
+     "out": 230.47
+    },
+    {
+     "type": "text",
+     "text": "Ramesh 2 baar **Cr.** ➜ ek baar likho, amount **double**: **30,000**",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 244.41,
+     "out": 250.95
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 54,
+     "amtw": 200,
+     "t": 251.14,
+     "rows": [
+      {
+       "text": "Purchases A/c ...Dr.",
+       "dr": "15,000",
+       "cr": "",
+       "indent": 0,
+       "t": 253.45,
+       "hl": [
+        [
+         258.36,
+         260.28
+        ]
+       ]
+      },
+      {
+       "text": "Sales A/c ...Dr.",
+       "dr": "15,000",
+       "cr": "",
+       "indent": 0,
+       "t": 254.8,
+       "hl": [
+        [
+         260.28,
+         263.07
+        ],
+        [
+         270.66,
+         272.68
+        ]
+       ]
+      },
+      {
+       "text": "To Ramesh's A/c",
+       "dr": "",
+       "cr": "30,000",
+       "indent": 1,
+       "t": 256.14,
+       "hl": [
+        [
+         272.97,
+         279.32
+        ]
+       ]
+      }
+     ],
+     "narration": {
+      "text": "(Being purchase from Ramesh wrongly entered in Sales Book, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 263.16
+     }
+    },
+    {
+     "type": "text",
+     "text": "Correct ➜ **as it is** ✅   •   Wrong ➜ __reverse__ 🔁",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 263.36,
+     "out": 272.68
+    }
+   ]
+  },
+  {
+   "id": "ex3",
+   "start": 279.55,
+   "end": 354.84,
+   "items": [
+    {
+     "type": "question",
+     "num": 3,
+     "text": "A return of goods worth **₹5,000** by Mohan was entered in the Purchases Return Book.",
+     "galti": "Galti: Sales Return Book ki jagah Purchases Return Book ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 279.55,
+     "gt": 304.83,
+     "hl": []
+    },
+    {
+     "type": "text",
+     "text": "Mohan ne goods **wapas** kiye ➜ hamare liye **Sales Return** 📦↩️",
+     "x": 960,
+     "y": 420,
+     "size": 56,
+     "t": 292.13,
+     "out": 298.67
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 24,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 150,
+     "t": 298.77,
+     "rows": [
+      {
+       "text": "Sales Return A/c ...Dr.",
+       "dr": "5,000",
+       "cr": "",
+       "indent": 0,
+       "t": 300.6,
+       "hl": [
+        [
+         323.38,
+         326.46
+        ]
+       ]
+      },
+      {
+       "text": "To Mohan's A/c",
+       "dr": "",
+       "cr": "5,000",
+       "indent": 1,
+       "t": 302.13,
+       "hl": [
+        [
+         326.94,
+         328.1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Purchases ➜ **Dr.**   •   Purchases Return ➜ **Cr.**",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 309.73,
+     "out": 314.06
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 972,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 150,
+     "t": 314.25,
+     "rows": [
+      {
+       "text": "Mohan's A/c ...Dr.",
+       "dr": "5,000",
+       "cr": "",
+       "indent": 0,
+       "t": 315.5,
+       "hl": [
+        [
+         328.97,
+         333.39
+        ]
+       ]
+      },
+      {
+       "text": "To Purchases Return A/c",
+       "dr": "",
+       "cr": "5,000",
+       "indent": 1,
+       "t": 316.75,
+       "hl": [
+        [
+         338.58,
+         342.72
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Mohan 2 baar **Cr.** ➜ ek baar likho, amount **double**: **10,000**",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 333.58,
+     "out": 338.39
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 54,
+     "amtw": 200,
+     "t": 343.0,
+     "rows": [
+      {
+       "text": "Sales Return A/c ...Dr.",
+       "dr": "5,000",
+       "cr": "",
+       "indent": 0,
+       "t": 343.2,
+       "hl": [
+        [
+         347.91,
+         349.64
+        ]
+       ]
+      },
+      {
+       "text": "Purchases Return A/c ...Dr.",
+       "dr": "5,000",
+       "cr": "",
+       "indent": 0,
+       "t": 345.41,
+       "hl": [
+        [
+         350.02,
+         351.56
+        ]
+       ]
+      },
+      {
+       "text": "To Mohan's A/c",
+       "dr": "",
+       "cr": "10,000",
+       "indent": 1,
+       "t": 347.14,
+       "hl": [
+        [
+         351.95,
+         354.74
+        ]
+       ]
+      }
+     ],
+     "narration": {
+      "text": "(Being return by Mohan wrongly entered in Purchases Return Book, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 343.97
+     }
+    }
+   ]
+  },
+  {
+   "id": "ex4",
+   "start": 355.02,
+   "end": 424.36,
+   "items": [
+    {
+     "type": "question",
+     "num": 4,
+     "text": "A return of goods worth **₹8,000** to Sohan was passed through the Sales Return Book.",
+     "galti": "Galti: Purchases Return Book ki jagah Sales Return Book ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 355.02,
+     "gt": 389.3,
+     "hl": [
+      [
+       371.23,
+       375.55
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**'Book'** likha hai ➜ **Type 2** 📚",
+     "x": 960,
+     "y": 420,
+     "size": 66,
+     "t": 362.86,
+     "out": 366.13
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 24,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 150,
+     "t": 366.23,
+     "rows": [
+      {
+       "text": "Sohan's A/c ...Dr.",
+       "dr": "8,000",
+       "cr": "",
+       "indent": 0,
+       "t": 366.81,
+       "hl": [
+        [
+         399.01,
+         402.86
+        ]
+       ]
+      },
+      {
+       "text": "To Purchases Return A/c",
+       "dr": "",
+       "cr": "8,000",
+       "indent": 1,
+       "t": 368.54,
+       "hl": [
+        [
+         409.98,
+         413.44
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Humne goods **wapas** kiye ➜ **Purchases Return** 📦➡️",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 376.03,
+     "out": 381.71
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 972,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 150,
+     "t": 394.01,
+     "rows": [
+      {
+       "text": "Sales Return A/c ...Dr.",
+       "dr": "8,000",
+       "cr": "",
+       "indent": 0,
+       "t": 395.36,
+       "hl": [
+        [
+         413.53,
+         418.73
+        ]
+       ]
+      },
+      {
+       "text": "To Sohan's A/c",
+       "dr": "",
+       "cr": "8,000",
+       "indent": 1,
+       "t": 396.9,
+       "hl": [
+        [
+         402.96,
+         404.5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Sohan 2 baar **Dr.** ➜ ek baar likho, amount **double**: **16,000**",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 404.59,
+     "out": 409.4
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 54,
+     "amtw": 200,
+     "t": 406.8,
+     "rows": [
+      {
+       "text": "Sohan's A/c ...Dr.",
+       "dr": "16,000",
+       "cr": "",
+       "indent": 0,
+       "t": 407.09,
+       "hl": [
+        [
+         418.82,
+         422.28
+        ]
+       ]
+      },
+      {
+       "text": "To Purchases Return A/c",
+       "dr": "",
+       "cr": "8,000",
+       "indent": 1,
+       "t": 410.75,
+       "hl": [
+        [
+         422.28,
+         424.3
+        ]
+       ]
+      },
+      {
+       "text": "To Sales Return A/c",
+       "dr": "",
+       "cr": "8,000",
+       "indent": 1,
+       "t": 416.13
+      }
+     ],
+     "narration": {
+      "text": "(Being return to Sohan wrongly entered in Sales Return Book, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 419.01
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "start": 424.92,
+   "end": 448.53,
+   "items": [
+    {
+     "type": "text",
+     "text": "Type 2 kaise pehchanein? 🔍",
+     "font": "head",
+     "x": 960,
+     "y": 190,
+     "size": 76,
+     "t": 424.92
+    },
+    {
+     "type": "card",
+     "title": "Pehchaan + Tareeka",
+     "sub": "har Type 2 question mein",
+     "icon": "📚",
+     "color": "blue",
+     "x": 310,
+     "y": 290,
+     "w": 1300,
+     "h": 560,
+     "t": 425.59,
+     "lines": [
+      {
+       "text": "Question mein **'Book'** likha ➜ **Type 2** error",
+       "t": 429.82
+      },
+      {
+       "text": "Connected accounts bhi lapete mein 🔗",
+       "t": 436.17
+      },
+      {
+       "text": "Correct + Wrong entry ➜ **merge** ➜ ek Rectified entry",
+       "t": 442.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex5",
+   "start": 448.71,
+   "end": 552.8000000000001,
+   "items": [
+    {
+     "type": "question",
+     "num": 5,
+     "text": "Salary paid **₹3,500** was recorded in the Cash Book as ₹3,050.",
+     "galti": "Galti: amount galat likha (₹3,050) ❌",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 448.71,
+     "gt": 460.16,
+     "hl": []
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 24,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 175,
+     "t": 464.78,
+     "rows": [
+      {
+       "text": "Salary A/c ...Dr.",
+       "dr": "3,500",
+       "cr": "",
+       "indent": 0,
+       "t": 467.86,
+       "hl": [
+        [
+         478.14,
+         484.49
+        ]
+       ]
+      },
+      {
+       "text": "To Cash A/c",
+       "dr": "",
+       "cr": "3,500",
+       "indent": 1,
+       "t": 468.72
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 972,
+     "y": 285,
+     "w": 924,
+     "fs": 52,
+     "amtw": 175,
+     "t": 470.36,
+     "rows": [
+      {
+       "text": "Salary A/c ...Dr.",
+       "dr": "3,050",
+       "cr": "",
+       "indent": 0,
+       "t": 471.89
+      },
+      {
+       "text": "To Cash A/c",
+       "dr": "",
+       "cr": "3,050",
+       "indent": 1,
+       "t": 472.86
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Entry **same** ✅   •   sirf __amount__ galat ❌",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 474.39,
+     "out": 478.05
+    },
+    {
+     "type": "text",
+     "text": "**3,050** dono mein same ➜ __ignore__",
+     "x": 960,
+     "y": 557,
+     "size": 44,
+     "t": 485.55,
+     "out": 496.61
+    },
+    {
+     "type": "card",
+     "title": "Farak nikalo 🧮",
+     "sub": "",
+     "icon": "",
+     "color": "orange",
+     "x": 410,
+     "y": 614,
+     "w": 1100,
+     "h": 300,
+     "t": 485.74,
+     "out": 519.39,
+     "lines": [
+      {
+       "text": "3,500 − 3,050 = **450**",
+       "t": 497.66
+      },
+      {
+       "text": "450 **correct** mein zyada ➜ wahi side ✅",
+       "t": 513.34
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Faltu amount __wrong__ entry mein hota ➜ entry **reverse** 🔁",
+     "x": 960,
+     "y": 557,
+     "size": 40,
+     "t": 505.16,
+     "out": 513.05
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 54,
+     "amtw": 200,
+     "t": 519.68,
+     "rows": [
+      {
+       "text": "Salary A/c ...Dr.",
+       "dr": "450",
+       "cr": "",
+       "indent": 0,
+       "t": 521.22,
+       "hl": [
+        [
+         547.79,
+         550.87
+        ]
+       ]
+      },
+      {
+       "text": "To Cash A/c",
+       "dr": "",
+       "cr": "450",
+       "indent": 1,
+       "t": 522.38,
+       "hl": [
+        [
+         547.79,
+         550.87
+        ]
+       ]
+      }
+     ],
+     "narration": {
+      "text": "(Being salary ₹3,500 wrongly recorded as ₹3,050, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 543.27
+     }
+    },
+    {
+     "type": "text",
+     "text": "Agar zyada __wrong__ mein hota ➜ __Cash A/c Dr. To Salary A/c__",
+     "x": 960,
+     "y": 557,
+     "size": 40,
+     "t": 525.07,
+     "out": 534.34
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 552.8000000000001,
+   "end": 568.6,
+   "items": [
+    {
+     "type": "text",
+     "text": "Part 2 ✅ Book Errors",
+     "font": "head",
+     "x": 640,
+     "y": 190,
+     "size": 70,
+     "t": 552.9
+    },
+    {
+     "type": "card",
+     "title": "Yaad rakho 📝",
+     "sub": "Type 2 ka tareeka",
+     "icon": "",
+     "color": "purple",
+     "x": 120,
+     "y": 260,
+     "w": 1040,
+     "h": 560,
+     "t": 553.4,
+     "lines": [
+      {
+       "text": "1. **'Book'** likha ➜ Type 2 error",
+       "t": 554.0
+      },
+      {
+       "text": "2. Correct entry ➜ side wahi ✅",
+       "t": 554.6
+      },
+      {
+       "text": "3. Wrong entry ➜ side ulti 🔁",
+       "t": 555.2
+      },
+      {
+       "text": "4. Account 2 baar ➜ ek baar, amount double",
+       "t": 555.8000000000001
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Part 1 nahi dekha? Yahan dekho 👉",
+     "font": "head",
+     "x": 640,
+     "y": 900,
+     "size": 54,
+     "color": "red",
+     "t": 557.0
+    },
+    {
+     "type": "text",
+     "text": "Part 3 jald aa raha hai 🔔 Subscribe karo",
+     "x": 640,
+     "y": 985,
+     "size": 38,
+     "color": "#444",
+     "t": 557.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.0,
+   "e": 3.2,
+   "text": "Aaj hum thodi badi mistakes ko theek karna seekhenge,"
+  },
+  {
+   "s": 3.49,
+   "e": 5.7,
+   "text": "jinhe hum **Type 2 error** bolte hain."
+  },
+  {
+   "s": 5.81,
+   "e": 9.47,
+   "text": "Ye actually **book mistakes** hoti hain, jinhe hum book mistake bolte hain."
+  },
+  {
+   "s": 9.47,
+   "e": 14.56,
+   "text": "Kyunki **account mistake** wo hoti hai, jo sirf individual account pe effect daalti hai,"
+  },
+  {
+   "s": 14.66,
+   "e": 21.0,
+   "text": "lekin **book mistakes** apne saath-saath connected accounts par bhi effect daalti hain."
+  },
+  {
+   "s": 21.2,
+   "e": 23.5,
+   "text": "Chaliye, example ki help se samajhte hain."
+  },
+  {
+   "s": 23.6,
+   "e": 31.39,
+   "text": "**Example number 1**: Credit sale to Reena for ₹20,000, wrongly passed through Purchase Book."
+  },
+  {
+   "s": 31.87,
+   "e": 36.14,
+   "text": "Ab isme dekhiye: **'Book'** word likha hai, isme 'account' word nahi likha hai."
+  },
+  {
+   "s": 36.14,
+   "e": 42.5,
+   "text": "It means ye aisi galti hui hai, jisse usse **connected accounts** bhi affected honge."
+  },
+  {
+   "s": 42.88,
+   "e": 47.19,
+   "text": "Toh chaliye, pehle hum karte hain **correct entry**: **Reena A/c Dr. To Sales**."
+  },
+  {
+   "s": 47.48,
+   "e": 54.01,
+   "text": "Likha tha: credit sale to Reena for ₹20,000. Hum pehle itna question padhenge, aur apni correct entry banayenge."
+  },
+  {
+   "s": 54.5,
+   "e": 61.8,
+   "text": "Reena ko credit sale ki gayi hai ₹20,000 ki, toh entry: **Reena Dr. To Sales**, 20,000."
+  },
+  {
+   "s": 62.0,
+   "e": 68.34,
+   "text": "Ab __wrong__ kya kar diya? Wrongly passed through Purchase Book: humne use __Purchase Book__ mein daal diya."
+  },
+  {
+   "s": 68.34,
+   "e": 73.05,
+   "text": "Matlab use **Sales Book** mein daalna chahiye tha, daal diya __Purchase Book__ mein."
+  },
+  {
+   "s": 73.05,
+   "e": 79.21,
+   "text": "Ab yahan pe kya gadbad hogi? Sales toh hamari credit hoti hai, purchase book mein daal diya, toh wo bhi problem hogi."
+  },
+  {
+   "s": 79.59,
+   "e": 85.03,
+   "text": "Toh **wrong entry** hogi: __Purchases A/c Dr. To Reena__, 20,000."
+  },
+  {
+   "s": 85.41,
+   "e": 92.91,
+   "text": "Ab in dono entries ko dekhein: jaise humne **Type 1** mein kiya tha, kuch **common** mil jaata tha,"
+  },
+  {
+   "s": 92.91,
+   "e": 97.14,
+   "text": "us common ko hum hata dete the, ignore karke,"
+  },
+  {
+   "s": 97.14,
+   "e": 103.39,
+   "text": "aur phir correct aur wrong entry ko mila ke ek rectified entry kar dete the."
+  },
+  {
+   "s": 103.39,
+   "e": 107.14,
+   "text": "Ab yahan pe bhi dono ko mila ke **rectified entry** karni hai,"
+  },
+  {
+   "s": 107.14,
+   "e": 113.97,
+   "text": "but problem ye hai ki in dono entries mein __common kuch nahi__ hai, toh hum kuch bhi hata nahi sakte."
+  },
+  {
+   "s": 114.07,
+   "e": 120.99,
+   "text": "Common ye hai ki **Reena** dono entries mein aa raha hai: ek baar Reena **debit** hai, aur ek baar __credit__."
+  },
+  {
+   "s": 121.09,
+   "e": 126.76,
+   "text": "Ab jab hum rectified entry karenge, toh sabse pehle **correct entry** ke according chalenge."
+  },
+  {
+   "s": 126.86,
+   "e": 133.2,
+   "text": "Correct entry mein jo cheez hai, use **as it is** rakhna hai: Reena debit ho rahi hai, toh Reena **debit** hi hogi."
+  },
+  {
+   "s": 133.49,
+   "e": 139.64,
+   "text": "Lekin wrong entry mein Reena __credit__ ho rahi hai, use bhi theek karna hai: is Reena ko bhi **debit** karna padega."
+  },
+  {
+   "s": 140.03,
+   "e": 147.34,
+   "text": "Matlab Reena humein **do baar debit** karni padegi. Do baar na likh kar, hum **amount double** kar denge."
+  },
+  {
+   "s": 147.34,
+   "e": 152.24,
+   "text": "Toh **Reena A/c Dr.**, usmein hum **40,000** lenge."
+  },
+  {
+   "s": 152.53,
+   "e": 157.05,
+   "text": "**To Sales**, kyunki correct entry mein To Sales hai, wo toh rahega hi."
+  },
+  {
+   "s": 157.34,
+   "e": 166.66,
+   "text": "Lekin wrong entry mein Purchases __debit__ hai, use **reverse** karna padega, kyunki wrong entry ko correct karne ke liye reverse karna padta hai."
+  },
+  {
+   "s": 166.66,
+   "e": 172.63,
+   "text": "To Sales already tha, **To Purchases A/c** aur ho jaayega: 20,000, 20,000."
+  },
+  {
+   "s": 172.91,
+   "e": 179.84,
+   "text": "Toh hamari final entry banegi: **Reena Dr. To Sales A/c, To Purchases A/c**."
+  },
+  {
+   "s": 180.13,
+   "e": 186.66,
+   "text": "Reena ke aage debit mein **40,000**, Sales ke aage 20,000, aur Purchases ke aage 20,000."
+  },
+  {
+   "s": 187.28,
+   "e": 196.51,
+   "text": "**Example 2**: A purchase of goods from Ramesh amounting to ₹15,000 has been wrongly passed through the Sales Book."
+  },
+  {
+   "s": 196.8,
+   "e": 203.64,
+   "text": "Pehle **correct entry** banate hain: a purchase of goods from Ramesh amounting to ₹15,000."
+  },
+  {
+   "s": 203.93,
+   "e": 212.68,
+   "text": "Humne Ramesh se ₹15,000 ki purchases ki hain, toh correct entry: **Purchases A/c Dr. To Ramesh**, 15,000."
+  },
+  {
+   "s": 212.87,
+   "e": 219.22,
+   "text": "Par humne kiya kya? Wrongly passed through the Sales Book: purchase ko humne __Sales Book__ mein daal diya."
+  },
+  {
+   "s": 219.41,
+   "e": 226.14,
+   "text": "Toh **wrong entry** banegi: __Ramesh Dr. To Sales A/c__, 15,000."
+  },
+  {
+   "s": 226.43,
+   "e": 230.47,
+   "text": "Ab iski **rectified entry** kaise banayenge? Correct entry ke according chalenge."
+  },
+  {
+   "s": 230.66,
+   "e": 234.89,
+   "text": "Correct entry mein Purchases A/c **debit** hai, toh Purchases A/c debit ho jaayega,"
+  },
+  {
+   "s": 235.09,
+   "e": 240.09,
+   "text": "aur Ramesh A/c **credit** hai, toh Ramesh A/c credit ho jaayega."
+  },
+  {
+   "s": 240.09,
+   "e": 244.22,
+   "text": "Lekin wrong entry mein Ramesh __debit__ ho raha hai, use bhi **credit** karna padega."
+  },
+  {
+   "s": 244.32,
+   "e": 250.95,
+   "text": "Toh Ramesh **double credit** ho raha hai: To Ramesh ek hi baar likh kar, usmein double amount: **30,000**."
+  },
+  {
+   "s": 251.14,
+   "e": 257.97,
+   "text": "Toh final entry: **Purchases A/c Dr., Sales A/c Dr. To Ramesh**, 30,000,"
+  },
+  {
+   "s": 258.36,
+   "e": 263.07,
+   "text": "aur 15,000 Purchases mein aayega, 15,000 Sales mein."
+  },
+  {
+   "s": 263.26,
+   "e": 266.53,
+   "text": "Dekhiye, correct entry **as it is** rahi: Purchases To Ramesh."
+  },
+  {
+   "s": 266.82,
+   "e": 272.68,
+   "text": "Aur wrong entry, Ramesh To Sales, use humne **reverse** kar diya: Sales Dr. To Ramesh."
+  },
+  {
+   "s": 272.97,
+   "e": 279.32,
+   "text": "To Ramesh do baar aa raha tha, toh humne do baar na likh kar **amount double** kar diya."
+  },
+  {
+   "s": 279.55,
+   "e": 287.12,
+   "text": "**Example 3**: A return of goods worth ₹5,000 by Mohan was entered in the Purchases Return Book."
+  },
+  {
+   "s": 287.41,
+   "e": 294.54,
+   "text": "Mohan ne humein goods return ki thi, ₹5,000 ki."
+  },
+  {
+   "s": 294.63,
+   "e": 298.67,
+   "text": "Toh ye goods return matlab **Sales Return** ho gaye: humein goods wapas mili hain."
+  },
+  {
+   "s": 298.77,
+   "e": 304.54,
+   "text": "Toh **correct entry**: **Sales Return A/c Dr. To Mohan**, 5,000."
+  },
+  {
+   "s": 304.73,
+   "e": 309.54,
+   "text": "Lekin galti se humne use __Purchases Return Book__ mein enter kar diya."
+  },
+  {
+   "s": 309.63,
+   "e": 314.15,
+   "text": "Purchases hamari **debit** hoti hain, par Purchases Return hamari **credit** hoti hai."
+  },
+  {
+   "s": 314.25,
+   "e": 319.73,
+   "text": "Toh **wrong entry**: __Mohan Dr. To Purchases Return A/c__, 5,000."
+  },
+  {
+   "s": 319.92,
+   "e": 322.9,
+   "text": "Ab iske base par jab hum **rectified entry** banayenge,"
+  },
+  {
+   "s": 323.38,
+   "e": 328.1,
+   "text": "toh Sales Return A/c Dr. **as it is** rahega, To Mohan **as it is** rahega."
+  },
+  {
+   "s": 328.38,
+   "e": 333.39,
+   "text": "Lekin Mohan, jo wrong entry mein __debit__ tha, wo bhi **credit** hoga."
+  },
+  {
+   "s": 333.49,
+   "e": 338.39,
+   "text": "Toh Mohan credit ho jaayega: do baar karne ke bajaaye, ek baar karke **double** le lenge."
+  },
+  {
+   "s": 338.58,
+   "e": 342.72,
+   "text": "Aur jo wrong entry mein Purchases Return __credit__ tha, uski entry ban jaayegi:"
+  },
+  {
+   "s": 343.0,
+   "e": 347.62,
+   "text": "**Sales Return A/c Dr., Purchases Return A/c Dr. To Mohan**:"
+  },
+  {
+   "s": 347.91,
+   "e": 354.74,
+   "text": "Sales Return 5,000, Purchases Return 5,000, aur To Mohan mein aa jaayega **10,000**."
+  },
+  {
+   "s": 355.02,
+   "e": 362.38,
+   "text": "**Example 4**: A return of goods worth ₹8,000 to Sohan was passed through the Sales Return Book."
+  },
+  {
+   "s": 362.76,
+   "e": 366.23,
+   "text": "Dekhiye, **'Book'** likha hai yahan par. Ab hum iski **correct entry** karenge:"
+  },
+  {
+   "s": 366.61,
+   "e": 371.13,
+   "text": "**Sohan Dr. To Purchases Return A/c**, 8,000."
+  },
+  {
+   "s": 371.23,
+   "e": 375.55,
+   "text": "Kyunki question mein likha tha: a return of goods worth ₹8,000 to Sohan."
+  },
+  {
+   "s": 375.84,
+   "e": 381.71,
+   "text": "Humne Sohan ko goods return kiye: khareede honge, toh return kar diye. Toh ye **Purchases Return** ho gaya."
+  },
+  {
+   "s": 381.9,
+   "e": 386.9,
+   "text": "Isliye correct entry bani: Sohan Dr. To Purchases Return A/c, 8,000."
+  },
+  {
+   "s": 387.09,
+   "e": 393.82,
+   "text": "But galti kya hui? Passed through the Sales Return Book: humne use __Sales Return Book__ mein daal diya."
+  },
+  {
+   "s": 394.01,
+   "e": 398.63,
+   "text": "Toh **wrong entry**: __Sales Return A/c Dr. To Sohan__, 8,000."
+  },
+  {
+   "s": 399.01,
+   "e": 404.5,
+   "text": "Dekhiye, Sohan correct entry mein **debit** ho raha hai, aur wrong entry mein __credit__."
+  },
+  {
+   "s": 404.5,
+   "e": 409.59,
+   "text": "Toh wrong entry wale ko bhi **debit** karna hai: Sohan A/c debit, **double amount** se: **16,000**."
+  },
+  {
+   "s": 409.98,
+   "e": 413.44,
+   "text": "Aur correct entry mein To Purchases Return tha, wo **as it is** rahega."
+  },
+  {
+   "s": 413.53,
+   "e": 418.73,
+   "text": "Aur wrong entry mein jo Sales Return __debit__ hai, wo bhi **credit** ho jaayega."
+  },
+  {
+   "s": 418.82,
+   "e": 424.3,
+   "text": "Toh final entry bani: **Sohan Dr. 16,000**, Return A/c 8,000..."
+  },
+  {
+   "s": 424.92,
+   "e": 429.82,
+   "text": "Dekhiye, jo bhi examples main aapko bata rahi hoon, in sab mein aap dekhenge"
+  },
+  {
+   "s": 429.82,
+   "e": 433.48,
+   "text": "ki **'Book'** word likha hua hai: iska matlab ye **Type 2 error** hai."
+  },
+  {
+   "s": 433.48,
+   "e": 441.07,
+   "text": "Type 2 error means aise error jo sirf ek account pe effect nahi daalte, connected accounts ko bhi **lapete** mein le lete hain."
+  },
+  {
+   "s": 441.17,
+   "e": 448.38,
+   "text": "Aur isiliye humein correct aur wrong entry ko **merge** karke ek nayi **rectified entry** banani padti hai."
+  },
+  {
+   "s": 448.71,
+   "e": 456.03,
+   "text": "**Example 5**: Salary paid ₹3,500, recorded in Cash Book as __₹3,050__."
+  },
+  {
+   "s": 457.38,
+   "e": 464.01,
+   "text": "Humne salary pay ki thi ₹3,500, lekin galti se Cash Book mein entry kar di __3,050__."
+  },
+  {
+   "s": 464.68,
+   "e": 469.59,
+   "text": "Toh ab entry banate hain. **Correct entry**: **Salary A/c Dr. To Cash**, 3,500."
+  },
+  {
+   "s": 470.36,
+   "e": 473.43,
+   "text": "**Wrong entry**: Salary A/c Dr. To Cash, __3,050__."
+  },
+  {
+   "s": 474.3,
+   "e": 478.14,
+   "text": "Ab in dono mein entry toh **same** hai, entry mein koi gadbad nahi hai,"
+  },
+  {
+   "s": 478.14,
+   "e": 484.49,
+   "text": "but __amount__ lene mein gadbad kar di hai: correct entry mein extra amount hai, **450**."
+  },
+  {
+   "s": 485.45,
+   "e": 496.61,
+   "text": "Dekhein toh, wrong entry aur correct entry mein **3,050** amount same hai, dono mein: use hum __ignore__ karenge."
+  },
+  {
+   "s": 497.57,
+   "e": 504.59,
+   "text": "Toh hamara **450** amount, humein correct entry ki taraf aur lena padega."
+  },
+  {
+   "s": 505.07,
+   "e": 513.05,
+   "text": "Agar ye balance __wrong entry__ mein aata, matlab wrong entry mein faltu amount liya hota, toh hum entry **reverse** kar dete."
+  },
+  {
+   "s": 513.24,
+   "e": 519.3,
+   "text": "But ye correct entry mein extra aa raha hai, 450, toh hum correct entry hi rectify karenge."
+  },
+  {
+   "s": 519.68,
+   "e": 524.39,
+   "text": "Entry banegi: **Salary A/c Dr. To Cash**, amount aayega **450**."
+  },
+  {
+   "s": 524.97,
+   "e": 534.34,
+   "text": "Agar ye 450 wrong entry mein aata, toh entry reverse karni padti: tab hum karte __Cash A/c Dr. To Salary A/c__."
+  },
+  {
+   "s": 534.63,
+   "e": 543.08,
+   "text": "But abhi 450 ka balance hamari first entry, jo correct entry thi, usmein aa raha hai,"
+  },
+  {
+   "s": 543.17,
+   "e": 547.69,
+   "text": "isliye correct entry ko correct hi lete hain, use reverse nahi karte."
+  },
+  {
+   "s": 547.79,
+   "e": 550.87,
+   "text": "Entry banegi: **Salary A/c Dr. To Cash, 450**."
+  },
+  {
+   "s": 551.25,
+   "e": 552.6,
+   "text": "Thank you! 🙏"
+  }
+ ]
+}

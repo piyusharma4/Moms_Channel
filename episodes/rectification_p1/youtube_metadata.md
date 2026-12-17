@@ -1,5 +1,7 @@
 # Rectification of Errors, Part 1: upload sheet
 
+**Uploaded:** https://youtu.be/LQDi4HUjnyM (17 Dec 2026). **To do when Part 2 is live:** edit this video's end screen so the video tile shows Part 2, and add a card at 9:50 pointing to it.
+
 Fill in YouTube Studio top to bottom in this order. Everything to copy is in a box.
 
 **Files to upload** (all in `episodes/rectification_p1/`)

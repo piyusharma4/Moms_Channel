@@ -89,7 +89,7 @@ it is highlighted while she talks about it).
 | `card` | category card, lines tick in one by one | `title`, `sub`, `icon`, `color`, `w`, `h`, `lines[{text,t}]` |
 | `rule` | label + Debit/Credit rule columns with Hindi gloss | `label`, `dr`, `drT`, `drGloss`, `drGlossT`, `cr`, ... |
 | `table` | table whose cells appear on cue | `cols`, `colW`, `rows[[text, t, color]]` |
-| `jbox` | titled journal-entry box (Correct / Wrong / Rectified); rows write in, can be struck out (common account) and highlighted; a row too long for the box shrinks the box's text to fit | `title`, `color`, `w`, `fs` (row font px, default 54), `rows[{text, dr, cr, indent, t, strike, hl}]`, `narration{text,t}` |
+| `jbox` | titled journal-entry box (Correct / Wrong / Rectified); rows write in, can be struck out (common account) and highlighted; a row too long for the box shrinks the box's text to fit | `title`, `color`, `w`, `fs` (row font px, default 54), `amtw` (Dr./Cr. column px, default 190), `rows[{text, dr, cr, indent, t, strike, hl}]`, `narration{text,t}` |
 | `question` | the exam question in a yellow card with an "Ex. N" badge; glows on entry and on `hl`; red mistake chip appears at `gt` | `num`, `label` (default "Ex."), `text` (put the amount in it as `**₹2,000**`), `galti`, `gt`, `w` |
 | `journal` | journal entry in exam format | `rows[{text, dr, cr, indent, t}]`, `narration{text,t}` |
 | `cashbook` | two-sided Simple Cash Book (Dr receipts / Cr payments); rows write in and flash | `title`, `rows`, `dr[{t,date,part,amt,hl}]`, `cr[...]`, `bal`, `totals{t,dr,cr}`, `bd`, `head` (9 column labels), `headT` (8 times: reveal each heading as she names it) |

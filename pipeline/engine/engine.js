@@ -94,6 +94,7 @@
         // The title shares the header line with the Dr./Cr. labels; it.fs sets the row font size (rows shrink to fit if needed).
         n = el('div', 'item jbox'); n.style.setProperty('--c', col(it.color || 'ink'));
         if (it.fs) n.style.setProperty('--fs', it.fs + 'px');
+        if (it.amtw) n.style.setProperty('--amtw', it.amtw + 'px'); // Dr./Cr. column width
         const hd = el('div', 'jb-row jb-hd'); hd.append(el('div', 'jb-title', fmt(it.title || '')), el('div', null, 'Dr. (₹)'), el('div', null, 'Cr. (₹)')); n.appendChild(hd);
         parts.rows = (it.rows || []).map(r => { const row = el('div', 'jb-row');
           row.append(el('div', null, (r.indent ? '&nbsp;&nbsp;&nbsp;' : '') + fmt(r.text)), el('div', null, r.dr || ''), el('div', null, r.cr || ''));

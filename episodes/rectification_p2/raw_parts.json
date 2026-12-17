@@ -1,0 +1,30 @@
+{
+ "gap": 1.0,
+ "parts": [
+  {
+   "file": "raw/WA0014.m4a",
+   "offset": 0,
+   "dur": 199.204
+  },
+  {
+   "file": "raw/WA0015.m4a",
+   "offset": 200.204,
+   "dur": 98.453
+  },
+  {
+   "file": "raw/WA0016.m4a",
+   "offset": 299.657,
+   "dur": 77.948
+  },
+  {
+   "file": "raw/WA0017.m4a",
+   "offset": 378.605,
+   "dur": 108.546
+  },
+  {
+   "file": "raw/WA0018.m4a",
+   "offset": 488.151,
+   "dur": 111.003
+  }
+ ]
+}
