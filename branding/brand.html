@@ -20,13 +20,18 @@ body { margin: 0; background: #888; }
 #logo .mono { position: absolute; left: 0; right: 0; top: 70px; text-align: center; font-family: Kalam; font-weight: 700;
   font-size: 520px; line-height: 1; color: var(--blue); letter-spacing: -10px; }
 #logo .tick { position: absolute; left: 470px; top: 470px; font-family: Kalam; font-weight: 700; font-size: 230px; color: var(--red); transform: rotate(8deg); }
+/* with ?avatar=: the profile picture is Ma'am's avatar, full bleed (YouTube crops it to a circle) */
+#logo.avatar { background: #d0ddeb; }
+#logo.avatar > * { display: none; }
+#logo.avatar > img.av { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
 /* ---------- banner: 2560 x 1440; everything important inside the centred 1546 x 423 safe area ---------- */
 #banner { width: 2560px; height: 1440px; position: relative; overflow: hidden; --m: 300px; --gap: 72px; }
 #banner .safe { position: absolute; left: 507px; top: 508px; width: 1546px; height: 423px; display: flex; align-items: center; gap: 40px; }
 #banner .safe.debug { outline: 4px dashed magenta; }
 #banner .badge { flex: 0 0 270px; height: 270px; border-radius: 50%; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.15); }
-#banner .badge img { width: 100%; height: 100%; }
+#banner .badge img { width: 100%; height: 100%; object-fit: cover; }
+#banner .badge.avatar { margin-left: 22px; flex-basis: 330px; height: 330px; background: #d0ddeb; box-shadow: 0 0 0 12px #fff, 0 0 0 18px var(--navy), 0 14px 36px rgba(0,0,0,.25); }
 #banner .txt { flex: 1; min-width: 0; }
 #banner .name { font-family: Kalam; font-weight: 700; font-size: 150px; line-height: 1; color: var(--blue); white-space: nowrap; }
 #banner .name i { font-style: normal; color: var(--red); }
@@ -67,6 +72,14 @@ document.getElementById('subs').textContent = q.get('subs') || 'Accounts • Bus
 document.getElementById('tag').innerHTML = q.get('tag') || '25+ saal ka teaching experience, ab aapke phone par.<br><b>Hinglish mein, aasaan bhasha mein.</b>';
 document.getElementById('logo').querySelector('.mono').textContent = q.get('mono') || 'M';
 if (q.get('badge')) document.getElementById('badgeimg').src = q.get('badge');
+if (q.get('avatar')) {
+  const logo = document.getElementById('logo'); logo.classList.add('avatar');
+  const im = document.createElement('img'); im.className = 'av'; im.src = q.get('avatar'); logo.appendChild(im);
+  document.getElementById('badgeimg').src = q.get('avatar');
+  document.querySelector('#banner .badge').classList.add('avatar');
+}
+// resolves once every image has loaded, so screenshots never catch a blank badge
+window.imgs = () => Promise.all([...document.images].filter(i => i.src).map(i => i.decode().catch(() => {})));
 // shrink any line that would spill out of the safe area (phones crop everything outside it)
 window.fit = () => {
   const w = document.querySelector('#banner .txt').clientWidth;

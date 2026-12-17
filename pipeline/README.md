@@ -75,7 +75,7 @@ python pipeline/make_srt.py episodes/<slug>/scenes.json episodes/<slug>/captions
 ## scenes.json
 
 Top level: `brand`, `topic` (chip at top-left), `captionWords` (max words per caption chunk),
-`scenes`, `captions`. Optional `width`/`height` (default 1920×1080), `hideProgress`, and `css` (extra CSS, e.g. a vertical Short moving `#caption`/`#brand` into the phone safe zone; see `episodes/ep02/shorts/`).
+`scenes`, `captions`. Optional `width`/`height` (default 1920×1080), `hideProgress`, `brandLogo` (default `brand/avatar.png`, Ma'am's avatar shown next to the channel name in the top-right corner of every video; `false` hides it), and `css` (extra CSS, e.g. a vertical Short moving `#caption`/`#brand` into the phone safe zone; see `episodes/ep02/shorts/`).
 
 Each scene: `{ "id", "start", "end", "items": [...] }`. Every item has `type`, `t` (seconds when it
 appears), `x`, `y`, and optionally `out` (when it fades away) and `hl` (list of `[start, end]` windows when

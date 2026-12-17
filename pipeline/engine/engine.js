@@ -18,7 +18,10 @@
   const fmt = s => String(s).replace(/\*\*(.+?)\*\*/g, '<b style="color:var(--blue)">$1</b>').replace(/__(.+?)__/g, '<b style="color:var(--red)">$1</b>');
 
   // chrome: brand, topic chip, progress bar, captions
-  const brand = el('div', null, S.brand || ''); brand.id = 'brand';
+  // brand: channel name + Ma'am's avatar (pipeline/engine/brand/avatar.png) in the top-right corner.
+  // S.brandLogo: another image path (relative to stage.html), or false for the name alone.
+  const brand = el('div', null, `<span class="bname">${S.brand || ''}</span>`); brand.id = 'brand';
+  const logo = S.brandLogo === false ? null : el('img'); if (logo) { logo.src = S.brandLogo || 'brand/avatar.png'; brand.appendChild(logo); }
   const chip = el('div', null, S.topic || ''); chip.id = 'chip'; if (!S.topic) chip.style.display = 'none';
   const bar = el('div'); bar.id = 'prog'; if (S.hideProgress) bar.style.display = 'none';
   const cap = el('div'); cap.id = 'caption';
@@ -285,5 +288,5 @@
     cap.style.display = c ? '' : 'none'; if (c && cap.dataset.k !== c.text) { cap.dataset.k = c.text; cap.innerHTML = fmt(c.text); }
   };
   window.seek(0);
-  window.__ready = document.fonts.ready.then(() => true);
+  window.__ready = Promise.all([document.fonts.ready, logo ? logo.decode().catch(() => {}) : null]).then(() => true);
 })();

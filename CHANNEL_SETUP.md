@@ -66,9 +66,9 @@ Handles are 3–30 characters: letters, numbers, `.`, `_` and `-`. Keep it ident
 ## 2. Profile picture (logo)
 
 - **File:** `branding/UPLOAD_profile_800x800.png` (800×800). Re-render with `node branding/render_brand.js "Name"`.
-- **Design:** a big handwritten **"M"** on notebook paper inside a navy ring, with a red teacher's ✓.
-- **Why this design:** YouTube shows the profile picture as a **circle at about 98×98 px**, and often smaller (24–40 px in comments and search). One bold letter plus one symbol survives that size; a full name or a photo doesn't. The red ✓ is the "teacher" signal.
-- The same mark is reused as the in-video watermark and on Instagram later, which keeps the identity consistent.
+- **Design (since Dec 2026):** Ma'am's 3D cartoon avatar (red bindi, glasses, gold jhumkas, saree), full bleed on a soft blue background. Source files: `branding/avatar_square_800.png` (square, for upload) and `branding/avatar_round_800.png` (circle with transparent corners). They were cropped from a phone screenshot, so replace them with the original image file when it's available; it will be sharper.
+- **Where it appears:** the profile picture, the badge on the banner, and the top-right corner of every video (`pipeline/engine/brand/avatar.png`, drawn next to the channel name). The video watermark should be this same image.
+- The earlier "M + red ✓" monogram can still be rendered with `node branding/render_brand.js --no-avatar`.
 
 ## 3. Banner
 
