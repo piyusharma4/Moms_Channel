@@ -32,5 +32,12 @@ from here directly. Scripts send the header `xi-api-key: proxy-injected` and the
 - `/v1/audio-isolation` and `/v1/speech-to-text` accepted the key, and empty test requests stopped
   at the missing-file check (HTTP 422, nothing charged). The first real run confirms the
   permissions fully.
+- **First real run (17 Dec 2026, Rectification Part 1): refused.** `/v1/audio-isolation` returned 401
+  "missing the permission audio_isolation" (the earlier 422 came before the permission check). Nothing
+  was charged (usage still 0 / 10,000). To enable it: ElevenLabs → Developers → API keys → edit the key →
+  turn on **Audio Isolation** (and **Speech to Text** for Scribe), then update the value of the network secret
+  for `api.elevenlabs.io` in the Moms_Channel environment settings. No code change is needed.
+- Cost to plan for: Voice Isolator is billed by audio length, and a chapter is now ~11 minutes of raw
+  recording, so check the rate against the 10,000 free credits first and isolate only the kept (edited) sections.
 
 Before any paid run, get a free `estimate_only` quote and compare it with the remaining credits.

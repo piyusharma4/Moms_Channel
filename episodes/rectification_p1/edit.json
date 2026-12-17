@@ -1,0 +1,33 @@
+{
+ "cuts": [
+  [
+   499.06,
+   501.7,
+   "slip: 'correct entry banegi... rectified, sorry' - keep 'rectified entry banegi'"
+  ],
+  [
+   568.06,
+   569.22,
+   "slip: 'trade expenses credit debit ho rahe' - drop 'credit'"
+  ],
+  [
+   348.81,
+   350.73,
+   "slip: '5000 debit bhi ho raha hai credit'"
+  ],
+  [
+   382.33,
+   385.49,
+   "unfinished: 'wo galti ko su...' - next sentence says it cleanly"
+  ],
+  [
+   636.18,
+   637.77,
+   "retake: 'Mahesh account debit, Mahesh's account debit'"
+  ]
+ ],
+ "max_pause": 0.4,
+ "min_pause": 0.55,
+ "tempo": 1.04,
+ "silence_below": -24
+}

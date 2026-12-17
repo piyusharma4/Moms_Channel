@@ -26,11 +26,13 @@
   // split captions into short chunks (<= maxWords) with time proportional to characters
   const chunks = [];
   for (const c of S.captions || []) {
-    // mark bold per word so a **phrase** survives being split across chunks
-    let bold = false; const words = c.text.split(/\s+/).map(w => {
+    // mark **bold** and __red__ per word so a phrase survives being split across chunks
+    let bold = false, red = false; const words = c.text.split(/\s+/).map(w => {
       const open = w.startsWith('**'), close = /\S\*\*[^\w*]*$/.test(w);
-      const core = w.replace(/\*\*/g, ''); const b = bold || open; if (open) bold = true; if (close) bold = false;
-      return b ? `<b>${core}</b>` : core; });
+      const ropen = w.startsWith('__'), rclose = /\S__[^\w_]*$/.test(w);
+      const core = w.replace(/\*\*|__/g, ''); const b = bold || open, r = red || ropen;
+      if (open) bold = true; if (close) bold = false; if (ropen) red = true; if (rclose) red = false;
+      return b ? `<b>${core}</b>` : r ? `<i>${core}</i>` : core; });
     const max = S.captionWords || 8;
     const n = Math.ceil(words.length / max); const per = Math.ceil(words.length / n);
     const parts = []; for (let i = 0; i < words.length; i += per) parts.push(words.slice(i, i + per).join(' '));
@@ -48,7 +50,7 @@
   function place(node, it) {
     node.style.left = it.x + 'px'; node.style.top = it.y + 'px';
     if (it.w) node.style.width = it.w + 'px';
-    node.dataset.anchor = it.anchor || (['card', 'rule', 'table', 'journal', 'cashbook', 'txns', 'qlist', 'sum'].includes(it.type) ? 'tl' : 'c');
+    node.dataset.anchor = it.anchor || (['card', 'rule', 'table', 'journal', 'jbox', 'cashbook', 'txns', 'qlist', 'sum'].includes(it.type) ? 'tl' : 'c');
   }
 
   function build(it, root) {
@@ -83,6 +85,17 @@
         parts.cells = [];
         it.rows.forEach(r => { const row = el('tr'); r.forEach(([txt, t, c]) => { const sp = el('span', null, fmt(txt)); if (c) sp.style.color = col(c); const td = el('td'); td.appendChild(sp); row.appendChild(td); parts.cells.push({ sp, t }); }); tb.appendChild(row); });
         n.appendChild(tb); break;
+      }
+      case 'jbox': {
+        // titled journal entry box: rows write in, can be struck out (common account) and highlighted
+        n = el('div', 'item jbox'); n.style.setProperty('--c', col(it.color || 'ink'));
+        n.appendChild(el('div', 'jb-title', fmt(it.title || '')));
+        const hd = el('div', 'jb-row jb-hd'); ['Particulars', 'Dr. (₹)', 'Cr. (₹)'].forEach(h => hd.appendChild(el('div', null, h))); n.appendChild(hd);
+        parts.rows = (it.rows || []).map(r => { const row = el('div', 'jb-row');
+          row.append(el('div', null, (r.indent ? '&nbsp;&nbsp;&nbsp;&nbsp;' : '') + fmt(r.text)), el('div', null, r.dr || ''), el('div', null, r.cr || ''));
+          const st = el('div', 'jb-strike'); row.appendChild(st); n.appendChild(row); return { row, st, r }; });
+        if (it.narration) { parts.narr = el('div', 'jb-narr', fmt(it.narration.text)); parts.narrT = it.narration.t; n.appendChild(parts.narr); }
+        break;
       }
       case 'journal': {
         n = el('div', 'item journal'); const hd = el('div', 'hd'); ['Particulars', 'Dr. (₹)', 'Cr. (₹)'].forEach(h => hd.appendChild(el('div', null, h))); n.appendChild(hd);
@@ -207,6 +220,18 @@
         parts.vals.forEach(v => { const vp = prog(t, v.t, 0.35); v.r.style.opacity = vp; v.r.style.transform = `translateX(${(1 - ease.out(vp)) * 30}px)`; });
         parts.line.style.transform = `scaleX(${ease.out(prog(t, it.total.t - 0.3, 0.3))})`;
         const tp = prog(t, it.total.t, 0.4); parts.total.style.opacity = tp; parts.total.style.transform = `scale(${0.7 + 0.3 * ease.back(tp)})`;
+        break;
+      }
+      case 'jbox': {
+        const bp = ease.out(prog(t, it.t, 0.45)); tf += `translateY(${(1 - bp) * 40}px) scale(${1 + 0.015 * h})`; op = a * bp;
+        parts.rows.forEach(({ row, st, r }) => {
+          const rp = prog(t, r.t ?? it.t, 0.6), sp = ease.out(prog(t, r.strike ?? 1e9, 0.4)), rh = hlLevel(r, t);
+          row.style.opacity = rp; for (const c of row.children) if (c !== st) c.style.opacity = 1 - 0.6 * sp;
+          row.style.webkitMaskImage = rp >= 1 ? 'none' : `linear-gradient(to right,#000 ${rp * 110 - 10}%,transparent ${rp * 110}%)`;
+          st.style.transform = `scaleX(${sp})`; row.style.background = rh ? `rgba(255,224,0,${0.55 * rh})` : '';
+        });
+        if (parts.narr) parts.narr.style.opacity = prog(t, parts.narrT, 0.5);
+        if (parts.glow) parts.glow.style.opacity = h;
         break;
       }
       case 'journal': {

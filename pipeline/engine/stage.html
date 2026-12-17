@@ -78,6 +78,7 @@ table.tbl { border-collapse: collapse; background: #fff; box-shadow: 0 6px 18px 
   background: rgba(20,20,30,.86); color: #fff; font-family: Poppins, Hind, 'Noto Color Emoji', sans-serif; font-weight: 600; font-size: 40px;
   padding: 10px 30px 12px; border-radius: 16px; white-space: normal; line-height: 1.25; }
 #caption b { color: #ffd84a !important; }
+#caption i { color: #ff8f85; font-style: normal; font-weight: 700; }
 #brand { position: absolute; right: 36px; top: 26px; font-family: Poppins, sans-serif; font-weight: 800; font-size: 28px; color: #7a2525; opacity: .85; }
 #chip { position: absolute; left: 150px; top: 26px; font-family: Poppins; font-weight: 600; font-size: 26px; color: #fff; background: #263a6b; padding: 4px 18px; border-radius: 30px; }
 #prog { position: absolute; left: 0; top: 0; height: 8px; background: linear-gradient(90deg, #ffb300, #ff5e3a); }
@@ -114,6 +115,14 @@ table.tbl { border-collapse: collapse; background: #fff; box-shadow: 0 6px 18px 
 .srow .op { float: left; color: #999; width: 30px; text-align: left; }
 .sline { height: 4px; background: #222; transform-origin: right; transform: scaleX(0); margin: 4px 0; }
 .stot { color: var(--green); font-size: 46px; }
+.jbox { background: #fff; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.10); border-top: 12px solid var(--c); padding: 8px 0 12px; white-space: nowrap; }
+.jb-title { font-family: Poppins, Hind, 'Noto Color Emoji', sans-serif; font-weight: 800; font-size: 34px; color: var(--c); padding: 2px 22px 6px; }
+.jb-row { position: relative; display: grid; grid-template-columns: 1fr 150px 150px; border-radius: 8px; }
+.jb-row > div { font-family: Kalam, 'Noto Color Emoji'; font-weight: 700; font-size: 40px; line-height: 56px; padding: 0 18px; }
+.jb-row > div:nth-child(2), .jb-row > div:nth-child(3) { text-align: right; color: var(--blue); }
+.jb-hd > div { font-family: Poppins; font-weight: 600; font-size: 22px; line-height: 34px; color: #777 !important; border-bottom: 2px solid #eee; }
+.jb-strike { position: absolute; left: 10px; right: 10px; top: 50%; height: 5px; background: var(--red); border-radius: 3px; transform-origin: left; transform: scaleX(0); padding: 0 !important; }
+.jb-narr { font-family: Kalam; font-weight: 400; font-size: 32px; color: #666; padding: 2px 22px; opacity: 0; }
 </style>
 </head>
 <body>

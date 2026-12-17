@@ -80,6 +80,7 @@ it is highlighted while she talks about it).
 | `card` | category card, lines tick in one by one | `title`, `sub`, `icon`, `color`, `w`, `h`, `lines[{text,t}]` |
 | `rule` | label + Debit/Credit rule columns with Hindi gloss | `label`, `dr`, `drT`, `drGloss`, `drGlossT`, `cr`, ... |
 | `table` | table whose cells appear on cue | `cols`, `colW`, `rows[[text, t, color]]` |
+| `jbox` | titled journal-entry box (Correct / Wrong / Rectified); rows write in, can be struck out (common account) and highlighted | `title`, `color`, `w`, `rows[{text, dr, cr, indent, t, strike, hl}]`, `narration{text,t}` |
 | `journal` | journal entry in exam format | `rows[{text, dr, cr, indent, t}]`, `narration{text,t}` |
 | `cashbook` | two-sided Simple Cash Book (Dr receipts / Cr payments); rows write in and flash | `title`, `rows`, `dr[{t,date,part,amt,hl}]`, `cr[...]`, `bal`, `totals{t,dr,cr}`, `bd`, `head` (9 column labels), `headT` (8 times: reveal each heading as she names it) |
 | `txns` | "current transaction" strip with a Dr/Cr verdict chip | `items[{t,date,text,amt,verdict,vt,side}]` |
@@ -97,6 +98,7 @@ as subjects need them.
 - Whisper's VAD sometimes skips 5-12 s of real speech (in ep02 it dropped two sentences). Check gaps in the word list
   against loudness; re-transcribe any loud gap with `vad_filter=False` and merge (see `episodes/ep02/transcript_merged.json`).
 - After `edit_audio.py`, re-transcribe a few seconds around each cut to confirm no half-words are left at the joints.
+- Recordings sent as several WhatsApp voice notes may arrive out of order and split mid-phrase: join them (`raw_parts.json`), then cut and reorder the lesson sections before editing (see `episodes/rectification_p1/reorder.py`).
 - For long episodes, write scenes in a small script with source-recording times and map them through `edit_map.json`
   (see `episodes/ep02/gen_scenes.py`): re-editing the audio then needs no re-timing by hand.
 - Use `large-v3` (the default). On Mom's first recording, `medium` turned "11 class se" into "ये लैंद क्लाज से"; `large-v3` got almost every word right.

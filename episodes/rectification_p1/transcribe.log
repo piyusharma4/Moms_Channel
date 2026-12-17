@@ -1,0 +1,156 @@
+[   0.7-   2.8] Hello बच्चों, कैसे हो आप?
+[   3.0-   6.6] आज हम चेप्टर करने वाले हैं उसका नाम है Rectification of Error
+[   6.6-   9.2] Rectification of Error का क्या मतलब होता है?
+[   9.2-  11.1] इसका मतलब होता है गलतियों को सुधारना
+[  11.5-  15.4] हम जब अकाउंट्स बनाते हैं तो बहुत बार गलतियां हो जाती हैं
+[  15.4-  19.5] जब गलतियां हो जाती हैं तो उसको हम या तो ठीक करने के लिए
+[  19.5-  22.4] उसके ऊपर वाइटनर लगा दें दुबारा से लिख दें
+[  22.4-  25.5] वो काट दें उसके ऊपर ओवर राइट कर दें
+[  25.5-  27.7] लेकिन अकाउंट्स में ऐसा अलाउड नहीं होता है
+[  27.7-  33.3] इसलिए हम क्या करते हैं उसके लिए अलग से general entries पास कर देते हैं
+[  33.3-  36.7] उन गलतियों को सुधानने के लिए rectify करने के लिए
+[  36.7-  39.9] तो हम इस चैप्टर में वही बढ़ेंगे कि किस तरह से
+[  39.9-  43.0] अकाउंट्स में की गई गलतियों को rectify किया जाता है
+[  43.0-  47.2] तो यह accounts में जब हम गलतिया करते तो हमें general entry करनी होती है
+[  47.2-  52.3] तो इसलिए इस chapter को समझने के लिए आपको general entry आना बहुत ज़रूरी है
+[  54.5-  61.2] example 4, rupees 10,000 paid for rent, debited to landlord account
+[  61.2-  68.0] यहां भी गलती हो गई, हमें rent account को debit करना चाहिए था, हमने landlord account को debit कर दिया
+[  68.0-  72.0] तो हम correct entry करेंगे, rent account debit to cash, 10,000, 10,000
+[  72.0-  76.8] wrong entry, landlord account debit to cash, 10,000, 10,000
+[  76.8-  79.5] cash दोनों में common है, हटा दीजिए
+[  79.5-  83.5] correct entry बनेगी, sorry rectified entry बनेगी
+[  83.5-  86.2] rent account debit to landlord account
+[  86.2-  89.7] क्योंकि जो correct entry में debit था, rent वो तो as it is रहेगा
+[  89.7-  94.9] जो wrong entry में landlord को हमने debit किया हुआ था, उस landlord को हमने credit कर दिया
+[  94.9-  98.2] narration लिख देंगे और last में add कर देंगे, now corrected
+[  98.2- 108.2] third example, paid wages for construction of building adapted to wages account, rupees 20,000
+[ 108.7- 112.5] हमने wages pay करी हैं, क्यों building की construction हो रही है
+[ 112.5- 116.0] पर गलती से हमने wages account को ही debit कर दिया
+[ 116.0- 119.5] तो देखने में तो यही लगता है कि अगर wages account लिखा है construction के लिए
+[ 119.5- 122.2] हमने wages दिया है तो wages ही debit होने चाहिए
+[ 122.2- 126.2] लेकिन यह wrong है, यहाँ पे गलती हमने यह करी है कि
+[ 126.2- 129.4] हमने अगर building पे कोई खर्चा किया है उसकी wages पे यह करी है
+[ 129.4- 131.6] तो हमने building को debit करना चाहिए था
+[ 131.6- 133.7] तो हमारी पहले correct entry बनेगी
+[ 134.3- 138.1] building account debit to cash 20,000
+[ 138.1- 141.7] यह हमारी correct entry है, हमने गलती से wages को debit कर दिया
+[ 141.7- 145.1] तो wrong entry बनेगी wages account debit to cash account
+[ 145.1- 147.5] अब इससे हम rectified entry बनाएंगे
+[ 147.5- 150.0] तो दोनों में cash common है
+[ 150.0- 152.3] इसको हम हटा देंगे
+[ 152.3- 153.4] तो हमारे पास क्या बचा?
+[ 153.5- 156.0] हमारे पास building debit बचा correct entry में
+[ 156.0- 158.4] और wrong entry में बचा wages debit
+[ 158.4- 160.4] तो rectified entry हमारे बड़ेगी
+[ 160.4- 162.2] क्योंकि correct को नहीं हिलाना है
+[ 162.2- 164.3] building debit हो रही है correct entry में
+[ 164.3- 166.1] तो हम entry करेंगे building account debit
+[ 166.1- 169.0] to wages account 20,000
+[ 169.0- 171.0] 20,000 narration लिख देंगे
+[ 171.0- 173.3] और उसके बाद उसमें लिख देंगे
+[ 173.3- 174.9] लास्ट में now corrected
+[ 174.9- 185.3] example 5
+[ 185.3- 188.0] an amount of rupees 15,000
+[ 188.0- 189.6] withdrawn by the proprietor
+[ 189.6- 191.2] for his personal use
+[ 191.2- 193.6] has been debited to the trade expenses
+[ 193.6- 194.2] accounts
+[ 195.6- 197.8] an amount of 15,000
+[ 197.8- 199.3] withdrawn by the proprietor
+[ 199.3- 201.6] for personal use यहां personal use
+[ 201.6- 203.6] word लिखा है it means यह drawings
+[ 203.6- 204.8] बन जाएंगे हमारी
+[ 204.8- 207.5] जब यह हमारी drawings बन गई तो हमारी correct entry
+[ 207.5- 209.1] बनेगी पहले हम इतने पार्ट से अपनी
+[ 209.1- 210.5] correct entry बना लेंगे
+[ 210.5- 213.6] drawings account debit to cash 15,000
+[ 214.4- 215.7] गलती क्या हुई है
+[ 215.7- 217.1] हमने उसको
+[ 217.1- 219.1] drawings ना लिखे trade expenses
+[ 219.1- 221.2] में डाल दिया तो यह हमारी
+[ 221.2- 223.2] wrong entry बनेगी trade expenses account
+[ 223.2- 225.3] debit to cash, cash दोनों में
+[ 225.3- 226.5] common हटा दीजिए
+[ 226.5- 228.9] rectified entry बन जाएगी
+[ 228.9- 231.1] drawings debit to trade expenses
+[ 231.1- 233.5] correct entry में drawings debit हैं
+[ 233.5- 235.0] तो debit ही रहेंगे wrong entry में
+[ 235.0- 236.9] trade expenses credit
+[ 236.9- 239.1] debit हो रहे हैं तो उन्हें credit कर देंगे
+[ 239.1- 240.8] और यह हमारी rectified entry
+[ 240.8- 241.9] बन जाएगी
+[ 241.9- 248.0] second example
+[ 248.0- 250.8] a credit sale of old furniture to
+[ 250.8- 252.5] prem for rupees 5000
+[ 252.5- 255.4] was credited to sales account
+[ 255.4- 257.1] हमने credit sale
+[ 257.1- 259.4] किया था old furniture का
+[ 259.4- 260.4] prem को
+[ 260.4- 263.5] 5000 का वो हमने क्या करा
+[ 263.5- 265.5] गलती से credit कर दिया
+[ 265.5- 266.6] sales account को
+[ 266.6- 267.8] furniture बेचा था
+[ 267.8- 269.7] और हमने sales account को
+[ 269.7- 271.3] credit कर दिया तो पहले हम correct entry
+[ 271.3- 273.4] करेंगे a credit sale of old
+[ 273.4- 275.6] furniture to prem तो entry बनेगी
+[ 275.6- 277.7] हमारी हमने prem को
+[ 277.7- 279.2] किया है prem receiver हो गया prem
+[ 279.2- 281.3] debit to furniture account
+[ 281.3- 282.8] 5000 5000
+[ 283.4- 285.0] wrong entry बनेगी
+[ 285.0- 286.9] prem debit to
+[ 286.9- 289.5] sales account क्योंकि हमने furniture लिखना था
+[ 289.5- 291.0] हमने गलती से उसकी जगा
+[ 291.0- 293.1] sales account को credit कर दिया है यह हमारी
+[ 293.1- 295.2] wrong entry बन गई अब इस wrong
+[ 295.2- 297.2] entry में देखिए common क्या है और
+[ 297.2- 298.6] correct entry में दोनों में देखिए
+[ 299.5- 300.9] क्या है हमारे पास common
+[ 300.9- 303.2] prem debit prem debit
+[ 303.2- 305.1] 5000 debit भी हो रहा है credit
+[ 305.1- 307.2] दोनों में debit debit हो रहा है 5000
+[ 307.2- 309.4] से यह common है इसे
+[ 309.4- 311.4] आप हटा दें अब देखिए
+[ 311.4- 313.3] आपके पास क्या बच गया आपके पास
+[ 313.3- 315.3] correct entry में बन गया two furniture account
+[ 315.3- 317.2] और wrong entry में बच गया
+[ 317.2- 347.2] to sales account, अब आप देखें, हमने इससे बनानी है rectified entry, rectified entry में, पहले हम correct entry की तरफ ध्यान देते हैं, उसमें furniture credit हो रहा है, तो furniture तो credit ही होगा, तो आप sales को क्या करना पड़ेगा, debit करना पड़ेगा, sales वैसे भी हमने गलती से credit किया था, अगर उसके effect को खतम करना है, वो गलती को सु
+[ 347.2- 382.2] है, उसको credit ही रखा, और sales को हमने debit कर दिया, 5000, 5000, तो हमारी ये बन गए rectified entry, example 6, a credit sale of old furniture to Mahesh for rupees 1500 omitted to be recorded, ये हमारी entry कहती है, कि जो एक old furniture, जो हमने Mahesh को बेचा था, credit sale करी थी, वो हम books में entry करना ही
+[ 382.2- 412.2] भूल गए, record करना ही भूल गए उसके, omitted to be recorded, हम भूल गए, entry हमारी वो छूट गई, अब देखिए इसके correct entry क्या बनेगी, हमने Mahesh को old furniture sale किया है, तो entry बनेगी Mahesh debit to furniture account, Mahesh को sale करा, वो receiver हो गया, और furniture हमने sale करा, तो furniture credit हो गया, 1500 debit, 1500 credit, अब इसकी wrong entry क्या बनेगी, कोई wrong entry बना
+[ 412.2- 451.6] है, तो इसकी wrong entry कोई भी नहीं बनी, तो अब rectified entry क्या बनेगी, rectified entry वही entry हो जाएगी, जो हमारी correct entry थी, Mahesh account debit, Mahesh's account debit to furniture account, 1500, और ये last में हम लिखनेंगे, now recorded in book, इस chapter को करने के लिए हम सारे errors को four categories में divide करेंगे, और हर category के अलग-अलग example करके आपको मैं समझाओंगे,
+[ 452.5- 468.4] पहली type का जो error होता है, उसे हम simple error बोलते हैं, ये ऐसा error होता है, ये ऐसी गलती होती है, जो सिरफ एक account पर effect डालती है, और उससे related जितने में account होते हैं, उन पर इसका कोई effect नहीं होता है,
+[ 468.4- 478.0] इस चीज़ को समझाने के लिए मैं आपको ये चार-पाँच example बताती हूँ, और आप मेरे साथ-साथ इसको करिए, तो आपको समझा जाएगा,
+[ 478.9- 494.9] example number 1, a credit sale of 2002 Ram was posted to Raman's account, देखिए, a credit sale of rupees 2002 Ram, जो भी आपको ऐसा question मिलेगा,
+[ 498.4- 507.5] आपको अपने प्राटिंग का first half है, उसमें correct entry मिल जाएगी, कि हमें actually में करना क्या चाहिए था, तो जब आप ये question solve करेंगे, तो आप क्या करेंगे,
+[ 507.5- 528.6] walking note में, correct entry बनाएंगे, उसके बाद आप wrong entry बनाएंगे, फिर उन दोनों entry के base पर हम rectified entry बनाएंगे, तो आप सबसे पहले correct entry बनाने के लिए आप क्या करेंगे, कि ये जो question आपको दिया, इसके first half में आपको correct entry मिल जाएगी, आप सबसे पहले आगे ना पढ़ें, और उसकी correct
+[ 528.6- 558.6] entry को pass कर दें, अग credit sale of 2002 Ram, credit sale की है Ram को, हमारी correct entry बनेगी, Ram's account debit to sales 2000 rupees, 2000 debit में आएगा, 2000 credit में आएगा, आगे question है, posted to Raman's account, हमने क्या गलती कर दी, हमने उसको Raman account में post कर दिया, Raman के account में post कर दिया, जबकि हमने Ram के account में लिखना था, तो इसका मतलब क्या हुआ,
+[ 558.6- 576.4] कि जो Ram हमने name लिखा था, अब उसकी जगा wrong entry हम करेंगे, उसके बाद, तो उसमें हम लिखेंगे, Raman debit to sales 2000, 2000, दोनों में आजाएगा, debit और credit में, अब देखें, इसको rectify कैसे करना है, इस entry में कुछ common है,
+[ 590.0- 603.7] आप इसे हटा दिजे, अगर आप इसे हटाते हैं, तो अब हमारे पास बनता है Ram debit 2000 और Raman debit 2000, अब देखें, अगर हमारी गलती हुई है, तो जो correct है, उसे तो हमें correct ही रखना पड़ेगा,
+[ 603.8- 605.9] means वो जिस place पर है, जहां है,
+[ 606.4- 607.4] तो debit ही करना होगा,
+[ 607.5- 609.5] credit है, तो credit ही करना होगा,
+[ 609.5- 613.5] लेकिन जो wrong है, उसकी side हमें change करनी पड़ेगी,
+[ 613.6- 616.4] तब ही वो rectify होगा, तब ही वो गलती सुदरेगी,
+[ 616.5- 618.6] कि यह debit था, अब हम उसे credit करते हैं,
+[ 618.7- 620.6] credit है, तो उसे debit करते हैं,
+[ 620.6- 622.6] तो हमारा सही हो जाएगा,
+[ 622.6- 623.8] जो गलती हमने करी थी,
+[ 623.8- 626.2] तो अब इस entry में हमारे पास Ram debit बचा है,
+[ 626.3- 628.5] तो आप सबसे पहले correct entry की तरफ ध्यान देंगे,
+[ 628.5- 630.1] कि correct entry में क्या है,
+[ 630.1- 631.9] Ram debit है, उसे आपको नहीं हिलाना है,
+[ 631.9- 634.3] उसको ऐसी लिखना है, तो हम rectified entry बना रहे है,
+[ 634.3- 635.6] Ram account debit,
+[ 636.2- 652.1] और जो Raman debit बचा हुआ था,
+[ 652.1- 654.4] जो आपको बनानी है, यह working note में बनानी है,
+[ 654.5- 657.6] यह आपके अपनी calculation या help के लिए है,
+[ 658.1- 661.1] ठीक है, अब आपका rectified entry आपने बनाई है,
+[ 661.1- 663.0] Ram debit to Raman 2000-2000,
+[ 663.2- 664.6] इसकी आप narration लिख देंगे,
+[ 664.8- 668.7] Accred sale of 2002 Ram was posted to Raman's account,
+[ 669.0- 671.0] और एक word और add कर देंगे,
+[ 671.0- 672.4] Now corrected,
+[ 673.1- 675.4] कि यह हमने correct कर दिया है,
+[ 675.4- 677.8] जो गड़बड हुई थी, उसको हमने correct कर दिया है,
+[ 677.8- 680.2] narration में आपको यह add करना पड़ेगा,

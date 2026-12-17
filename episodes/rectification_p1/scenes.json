@@ -1,0 +1,2045 @@
+{
+ "brand": "Ma'am ki Copy ✏️",
+ "topic": "Class 11 • Accountancy • Rectification of Errors • Part 1",
+ "captionWords": 8,
+ "duration": 613.45,
+ "scenes": [
+  {
+   "id": "intro",
+   "start": 0,
+   "end": 25.89,
+   "items": [
+    {
+     "type": "text",
+     "text": "Aaj ka chapter 📖",
+     "x": 960,
+     "y": 200,
+     "size": 58,
+     "color": "#555",
+     "t": 0.3,
+     "out": 10.3
+    },
+    {
+     "type": "text",
+     "text": "**Rectification** of Errors",
+     "font": "head",
+     "x": 960,
+     "y": 340,
+     "size": 120,
+     "t": 3.57,
+     "dur": 1.0,
+     "out": 10.3
+    },
+    {
+     "type": "stamp",
+     "text": "Part 1 of 4",
+     "x": 960,
+     "y": 500,
+     "size": 46,
+     "color": "purple",
+     "rot": -3,
+     "t": 4.72,
+     "out": 8.09
+    },
+    {
+     "type": "text",
+     "text": "= **galtiyon ko sudharna** 🛠️",
+     "x": 960,
+     "y": 520,
+     "size": 76,
+     "t": 8.57,
+     "out": 13.95
+    },
+    {
+     "type": "text",
+     "text": "Accounts mein galti ho gayi... ab kya karein? 🤔",
+     "x": 960,
+     "y": 470,
+     "size": 58,
+     "color": "#444",
+     "t": 10.49,
+     "out": 17.99
+    },
+    {
+     "type": "card",
+     "title": "Whitener",
+     "sub": "upar se safed kar do",
+     "icon": "🧴",
+     "color": "red",
+     "x": 150,
+     "y": 330,
+     "w": 500,
+     "h": 300,
+     "t": 18.47,
+     "tilt": -1
+    },
+    {
+     "type": "card",
+     "title": "Kaat ke likho",
+     "sub": "kaat do, dobara likh do",
+     "icon": "✂️",
+     "color": "red",
+     "x": 710,
+     "y": 330,
+     "w": 500,
+     "h": 300,
+     "t": 20.11,
+     "tilt": 0.6
+    },
+    {
+     "type": "card",
+     "title": "Overwrite",
+     "sub": "upar hi likh do",
+     "icon": "✍️",
+     "color": "red",
+     "x": 1270,
+     "y": 330,
+     "w": 500,
+     "h": 300,
+     "t": 22.51,
+     "tilt": -0.6
+    },
+    {
+     "type": "stamp",
+     "text": "Accounts mein ❌ NOT ALLOWED",
+     "x": 960,
+     "y": 720,
+     "size": 60,
+     "color": "red",
+     "rot": -4,
+     "t": 24.14,
+     "out": 25.88
+    }
+   ]
+  },
+  {
+   "id": "intro2",
+   "start": 25.89,
+   "end": 49.73,
+   "items": [
+    {
+     "type": "text",
+     "text": "Toh galti kaise sudharein? ✅",
+     "font": "head",
+     "x": 960,
+     "y": 190,
+     "size": 74,
+     "t": 26.07
+    },
+    {
+     "type": "card",
+     "title": "Ek nayi Journal Entry",
+     "sub": "isi ko kehte hain Rectifying Entry",
+     "icon": "📒",
+     "color": "green",
+     "x": 460,
+     "y": 290,
+     "w": 1000,
+     "h": 420,
+     "t": 27.8,
+     "lines": [
+      {
+       "text": "Purani entry ko chhedna nahi",
+       "t": 29.53
+      },
+      {
+       "text": "Alag se entry pass karke **rectify** karo",
+       "t": 32.03
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Pehle Journal Entries pakki karo 💪",
+     "x": 960,
+     "y": 820,
+     "size": 46,
+     "color": "purple",
+     "rot": -2,
+     "t": 45.3
+    }
+   ]
+  },
+  {
+   "id": "categories",
+   "start": 49.85,
+   "end": 85.5,
+   "items": [
+    {
+     "type": "text",
+     "text": "Errors ki **4** categories",
+     "font": "head",
+     "x": 960,
+     "y": 185,
+     "size": 78,
+     "t": 50.09,
+     "out": 60.38
+    },
+    {
+     "type": "card",
+     "title": "Simple Error",
+     "sub": "Part 1 • aaj",
+     "icon": "1️⃣",
+     "color": "blue",
+     "x": 110,
+     "y": 300,
+     "w": 400,
+     "h": 330,
+     "t": 51.82,
+     "tilt": -1,
+     "hl": [
+      [
+       54.8,
+       60.38
+      ]
+     ],
+     "out": 60.38
+    },
+    {
+     "type": "card",
+     "title": "Category 2",
+     "sub": "agle part mein 🔒",
+     "icon": "2️⃣",
+     "color": "#999",
+     "x": 560,
+     "y": 300,
+     "w": 400,
+     "h": 330,
+     "t": 52.3,
+     "out": 60.38
+    },
+    {
+     "type": "card",
+     "title": "Category 3",
+     "sub": "agle part mein 🔒",
+     "icon": "3️⃣",
+     "color": "#999",
+     "x": 1010,
+     "y": 300,
+     "w": 400,
+     "h": 330,
+     "t": 52.69,
+     "out": 60.38
+    },
+    {
+     "type": "card",
+     "title": "Category 4",
+     "sub": "agle part mein 🔒",
+     "icon": "4️⃣",
+     "color": "#999",
+     "x": 1460,
+     "y": 300,
+     "w": 400,
+     "h": 330,
+     "t": 53.07,
+     "out": 60.38
+    },
+    {
+     "type": "text",
+     "text": "Har category ➜ alag-alag examples ✍️",
+     "x": 960,
+     "y": 760,
+     "size": 54,
+     "color": "#444",
+     "t": 55.28,
+     "out": 60.38
+    },
+    {
+     "type": "text",
+     "text": "Type 1: **Simple Error**",
+     "font": "head",
+     "x": 960,
+     "y": 185,
+     "size": 82,
+     "t": 60.37
+    },
+    {
+     "type": "card",
+     "title": "Galti sirf ek account mein",
+     "sub": "",
+     "icon": "🎯",
+     "color": "blue",
+     "x": 410,
+     "y": 290,
+     "w": 1100,
+     "h": 420,
+     "t": 66.13,
+     "lines": [
+      {
+       "text": "**Ek** account galat likha gaya",
+       "t": 66.9
+      },
+      {
+       "text": "Related doosre accounts par koi effect nahi",
+       "t": 70.36
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Copy-pen lo, saath mein karo ✍️",
+     "x": 960,
+     "y": 780,
+     "size": 50,
+     "color": "green",
+     "rot": -3,
+     "t": 80.75
+    }
+   ]
+  },
+  {
+   "id": "ex1",
+   "start": 85.5,
+   "end": 275.41,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 95,
+     "w": 1700,
+     "t": 85.5,
+     "items": [
+      {
+       "t": 85.5,
+       "date": "Ex. 1",
+       "text": "Credit sale of ₹2,000 to Ram was posted to Raman's A/c",
+       "amt": "2,000",
+       "verdict": "Galti: Ram ki jagah Raman ❌",
+       "vt": 149.01,
+       "side": "cr"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A credit sale of ₹2,000 to Ram",
+     "x": 560,
+     "y": 340,
+     "size": 58,
+     "t": 94.57,
+     "write": false,
+     "hl": [
+      [
+       102.26,
+       109.57
+      ],
+      [
+       128.09,
+       132.71
+      ]
+     ],
+     "out": 136.16
+    },
+    {
+     "type": "text",
+     "text": "was posted to Raman's A/c",
+     "x": 1420,
+     "y": 340,
+     "size": 58,
+     "color": "#777",
+     "t": 94.57,
+     "write": false,
+     "out": 136.16
+    },
+    {
+     "type": "text",
+     "text": "⬆️ First half = **Correct entry** ✅",
+     "x": 560,
+     "y": 440,
+     "size": 46,
+     "t": 103.51,
+     "out": 136.16
+    },
+    {
+     "type": "text",
+     "text": "⬆️ Second half = __Galti__ ❌",
+     "x": 1420,
+     "y": 440,
+     "size": 46,
+     "t": 105.14,
+     "out": 136.16
+    },
+    {
+     "type": "card",
+     "title": "Working Note 📝",
+     "sub": "rough mein, apni help ke liye",
+     "icon": "",
+     "color": "purple",
+     "x": 560,
+     "y": 500,
+     "w": 800,
+     "h": 440,
+     "t": 110.05,
+     "out": 136.16,
+     "lines": [
+      {
+       "text": "1. Correct entry ✅",
+       "t": 114.24
+      },
+      {
+       "text": "2. Wrong entry ❌",
+       "t": 116.94
+      },
+      {
+       "text": "3. Rectified entry 🛠️ = answer",
+       "t": 120.59
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Aage mat padho! Pehle correct entry ✋",
+     "x": 1450,
+     "y": 800,
+     "size": 36,
+     "color": "red",
+     "rot": 4,
+     "t": 130.49,
+     "out": 136.16
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 110,
+     "y": 270,
+     "w": 830,
+     "t": 136.5,
+     "rows": [
+      {
+       "text": "Ram's A/c ...Dr.",
+       "dr": "2,000",
+       "cr": "",
+       "indent": 0,
+       "t": 137.65,
+       "hl": [
+        [
+         195.62,
+         201.77
+        ],
+        [
+         221.39,
+         229.37
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "2,000",
+       "indent": 1,
+       "t": 140.06,
+       "strike": 184.75,
+       "hl": [
+        [
+         176.42,
+         184.75
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 980,
+     "y": 270,
+     "w": 830,
+     "t": 162.08,
+     "rows": [
+      {
+       "text": "Raman's A/c ...Dr.",
+       "dr": "2,000",
+       "cr": "",
+       "indent": 0,
+       "t": 167.47,
+       "hl": [
+        [
+         205.81,
+         217.74
+        ],
+        [
+         233.22,
+         238.02
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "2,000",
+       "indent": 1,
+       "t": 168.81,
+       "strike": 188.7,
+       "hl": [
+        [
+         181.58,
+         188.7
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "To Sales dono mein ➜ hatao ✂️",
+     "x": 960,
+     "y": 560,
+     "size": 40,
+     "color": "red",
+     "rot": -3,
+     "t": 186.39,
+     "out": 197.35
+    },
+    {
+     "type": "text",
+     "text": "Bacha: **Ram Dr.** (correct)  •  __Raman Dr.__ (wrong)",
+     "x": 960,
+     "y": 560,
+     "size": 48,
+     "t": 191.58,
+     "out": 197.35
+    },
+    {
+     "type": "rule",
+     "label": "Rule 🔑",
+     "color": "purple",
+     "x": 150,
+     "y": 620,
+     "t": 196.0,
+     "out": 229.27,
+     "hl": [
+      [
+       196.0,
+       229.27
+      ]
+     ],
+     "dr": "<b>Correct ✅ ➜ side wahi</b>",
+     "drT": 198.12,
+     "drGloss": "Dr. hai toh **Dr.**, Cr. hai toh **Cr.**",
+     "drGlossT": 201.97,
+     "cr": "<i>Wrong ❌ ➜ side ulti</i>",
+     "crT": 206.97,
+     "crGloss": "Dr. tha ➜ ab __Cr.__ (aur ulta)",
+     "crGlossT": 214.27
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 360,
+     "y": 610,
+     "w": 1200,
+     "t": 229.56,
+     "rows": [
+      {
+       "text": "Ram's A/c ...Dr.",
+       "dr": "2,000",
+       "cr": "",
+       "indent": 0,
+       "t": 231.0,
+       "hl": [
+        [
+         254.08,
+         256.58
+        ]
+       ]
+      },
+      {
+       "text": "To Raman's A/c",
+       "dr": "",
+       "cr": "2,000",
+       "indent": 1,
+       "t": 236.0,
+       "hl": [
+        [
+         256.58,
+         258.5
+        ]
+       ]
+      }
+     ],
+     "narration": {
+      "text": "(A credit sale of ₹2,000 to Ram was posted to Raman's A/c, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 260.43
+     },
+     "hl": [
+      [
+       263.89,
+       267.54
+      ]
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Exam mein answer = sirf Rectified entry 🎯",
+     "x": 960,
+     "y": 565,
+     "size": 34,
+     "color": "purple",
+     "rot": -2,
+     "t": 241.77,
+     "out": 253.99
+    }
+   ]
+  },
+  {
+   "id": "ex2",
+   "start": 275.65,
+   "end": 373.05,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 95,
+     "w": 1700,
+     "t": 275.69,
+     "items": [
+      {
+       "t": 275.69,
+       "date": "Ex. 2",
+       "text": "Credit sale of old furniture to Prem, credited to Sales A/c",
+       "amt": "5,000",
+       "verdict": "Galti: Furniture ki jagah Sales ❌",
+       "vt": 289.73,
+       "side": "cr"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Becha kya? **Old furniture** 🪑 (goods nahi!)",
+     "x": 960,
+     "y": 420,
+     "size": 58,
+     "t": 293.67,
+     "out": 298.1
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 110,
+     "y": 270,
+     "w": 830,
+     "t": 298.19,
+     "rows": [
+      {
+       "text": "Prem's A/c ...Dr.",
+       "dr": "5,000",
+       "cr": "",
+       "indent": 0,
+       "t": 305.6,
+       "strike": 332.21,
+       "hl": [
+        [
+         325.03,
+         332.21
+        ]
+       ]
+      },
+      {
+       "text": "To Furniture A/c",
+       "dr": "",
+       "cr": "5,000",
+       "indent": 1,
+       "t": 306.94,
+       "hl": [
+        [
+         336.66,
+         338.49
+        ],
+        [
+         345.79,
+         353.39
+        ],
+        [
+         365.34,
+         367.16
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 980,
+     "y": 270,
+     "w": 830,
+     "t": 309.83,
+     "rows": [
+      {
+       "text": "Prem's A/c ...Dr.",
+       "dr": "5,000",
+       "cr": "",
+       "indent": 0,
+       "t": 311.37,
+       "strike": 332.6,
+       "hl": [
+        [
+         326.57,
+         332.21
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "5,000",
+       "indent": 1,
+       "t": 312.73,
+       "hl": [
+        [
+         338.49,
+         340.31
+        ],
+        [
+         349.74,
+         358.87
+        ],
+        [
+         367.16,
+         370.34
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Prem Dr. dono mein ➜ hatao ✂️",
+     "x": 960,
+     "y": 560,
+     "size": 40,
+     "color": "red",
+     "rot": -3,
+     "t": 328.5,
+     "out": 340.31
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 360,
+     "y": 610,
+     "w": 1200,
+     "t": 340.5,
+     "rows": [
+      {
+       "text": "Sales A/c ...Dr.",
+       "dr": "5,000",
+       "cr": "",
+       "indent": 0,
+       "t": 353.58
+      },
+      {
+       "text": "To Furniture A/c",
+       "dr": "",
+       "cr": "5,000",
+       "indent": 1,
+       "t": 365.72
+      }
+     ],
+     "narration": {
+      "text": "(Being sale of old furniture to Prem wrongly credited to Sales A/c, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 370.43
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "Sales galti se Cr. hua tha ➜ ab Dr. 🔁",
+     "x": 960,
+     "y": 565,
+     "size": 34,
+     "color": "purple",
+     "rot": -2,
+     "t": 355.31,
+     "out": 358.89
+    }
+   ]
+  },
+  {
+   "id": "ex3",
+   "start": 373.15,
+   "end": 442.71,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 95,
+     "w": 1700,
+     "t": 373.15,
+     "items": [
+      {
+       "t": 373.15,
+       "date": "Ex. 3",
+       "text": "Paid wages for construction of building, debited to Wages A/c",
+       "amt": "20,000",
+       "verdict": "Galti: Building ki jagah Wages ❌",
+       "vt": 383.17,
+       "side": "cr"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Building banane ki wages 👷 ➜ **Building ka hi kharcha** 🏗️",
+     "x": 960,
+     "y": 420,
+     "size": 56,
+     "t": 395.57,
+     "out": 401.05
+    },
+    {
+     "type": "text",
+     "text": "Dekhne mein lagta hai: Wages ➜ Wages A/c 🤔 ... __Wrong__!",
+     "x": 960,
+     "y": 420,
+     "size": 54,
+     "color": "#444",
+     "t": 386.63,
+     "out": 395.48
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 110,
+     "y": 270,
+     "w": 830,
+     "t": 401.15,
+     "rows": [
+      {
+       "text": "Building A/c ...Dr.",
+       "dr": "20,000",
+       "cr": "",
+       "indent": 0,
+       "t": 403.26,
+       "hl": [
+        [
+         421.73,
+         424.13
+        ],
+        [
+         426.44,
+         433.75
+        ]
+       ]
+      },
+      {
+       "text": "To Cash A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": 405.48,
+       "strike": 417.88
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 980,
+     "y": 270,
+     "w": 830,
+     "t": 407.5,
+     "rows": [
+      {
+       "text": "Wages A/c ...Dr.",
+       "dr": "20,000",
+       "cr": "",
+       "indent": 0,
+       "t": 411.05,
+       "hl": [
+        [
+         424.13,
+         426.44
+        ]
+       ]
+      },
+      {
+       "text": "To Cash A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": 412.88,
+       "strike": 418.55
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Cash dono mein ➜ hatao ✂️",
+     "x": 960,
+     "y": 560,
+     "size": 40,
+     "color": "red",
+     "rot": -3,
+     "t": 416.53,
+     "out": 426.44
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 360,
+     "y": 610,
+     "w": 1200,
+     "t": 426.53,
+     "rows": [
+      {
+       "text": "Building A/c ...Dr.",
+       "dr": "20,000",
+       "cr": "",
+       "indent": 0,
+       "t": 432.11
+      },
+      {
+       "text": "To Wages A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": 433.75
+      }
+     ],
+     "narration": {
+      "text": "(Being wages for construction of building wrongly debited to Wages A/c, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 436.73
+     }
+    }
+   ]
+  },
+  {
+   "id": "ex4",
+   "start": 442.8,
+   "end": 481.94,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 95,
+     "w": 1700,
+     "t": 442.8,
+     "items": [
+      {
+       "t": 442.8,
+       "date": "Ex. 4",
+       "text": "Paid for rent, debited to Landlord's A/c",
+       "amt": "10,000",
+       "verdict": "Galti: Rent ki jagah Landlord ❌",
+       "vt": 451.24,
+       "side": "cr"
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 110,
+     "y": 270,
+     "w": 830,
+     "t": 455.09,
+     "rows": [
+      {
+       "text": "Rent A/c ...Dr.",
+       "dr": "10,000",
+       "cr": "",
+       "indent": 0,
+       "t": 456.43,
+       "hl": [
+        [
+         470.03,
+         473.4
+        ]
+       ]
+      },
+      {
+       "text": "To Cash A/c",
+       "dr": "",
+       "cr": "10,000",
+       "indent": 1,
+       "t": 457.39,
+       "strike": 464.32
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 980,
+     "y": 270,
+     "w": 830,
+     "t": 458.93,
+     "rows": [
+      {
+       "text": "Landlord's A/c ...Dr.",
+       "dr": "10,000",
+       "cr": "",
+       "indent": 0,
+       "t": 459.61,
+       "hl": [
+        [
+         473.4,
+         478.4
+        ]
+       ]
+      },
+      {
+       "text": "To Cash A/c",
+       "dr": "",
+       "cr": "10,000",
+       "indent": 1,
+       "t": 461.62,
+       "strike": 464.8
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Cash dono mein ➜ hatao ✂️",
+     "x": 960,
+     "y": 560,
+     "size": 40,
+     "color": "red",
+     "rot": -3,
+     "t": 463.74,
+     "out": 466.38
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 360,
+     "y": 610,
+     "w": 1200,
+     "t": 466.38,
+     "rows": [
+      {
+       "text": "Rent A/c ...Dr.",
+       "dr": "10,000",
+       "cr": "",
+       "indent": 0,
+       "t": 466.96
+      },
+      {
+       "text": "To Landlord's A/c",
+       "dr": "",
+       "cr": "10,000",
+       "indent": 1,
+       "t": 468.88
+      }
+     ],
+     "narration": {
+      "text": "(Being rent wrongly debited to Landlord's A/c, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 478.49
+     }
+    }
+   ]
+  },
+  {
+   "id": "ex5",
+   "start": 482.13,
+   "end": 534.61,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 95,
+     "w": 1700,
+     "t": 482.19,
+     "items": [
+      {
+       "t": 482.19,
+       "date": "Ex. 5",
+       "text": "Withdrawn for personal use, debited to Trade Expenses A/c",
+       "amt": "15,000",
+       "verdict": "Galti: Drawings ki jagah Trade Exp. ❌",
+       "vt": 509.27,
+       "side": "cr"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Personal use 🏠 = **Drawings**",
+     "font": "head",
+     "x": 960,
+     "y": 420,
+     "size": 76,
+     "t": 497.48,
+     "out": 501.04
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 110,
+     "y": 270,
+     "w": 830,
+     "t": 501.23,
+     "rows": [
+      {
+       "text": "Drawings A/c ...Dr.",
+       "dr": "15,000",
+       "cr": "",
+       "indent": 0,
+       "t": 505.65,
+       "hl": [
+        [
+         525.04,
+         528.31
+        ]
+       ]
+      },
+      {
+       "text": "To Cash A/c",
+       "dr": "",
+       "cr": "15,000",
+       "indent": 1,
+       "t": 507.1,
+       "strike": 519.66
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 980,
+     "y": 270,
+     "w": 830,
+     "t": 515.62,
+     "rows": [
+      {
+       "text": "Trade Expenses A/c ...Dr.",
+       "dr": "15,000",
+       "cr": "",
+       "indent": 0,
+       "t": 516.39,
+       "hl": [
+        [
+         528.31,
+         531.7
+        ]
+       ]
+      },
+      {
+       "text": "To Cash A/c",
+       "dr": "",
+       "cr": "15,000",
+       "indent": 1,
+       "t": 518.12,
+       "strike": 520.14
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Cash dono mein ➜ hatao ✂️",
+     "x": 960,
+     "y": 560,
+     "size": 40,
+     "color": "red",
+     "rot": -3,
+     "t": 519.66,
+     "out": 522.74
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 360,
+     "y": 610,
+     "w": 1200,
+     "t": 520.81,
+     "rows": [
+      {
+       "text": "Drawings A/c ...Dr.",
+       "dr": "15,000",
+       "cr": "",
+       "indent": 0,
+       "t": 523.12
+      },
+      {
+       "text": "To Trade Expenses A/c",
+       "dr": "",
+       "cr": "15,000",
+       "indent": 1,
+       "t": 524.27
+      }
+     ],
+     "narration": {
+      "text": "(Being drawings wrongly debited to Trade Expenses A/c, <b style=\"color:var(--red)\">now corrected</b>)",
+      "t": 531.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "ex6",
+   "start": 534.67,
+   "end": 597.6500000000001,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 95,
+     "w": 1700,
+     "t": 534.67,
+     "items": [
+      {
+       "t": 534.67,
+       "date": "Ex. 6",
+       "text": "Credit sale of old furniture to Mahesh: omitted to be recorded",
+       "amt": "1,500",
+       "verdict": "Galti: entry hi nahi hui 🙈",
+       "vt": 552.99,
+       "side": "cr"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Omitted = **bhool gaye** 🙈  (entry hi chhoot gayi)",
+     "x": 960,
+     "y": 420,
+     "size": 58,
+     "t": 553.18,
+     "out": 559.82
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 110,
+     "y": 270,
+     "w": 830,
+     "t": 560.01,
+     "rows": [
+      {
+       "text": "Mahesh's A/c ...Dr.",
+       "dr": "1,500",
+       "cr": "",
+       "indent": 0,
+       "t": 567.18,
+       "hl": [
+        [
+         569.94,
+         571.38
+        ]
+       ]
+      },
+      {
+       "text": "To Furniture A/c",
+       "dr": "",
+       "cr": "1,500",
+       "indent": 1,
+       "t": 568.52,
+       "hl": [
+        [
+         571.38,
+         574.27
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 980,
+     "y": 270,
+     "w": 830,
+     "t": 575.81,
+     "rows": [
+      {
+       "text": "— Koi entry nahi hui —",
+       "dr": "",
+       "cr": "",
+       "indent": 0,
+       "t": 578.91,
+       "hl": [
+        [
+         578.91,
+         583.71
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Wrong entry nahi ➜ Rectified = **Correct entry** hi",
+     "x": 960,
+     "y": 560,
+     "size": 46,
+     "t": 586.11,
+     "out": 590.05
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 360,
+     "y": 610,
+     "w": 1200,
+     "t": 590.09,
+     "rows": [
+      {
+       "text": "Mahesh's A/c ...Dr.",
+       "dr": "1,500",
+       "cr": "",
+       "indent": 0,
+       "t": 590.14
+      },
+      {
+       "text": "To Furniture A/c",
+       "dr": "",
+       "cr": "1,500",
+       "indent": 1,
+       "t": 591.39
+      }
+     ],
+     "narration": {
+      "text": "(Being credit sale of old furniture to Mahesh, <b style=\"color:var(--red)\">now recorded in books</b>)",
+      "t": 594.28
+     }
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 597.6500000000001,
+   "end": 613.45,
+   "items": [
+    {
+     "type": "text",
+     "text": "Part 1 ✅ Simple Errors",
+     "font": "head",
+     "x": 640,
+     "y": 190,
+     "size": 70,
+     "t": 597.75
+    },
+    {
+     "type": "card",
+     "title": "Yaad rakho 📝",
+     "sub": "har question mein yahi 4 step",
+     "icon": "",
+     "color": "purple",
+     "x": 150,
+     "y": 260,
+     "w": 980,
+     "h": 560,
+     "t": 598.25,
+     "lines": [
+      {
+       "text": "1. Correct entry (first half se)",
+       "t": 598.85
+      },
+      {
+       "text": "2. Wrong entry (jo galti se hui)",
+       "t": 599.45
+      },
+      {
+       "text": "3. Common account hatao ✂️",
+       "t": 600.0500000000001
+      },
+      {
+       "text": "4. Correct: side wahi • Wrong: side ulti 🔁",
+       "t": 600.6500000000001
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Part 2 ka video yahan dekho 👉",
+     "font": "head",
+     "x": 640,
+     "y": 900,
+     "size": 56,
+     "color": "red",
+     "t": 601.85
+    },
+    {
+     "type": "text",
+     "text": "Subscribe karo 🔔 taaki agla part miss na ho",
+     "x": 640,
+     "y": 985,
+     "size": 38,
+     "color": "#444",
+     "t": 602.45
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.0,
+   "e": 2.12,
+   "text": "Hello bacchon, kaise ho aap?"
+  },
+  {
+   "s": 2.22,
+   "e": 5.68,
+   "text": "Aaj hum jo chapter karne wale hain, uska naam hai **Rectification of Errors**."
+  },
+  {
+   "s": 5.68,
+   "e": 8.18,
+   "text": "Rectification of Errors ka kya matlab hota hai?"
+  },
+  {
+   "s": 8.18,
+   "e": 10.01,
+   "text": "Iska matlab hota hai: **galtiyon ko sudharna**."
+  },
+  {
+   "s": 10.39,
+   "e": 14.14,
+   "text": "Hum jab accounts banate hain, toh bahut baar galtiyan ho jaati hain."
+  },
+  {
+   "s": 14.14,
+   "e": 18.09,
+   "text": "Jab galtiyan ho jaati hain, toh usko hum ya toh theek karne ke liye"
+  },
+  {
+   "s": 18.09,
+   "e": 20.87,
+   "text": "uske upar __whitener__ laga dein, dobara se likh dein,"
+  },
+  {
+   "s": 20.87,
+   "e": 23.86,
+   "text": "wo __kaat__ dein, uske upar __overwrite__ kar dein..."
+  },
+  {
+   "s": 23.86,
+   "e": 25.97,
+   "text": "lekin accounts mein aisa **allowed nahi** hota hai."
+  },
+  {
+   "s": 25.97,
+   "e": 31.36,
+   "text": "Isliye hum kya karte hain? Uske liye alag se **Journal Entries** pass kar dete hain,"
+  },
+  {
+   "s": 31.36,
+   "e": 34.63,
+   "text": "un galtiyon ko sudharne ke liye, **rectify** karne ke liye."
+  },
+  {
+   "s": 34.63,
+   "e": 40.68,
+   "text": "Toh hum is chapter mein wahi padhenge, ki kis tarah se accounts mein ki gayi galtiyon ko rectify kiya jaata hai."
+  },
+  {
+   "s": 40.68,
+   "e": 44.72,
+   "text": "Accounts mein jab hum galtiyan karte hain, toh humein Journal Entry karni hoti hai."
+  },
+  {
+   "s": 44.72,
+   "e": 49.62,
+   "text": "Isliye is chapter ko samajhne ke liye aapko **Journal Entry** aana bahut zaroori hai."
+  },
+  {
+   "s": 49.85,
+   "e": 54.01,
+   "text": "Is chapter ko karne ke liye hum saare errors ko **four categories** mein divide karenge,"
+  },
+  {
+   "s": 54.01,
+   "e": 59.67,
+   "text": "aur har category ke alag-alag example karke aapko main samjhaungi."
+  },
+  {
+   "s": 60.37,
+   "e": 64.31,
+   "text": "Pehli type ka jo error hota hai, use hum **Simple Error** bolte hain."
+  },
+  {
+   "s": 64.31,
+   "e": 69.19,
+   "text": "Ye aisa error hota hai, ye aisi galti hoti hai, jo sirf **ek account** par"
+  },
+  {
+   "s": 69.19,
+   "e": 75.46,
+   "text": "effect daalti hai, aur usse related jitne bhi account hote hain, un par iska koi effect nahi hota hai."
+  },
+  {
+   "s": 75.56,
+   "e": 80.46,
+   "text": "Is cheez ko samjhane ke liye main aapko ye chaar-paanch example batati hoon,"
+  },
+  {
+   "s": 80.46,
+   "e": 84.79,
+   "text": "aur aap mere saath-saath isko kariye, toh aapko samajh aa jaayega."
+  },
+  {
+   "s": 85.5,
+   "e": 86.56,
+   "text": "**Example number 1**:"
+  },
+  {
+   "s": 87.07,
+   "e": 94.28,
+   "text": "A credit sale of ₹2,000 to Ram was posted to Raman's account."
+  },
+  {
+   "s": 94.28,
+   "e": 99.28,
+   "text": "Dekhiye, a credit sale of ₹2,000 to Ram... jo bhi aapko aisa question milega,"
+  },
+  {
+   "s": 99.28,
+   "e": 102.26,
+   "text": "jab bhi aap rectification ka question karenge,"
+  },
+  {
+   "s": 102.26,
+   "e": 106.39,
+   "text": "aapko jo starting ka **first half** hai, usmein **correct entry** mil jaayegi,"
+  },
+  {
+   "s": 106.39,
+   "e": 109.63,
+   "text": "ki humein actually mein karna kya chahiye tha."
+  },
+  {
+   "s": 109.63,
+   "e": 114.01,
+   "text": "Toh jab aap ye question solve karenge, toh aap kya karenge? **Working note** mein,"
+  },
+  {
+   "s": 114.01,
+   "e": 119.26,
+   "text": "**correct entry** banayenge, uske baad aap **wrong entry** banayenge,"
+  },
+  {
+   "s": 119.26,
+   "e": 123.63,
+   "text": "phir un dono entry ke base par hum **rectified entry** banayenge."
+  },
+  {
+   "s": 123.63,
+   "e": 128.09,
+   "text": "Toh sabse pehle correct entry banane ke liye aap kya karenge? Ye jo question aapko diya,"
+  },
+  {
+   "s": 128.09,
+   "e": 130.4,
+   "text": "iske **first half** mein aapko correct entry mil jaayegi."
+  },
+  {
+   "s": 130.4,
+   "e": 132.71,
+   "text": "Aap sabse pehle aage na padhein, aur uski correct entry pass kar dein."
+  },
+  {
+   "s": 132.76,
+   "e": 136.16,
+   "text": "A credit sale of ₹2,000 to Ram:"
+  },
+  {
+   "s": 136.46,
+   "e": 141.58,
+   "text": "credit sale ki hai Ram ko, hamari correct entry banegi: **Ram's A/c Dr. To Sales**,"
+  },
+  {
+   "s": 141.58,
+   "e": 145.73,
+   "text": "₹2,000. 2,000 debit mein aayega, 2,000 credit mein aayega."
+  },
+  {
+   "s": 145.73,
+   "e": 150.54,
+   "text": "Aage question hai: __posted to Raman's account__. Humne kya galti kar di?"
+  },
+  {
+   "s": 150.54,
+   "e": 155.35,
+   "text": "Humne usko Raman ke account mein post kar diya, Raman ke account mein post kar diya,"
+  },
+  {
+   "s": 155.35,
+   "e": 158.24,
+   "text": "jabki humne **Ram** ke account mein likhna tha."
+  },
+  {
+   "s": 158.24,
+   "e": 161.99,
+   "text": "Toh iska matlab kya hua? Ki jo Ram humne name likhna tha,"
+  },
+  {
+   "s": 161.99,
+   "e": 166.79,
+   "text": "ab uski jagah **wrong entry** hum karenge. Toh usmein hum likhenge:"
+  },
+  {
+   "s": 166.89,
+   "e": 172.27,
+   "text": "__Raman Dr. To Sales__, 2,000, 2,000. Dono mein aa jaayega, debit aur credit mein."
+  },
+  {
+   "s": 172.31,
+   "e": 176.42,
+   "text": "Ab dekhein, isko rectify kaise karna hai? Is entry mein kuch **common** hai:"
+  },
+  {
+   "s": 176.42,
+   "e": 181.77,
+   "text": "**To Sales 2,000** pehli entry mein bhi credit ho raha hai, aur To Sales 2,000"
+  },
+  {
+   "s": 181.77,
+   "e": 184.95,
+   "text": "doosri entry mein bhi credit ho raha hai. Matlab correct entry mein bhi"
+  },
+  {
+   "s": 184.95,
+   "e": 190.33,
+   "text": "To Sales credit ho raha hai, aur wrong entry mein bhi To Sales credit ho raha hai. Aap ise __hata dijiye__."
+  },
+  {
+   "s": 190.43,
+   "e": 195.62,
+   "text": "Agar aap ise hatate hain, toh ab hamare paas bachta hai **Ram Dr. 2,000** aur __Raman Dr. 2,000__."
+  },
+  {
+   "s": 195.62,
+   "e": 201.49,
+   "text": "Ab dekhein, agar hamari galti hui hai, toh jo **correct** hai, use toh humein correct hi rakhna padega,"
+  },
+  {
+   "s": 201.56,
+   "e": 205.68,
+   "text": "means wo jis place par hai, jahan hai: debit hai toh **debit** hi karna hoga,"
+  },
+  {
+   "s": 205.68,
+   "e": 210.16,
+   "text": "credit hai toh **credit** hi karna hoga. Lekin jo __wrong__ hai, uski __side__ humein"
+  },
+  {
+   "s": 210.16,
+   "e": 214.24,
+   "text": "__change__ karni padegi. Tab hi wo rectify hoga, tab hi wo galti sudhregi."
+  },
+  {
+   "s": 214.24,
+   "e": 217.74,
+   "text": "Ki ye debit tha, ab hum use **credit** karte hain; credit hai, toh use **debit** karte hain."
+  },
+  {
+   "s": 217.74,
+   "e": 221.43,
+   "text": "Toh hamara sahi ho jaayega, jo galti humne kari thi."
+  },
+  {
+   "s": 221.43,
+   "e": 224.41,
+   "text": "Toh ab is entry mein hamare paas **Ram Dr.** bacha hai."
+  },
+  {
+   "s": 224.41,
+   "e": 229.37,
+   "text": "Toh aap sabse pehle correct entry ki taraf dhyaan denge: Ram debit hai, use aapko nahi hilana hai."
+  },
+  {
+   "s": 229.37,
+   "e": 233.22,
+   "text": "Toh hum rectified entry bana rahe hain: **Ram's A/c Dr.**,"
+  },
+  {
+   "s": 233.22,
+   "e": 238.02,
+   "text": "aur jo __Raman Dr.__ bacha hua tha, usko aap **credit** kar denge: **To Raman**. Theek hai?"
+  },
+  {
+   "s": 238.22,
+   "e": 241.49,
+   "text": "2,000, 2,000. Aur ye hamari ban gayi **rectified entry**."
+  },
+  {
+   "s": 241.68,
+   "e": 245.43,
+   "text": "Aapko exam mein marks sirf is **rectified entry** ke milenge."
+  },
+  {
+   "s": 245.43,
+   "e": 249.27,
+   "text": "Ye correct entry aur wrong entry, jo aapko banani hai, ye **working note** mein banani hai,"
+  },
+  {
+   "s": 249.27,
+   "e": 254.08,
+   "text": "ye aapki apni calculation ya help ke liye hai. Theek hai?"
+  },
+  {
+   "s": 254.08,
+   "e": 258.5,
+   "text": "Ab aapne rectified entry banayi hai: **Ram Dr. To Raman**, 2,000, 2,000."
+  },
+  {
+   "s": 258.68,
+   "e": 263.7,
+   "text": "Iski aap **narration** likh denge: A credit sale of ₹2,000 to Ram was posted to Raman's account,"
+  },
+  {
+   "s": 263.7,
+   "e": 267.52,
+   "text": "aur ek word aur add kar denge: **now corrected**,"
+  },
+  {
+   "s": 268.24,
+   "e": 272.2,
+   "text": "ki ye humne correct kar diya hai, jo gadbad hui thi, usko humne correct kar diya hai."
+  },
+  {
+   "s": 272.2,
+   "e": 275.24,
+   "text": "Narration mein aapko ye add karna padega."
+  },
+  {
+   "s": 275.69,
+   "e": 282.9,
+   "text": "Example: A credit sale of old furniture to Prem for ₹5,000 was credited to Sales account."
+  },
+  {
+   "s": 282.9,
+   "e": 287.71,
+   "text": "Humne credit sale kiya tha old furniture ka, Prem ko,"
+  },
+  {
+   "s": 287.71,
+   "e": 293.67,
+   "text": "₹5,000 ka. Wo humne kya kara? Galti se __credit__ kar diya __Sales account__ ko."
+  },
+  {
+   "s": 293.67,
+   "e": 298.19,
+   "text": "Furniture becha tha, aur humne Sales account ko credit kar diya."
+  },
+  {
+   "s": 298.19,
+   "e": 302.94,
+   "text": "Toh pehle hum **correct entry** karenge: a credit sale of old furniture to Prem. Toh entry banegi:"
+  },
+  {
+   "s": 302.94,
+   "e": 309.25,
+   "text": "Humne Prem ko kiya hai, Prem receiver ho gaya: **Prem Dr. To Furniture A/c**, 5,000, 5,000."
+  },
+  {
+   "s": 309.83,
+   "e": 315.51,
+   "text": "**Wrong entry** banegi: __Prem Dr. To Sales A/c__, kyunki humne Furniture likhna tha,"
+  },
+  {
+   "s": 315.51,
+   "e": 318.98,
+   "text": "humne galti se uski jagah Sales account ko credit kar diya hai."
+  },
+  {
+   "s": 318.98,
+   "e": 324.26,
+   "text": "Ye hamari wrong entry ban gayi. Ab dekhiye wrong entry aur correct entry, dono mein **common** kya hai:"
+  },
+  {
+   "s": 325.09,
+   "e": 328.67,
+   "text": "Kya hai hamare paas common? **Prem Dr.**, Prem Dr.,"
+  },
+  {
+   "s": 328.67,
+   "e": 332.31,
+   "text": "dono mein debit, debit ho raha hai 5,000 se. Ye **common** hai,"
+  },
+  {
+   "s": 332.31,
+   "e": 336.62,
+   "text": "ise aap __hata dein__. Ab dekhiye aapke paas kya bach gaya:"
+  },
+  {
+   "s": 336.62,
+   "e": 340.31,
+   "text": "correct entry mein bacha **To Furniture A/c**, aur wrong entry mein bacha __To Sales A/c__."
+  },
+  {
+   "s": 340.31,
+   "e": 345.79,
+   "text": "Ab aap dekhein, humne isse banani hai **rectified entry**."
+  },
+  {
+   "s": 345.79,
+   "e": 349.74,
+   "text": "Rectified entry mein pehle correct entry ki taraf dhyaan dete hain: usmein Furniture credit ho raha hai,"
+  },
+  {
+   "s": 349.74,
+   "e": 353.39,
+   "text": "toh Furniture toh **credit** hi hoga. Toh aapko Sales ko kya karna padega?"
+  },
+  {
+   "s": 353.49,
+   "e": 358.87,
+   "text": "**Debit** karna padega. Sales waise bhi humne galti se credit kiya tha, agar uske effect ko khatam karna hai,"
+  },
+  {
+   "s": 358.89,
+   "e": 362.16,
+   "text": "aapko kya karna hai? Aapko dhyaan dena hai ki correct entry mein jo cheez hai,"
+  },
+  {
+   "s": 362.16,
+   "e": 365.34,
+   "text": "use nahi hilana hai, usko uske place par hi rakhna hai."
+  },
+  {
+   "s": 365.34,
+   "e": 370.34,
+   "text": "Toh To Furniture credit hai, usko credit hi rakha, aur Sales ko humne **debit** kar diya: 5,000, 5,000."
+  },
+  {
+   "s": 370.43,
+   "e": 372.84,
+   "text": "Toh hamari ye ban gayi **rectified entry**."
+  },
+  {
+   "s": 373.15,
+   "e": 378.17,
+   "text": "Paid wages for construction of building, debited to Wages account, ₹20,000."
+  },
+  {
+   "s": 378.65,
+   "e": 382.98,
+   "text": "Humne wages pay kari hain, kyunki building ki construction ho rahi hai."
+  },
+  {
+   "s": 382.98,
+   "e": 386.53,
+   "text": "Par galti se humne __Wages account__ ko hi debit kar diya."
+  },
+  {
+   "s": 386.53,
+   "e": 391.63,
+   "text": "Dekhne mein toh yahi lagta hai ki construction ke liye wages diya hai, toh wages hi debit hone chahiye,"
+  },
+  {
+   "s": 391.63,
+   "e": 395.48,
+   "text": "lekin ye __wrong__ hai. Yahan pe galti humne ye kari hai,"
+  },
+  {
+   "s": 395.48,
+   "e": 401.15,
+   "text": "ki agar humne **building** pe koi kharcha kiya hai, uski wages pe, toh humein **Building** ko debit karna chahiye tha."
+  },
+  {
+   "s": 401.15,
+   "e": 407.5,
+   "text": "Toh hamari pehle **correct entry** banegi: **Building A/c Dr. To Cash**, 20,000."
+  },
+  {
+   "s": 407.5,
+   "e": 413.65,
+   "text": "Ye hamari correct entry hai. Humne galti se Wages ko debit kar diya, toh **wrong entry**: __Wages A/c Dr. To Cash A/c__."
+  },
+  {
+   "s": 413.65,
+   "e": 421.63,
+   "text": "Ab isse hum rectified entry banayenge. Dono mein **Cash** common hai, isko hum __hata__ denge. Toh hamare paas kya bacha?"
+  },
+  {
+   "s": 421.73,
+   "e": 426.44,
+   "text": "Hamare paas **Building Dr.** bacha correct entry mein, aur wrong entry mein bacha __Wages Dr.__"
+  },
+  {
+   "s": 426.44,
+   "e": 430.86,
+   "text": "Toh rectified entry banegi... kyunki correct ko nahi hilana hai: Building debit ho rahi hai correct entry mein,"
+  },
+  {
+   "s": 430.86,
+   "e": 436.63,
+   "text": "toh hum entry karenge: **Building A/c Dr. To Wages A/c**, 20,000, 20,000."
+  },
+  {
+   "s": 436.63,
+   "e": 442.69,
+   "text": "Narration likh denge, aur uske baad last mein likh denge: **now corrected**."
+  },
+  {
+   "s": 442.8,
+   "e": 448.55,
+   "text": "**Example 4**: ₹10,000 paid for rent, debited to Landlord account."
+  },
+  {
+   "s": 448.55,
+   "e": 455.09,
+   "text": "Yahan bhi galti ho gayi: humein **Rent account** ko debit karna chahiye tha, humne __Landlord account__ ko debit kar diya."
+  },
+  {
+   "s": 455.09,
+   "e": 458.93,
+   "text": "Toh hum **correct entry** karenge: **Rent A/c Dr. To Cash**, 10,000, 10,000."
+  },
+  {
+   "s": 458.93,
+   "e": 463.55,
+   "text": "**Wrong entry**: __Landlord A/c Dr. To Cash__, 10,000, 10,000."
+  },
+  {
+   "s": 463.55,
+   "e": 466.24,
+   "text": "Cash dono mein **common** hai, __hata dijiye__."
+  },
+  {
+   "s": 466.34,
+   "e": 470.03,
+   "text": "**Rectified entry** banegi: **Rent A/c Dr. To Landlord A/c**,"
+  },
+  {
+   "s": 470.03,
+   "e": 473.4,
+   "text": "kyunki jo correct entry mein debit tha, Rent, wo toh **as it is** rahega."
+  },
+  {
+   "s": 473.4,
+   "e": 478.4,
+   "text": "Jo wrong entry mein Landlord ko humne debit kiya hua tha, us Landlord ko humne **credit** kar diya."
+  },
+  {
+   "s": 478.4,
+   "e": 481.86,
+   "text": "Narration likh denge, aur last mein add kar denge: **now corrected**."
+  },
+  {
+   "s": 482.13,
+   "e": 489.98,
+   "text": "An amount of ₹15,000 withdrawn by the proprietor for his personal use has been debited to the Trade Expenses account."
+  },
+  {
+   "s": 491.33,
+   "e": 496.71,
+   "text": "An amount of 15,000 withdrawn by the proprietor for **personal use**."
+  },
+  {
+   "s": 496.71,
+   "e": 501.13,
+   "text": "Yahan 'personal use' word likha hai, it means ye **Drawings** ban jaayenge hamari."
+  },
+  {
+   "s": 501.13,
+   "e": 505.65,
+   "text": "Jab ye hamari drawings ban gayi, toh pehle hum itne part se apni **correct entry** bana lenge:"
+  },
+  {
+   "s": 505.65,
+   "e": 508.73,
+   "text": "**Drawings A/c Dr. To Cash**, 15,000."
+  },
+  {
+   "s": 509.08,
+   "e": 515.62,
+   "text": "Galti kya hui hai? Humne usko Drawings na likh ke __Trade Expenses__ mein daal diya."
+  },
+  {
+   "s": 515.62,
+   "e": 519.56,
+   "text": "Toh ye hamari **wrong entry** banegi: __Trade Expenses A/c Dr. To Cash__."
+  },
+  {
+   "s": 519.56,
+   "e": 523.02,
+   "text": "Cash dono mein **common**, hata dijiye. **Rectified entry** ban jaayegi:"
+  },
+  {
+   "s": 523.02,
+   "e": 527.45,
+   "text": "**Drawings Dr. To Trade Expenses**. Correct entry mein Drawings debit hain,"
+  },
+  {
+   "s": 527.45,
+   "e": 531.7,
+   "text": "toh debit hi rahenge. Wrong entry mein Trade Expenses debit ho rahe hain, toh unhe **credit** kar denge."
+  },
+  {
+   "s": 531.7,
+   "e": 534.59,
+   "text": "Aur ye hamari rectified entry ban jaayegi."
+  },
+  {
+   "s": 534.67,
+   "e": 545.33,
+   "text": "**Example 6**: A credit sale of old furniture to Mahesh for ₹1,500 __omitted to be recorded__."
+  },
+  {
+   "s": 545.78,
+   "e": 550.78,
+   "text": "Ye hamari entry kehti hai, ki jo old furniture humne Mahesh ko becha tha, credit"
+  },
+  {
+   "s": 550.78,
+   "e": 555.39,
+   "text": "sale kari thi, wo hum books mein entry karna hi __bhool gaye__, record karna"
+  },
+  {
+   "s": 555.39,
+   "e": 559.91,
+   "text": "hi bhool gaye. 'Omitted to be recorded': hum bhool gaye, entry hamari wo chhoot gayi."
+  },
+  {
+   "s": 559.91,
+   "e": 564.58,
+   "text": "Ab dekhiye iski **correct entry** kya banegi. Humne Mahesh ko old furniture"
+  },
+  {
+   "s": 564.58,
+   "e": 569.94,
+   "text": "sale kiya hai, toh entry banegi: **Mahesh Dr. To Furniture A/c**. Mahesh ko sale"
+  },
+  {
+   "s": 569.94,
+   "e": 574.27,
+   "text": "kara, wo receiver ho gaya, aur furniture humne sale kara, toh Furniture credit ho"
+  },
+  {
+   "s": 574.27,
+   "e": 578.21,
+   "text": "gaya: 1,500 debit, 1,500 credit. Ab iski **wrong entry** kya banegi?"
+  },
+  {
+   "s": 578.88,
+   "e": 583.71,
+   "text": "Koi wrong entry banayi hi nahi, kyunki unhone toh entry ki hi nahi books mein. Toh wrong entry koi bhi nahi bani."
+  },
+  {
+   "s": 584.0,
+   "e": 590.05,
+   "text": "Toh ab **rectified entry** kya banegi? Rectified entry wahi entry ho jaayegi, jo hamari correct entry thi:"
+  },
+  {
+   "s": 590.09,
+   "e": 594.18,
+   "text": "**Mahesh's A/c Dr. To Furniture A/c**, 1,500."
+  },
+  {
+   "s": 594.18,
+   "e": 597.45,
+   "text": "Aur ye last mein hum likhenge: **now recorded in books**."
+  }
+ ]
+}
