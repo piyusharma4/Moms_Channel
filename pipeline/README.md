@@ -85,6 +85,7 @@ it is highlighted while she talks about it).
 |---|---|---|
 | `text` | handwritten or bold text, written left to right | `text`, `font` (`hand`/`head`/`body`), `size`, `color`, `dur` |
 | `emoji` | bouncing emoji | `text`, `size` |
+| `image` | picture that pops in (e.g. Ma'am's avatar on a thumbnail) | `src` (relative to stage.html, default `brand/avatar.png`), `size`, `h`, `round`, `rot` |
 | `stamp` | teacher's rubber stamp | `text`, `color`, `rot`, `size`, `slam` (how big it starts; default 1.2, use ≤0.5 near other things) |
 | `card` | category card, lines tick in one by one | `title`, `sub`, `icon`, `color`, `w`, `h`, `lines[{text,t}]` |
 | `rule` | label + Debit/Credit rule columns with Hindi gloss | `label`, `dr`, `drT`, `drGloss`, `drGlossT`, `cr`, ... |

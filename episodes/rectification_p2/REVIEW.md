@@ -1,6 +1,6 @@
 # Rectification of Errors, Part 2 (Type 2: Book errors): review copy
 
-**File:** `rectification_p2_REVIEW.mp4`, 9:28 (9:12 of her teaching plus a 16 s end card), 1080p.
+**Approved 18 Dec 2026 as is; the file is now `rectification_p2_FINAL.mp4` (see `youtube_metadata.md`).** Review copy:, 9:28 (9:12 of her teaching plus a 16 s end card), 1080p.
 
 This is the **review copy for Ma'am**. It is not uploaded yet. The title, thumbnail and description come after her OK.
 

@@ -69,6 +69,11 @@
         const hl = el('div', 'hlbar'); span.appendChild(hl);
         n.appendChild(span); parts = { span, hl }; break;
       }
+      case 'image': { // a picture (src relative to stage.html), e.g. Ma'am's avatar on a thumbnail; round: true for a circle with a white ring
+        n = el('div', 'item image'); const im = el('img'); im.src = it.src || 'brand/avatar.png'; n.appendChild(im);
+        const sz = it.size || 300; im.style.width = sz + 'px'; im.style.height = (it.h || sz) + 'px';
+        if (it.round) n.classList.add('round'); break;
+      }
       case 'emoji': n = el('div', 'item', it.text); n.style.fontSize = (it.size || 120) + 'px'; n.style.fontFamily = "'Noto Color Emoji'"; break;
       case 'stamp': n = el('div', 'item stamp', fmt(it.text)); n.style.setProperty('--c', col(it.color || 'red')); n.style.fontSize = (it.size || 46) + 'px'; break;
       case 'card': {
@@ -188,6 +193,7 @@
         tf += `scale(${1 + 0.03 * h})`; break;
       }
       case 'emoji': { const bp = ease.back(p); tf += `scale(${bp}) translateY(${Math.sin(t * 2.2 + it.x) * 8}px) rotate(${Math.sin(t * 1.3) * 4}deg)`; op = a * clamp(p * 3); break; }
+      case 'image': { const bp = ease.back(p); tf += `scale(${bp}) rotate(${it.rot || 0}deg)`; op = a * clamp(p * 3); break; }
       case 'stamp': { const s = 1 + (it.slam ?? 1.2) * (1 - ease.out(prog(t, it.t, 0.28))); tf += `rotate(${it.rot || -6}deg) scale(${s})`; op = a * clamp(p * 4); break; }
       case 'card': case 'rule': {
         const bp = ease.back(prog(t, it.t, 0.55)); tf += `translateY(${(1 - bp) * 60}px) rotate(${(it.tilt || 0)}deg) scale(${1 + 0.025 * h})`; op = a * clamp(p * 2.5);
@@ -288,5 +294,5 @@
     cap.style.display = c ? '' : 'none'; if (c && cap.dataset.k !== c.text) { cap.dataset.k = c.text; cap.innerHTML = fmt(c.text); }
   };
   window.seek(0);
-  window.__ready = Promise.all([document.fonts.ready, logo ? logo.decode().catch(() => {}) : null]).then(() => true);
+  window.__ready = Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => {}))]).then(() => true);
 })();

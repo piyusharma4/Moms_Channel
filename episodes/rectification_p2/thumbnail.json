@@ -1,0 +1,106 @@
+{
+ "brand": "Ma'am ki Copy ✏️",
+ "brandLogo": false,
+ "captions": [],
+ "duration": 10,
+ "hideProgress": true,
+ "scenes": [
+  {
+   "id": "thumb",
+   "start": 0,
+   "end": 99,
+   "items": [
+    {
+     "type": "text",
+     "text": "RECTIFICATION",
+     "font": "head",
+     "x": 700,
+     "y": 175,
+     "size": 170,
+     "color": "blue",
+     "t": 0,
+     "write": false,
+     "overlapOK": true
+    },
+    {
+     "type": "text",
+     "text": "of Errors 📒 Book ki galti",
+     "x": 700,
+     "y": 355,
+     "size": 96,
+     "t": 0,
+     "write": false
+    },
+    {
+     "type": "jbox",
+     "title": "Rectified entry",
+     "color": "blue",
+     "x": 80,
+     "y": 455,
+     "w": 1330,
+     "fs": 74,
+     "amtw": 270,
+     "t": 0,
+     "rows": [
+      {
+       "text": "Reena's A/c Dr.",
+       "dr": "40,000",
+       "cr": "",
+       "t": 0,
+       "hl": [
+        [
+         0,
+         99
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "20,000",
+       "t": 0,
+       "indent": true
+      },
+      {
+       "text": "To Purchases A/c",
+       "dr": "",
+       "cr": "20,000",
+       "t": 0,
+       "indent": true
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "src": "brand/avatar.png",
+     "size": 400,
+     "round": true,
+     "x": 1620,
+     "y": 420,
+     "t": 0
+    },
+    {
+     "type": "stamp",
+     "text": "Part 2",
+     "x": 1630,
+     "y": 790,
+     "size": 92,
+     "color": "green",
+     "rot": -8,
+     "t": 0
+    },
+    {
+     "type": "stamp",
+     "text": "5 examples solved",
+     "x": 700,
+     "y": 985,
+     "size": 58,
+     "color": "purple",
+     "rot": -2,
+     "t": 0
+    }
+   ]
+  }
+ ],
+ "css": ".item.jbox { --fs: 74px !important; }"
+}
