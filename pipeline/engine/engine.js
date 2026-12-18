@@ -248,7 +248,7 @@
       }
       case 'jbox': {
         const bp = ease.out(prog(t, it.t, 0.45)); tf += `translateY(${(1 - bp) * 40}px) scale(${1 + 0.015 * h})`; op = a * bp;
-        if (!parts.fitted && document.fonts.status === 'loaded') { // shrink the rows once if a long account name would overflow
+        if (!parts.fitted && window.__fitOK) { // shrink the rows once if a long account name would overflow (only after fonts load: an early draw in a fallback font used to shrink the first box for good)
           let k = 1; for (const { row } of parts.rows) for (const c of row.children) if (c.scrollWidth > c.clientWidth + 1) k = Math.min(k, c.clientWidth / c.scrollWidth);
           if (k < 1) n.style.setProperty('--fs', Math.floor(parseFloat(getComputedStyle(n).getPropertyValue('--fs')) * k * 0.97) + 'px');
           parts.fitted = true;
@@ -294,5 +294,5 @@
     cap.style.display = c ? '' : 'none'; if (c && cap.dataset.k !== c.text) { cap.dataset.k = c.text; cap.innerHTML = fmt(c.text); }
   };
   window.seek(0);
-  window.__ready = Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => {}))]).then(() => true);
+  window.__ready = Promise.all([document.fonts.ready, ...[...document.images].map(i => i.decode().catch(() => {}))]).then(() => { window.__fitOK = true; return true; });
 })();

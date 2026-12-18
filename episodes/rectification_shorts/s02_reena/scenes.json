@@ -1,0 +1,339 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "duration": 67.02,
+ "brand": "Ma'am ki Copy ✏️",
+ "captionWords": 6,
+ "hideProgress": true,
+ "css": "\n#caption { bottom: 430px; max-width: 960px; font-size: 50px; padding: 12px 28px 14px; }\n#brand { top: 150px; left: 50%; right: auto; transform: translateX(-50%); font-size: 34px; }\n#brand img { width: 64px; height: 64px; }\n.qcard .q-text { font-size: 40px; line-height: 52px; }\n",
+ "scenes": [
+  {
+   "id": "main",
+   "start": -0.5,
+   "end": 63.42,
+   "items": [
+    {
+     "type": "question",
+     "num": 1,
+     "text": "A credit sale to Reena for **₹20,000** was wrongly passed through the **Purchases Book**.",
+     "galti": "Galti: Sales Book ki jagah Purchases Book ❌",
+     "x": 40,
+     "y": 250,
+     "w": 1000,
+     "t": -0.5,
+     "gt": 0.3
+    },
+    {
+     "type": "jbox",
+     "title": "✅ Correct entry",
+     "color": "green",
+     "x": 40,
+     "y": 520,
+     "w": 1000,
+     "fs": 50,
+     "amtw": 170,
+     "t": -0.5,
+     "rows": [
+      {
+       "text": "Reena's A/c ...Dr.",
+       "dr": "20,000",
+       "cr": "",
+       "indent": 0,
+       "t": -0.5,
+       "hl": [
+        [
+         10.68,
+         17.58
+        ],
+        [
+         23.48,
+         29.78
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": -0.5
+      }
+     ]
+    },
+    {
+     "type": "jbox",
+     "title": "❌ Wrong entry",
+     "color": "red",
+     "x": 40,
+     "y": 760,
+     "w": 1000,
+     "fs": 50,
+     "amtw": 170,
+     "t": -0.5,
+     "rows": [
+      {
+       "text": "Purchases A/c ...Dr.",
+       "dr": "20,000",
+       "cr": "",
+       "indent": 0,
+       "t": -0.5
+      },
+      {
+       "text": "To Reena's A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": -0.5,
+       "hl": [
+        [
+         10.68,
+         17.58
+        ],
+        [
+         30.08,
+         36.18
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "₹20,000 ki galti ➜ entry **₹40,000** ki? 🤔",
+     "font": "head",
+     "x": 540,
+     "y": 1070,
+     "size": 50,
+     "t": -0.5,
+     "write": false,
+     "out": 3.68
+    },
+    {
+     "type": "stamp",
+     "text": "Common account? Kuch nahi ❌",
+     "x": 540,
+     "y": 1070,
+     "size": 42,
+     "color": "red",
+     "rot": -2,
+     "slam": 0.4,
+     "t": 3.98,
+     "out": 10.28
+    },
+    {
+     "type": "text",
+     "text": "**Reena**: correct mein **Dr.**  •  wrong mein __Cr.__",
+     "x": 540,
+     "y": 1070,
+     "size": 46,
+     "t": 10.68,
+     "out": 17.28
+    },
+    {
+     "type": "text",
+     "text": "Correct ✅ ➜ side **wahi**",
+     "x": 540,
+     "y": 1070,
+     "size": 52,
+     "t": 17.68,
+     "out": 29.68
+    },
+    {
+     "type": "text",
+     "text": "Wrong ❌ ➜ side **ulti** 🔁",
+     "x": 540,
+     "y": 1070,
+     "size": 52,
+     "t": 30.08,
+     "out": 36.18
+    },
+    {
+     "type": "text",
+     "text": "Reena 2 baar **Dr.** ➜ amount **double** ✖️2",
+     "x": 540,
+     "y": 1070,
+     "size": 46,
+     "t": 36.58,
+     "out": 43.48
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry",
+     "color": "blue",
+     "x": 40,
+     "y": 1010,
+     "w": 1000,
+     "fs": 52,
+     "amtw": 180,
+     "t": 43.88,
+     "rows": [
+      {
+       "text": "Reena's A/c ...Dr.",
+       "dr": "40,000",
+       "cr": "",
+       "indent": 0,
+       "t": 44.08,
+       "hl": [
+        [
+         47.98,
+         49.28
+        ],
+        [
+         56.92,
+         59.02
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": 53.22,
+       "hl": [
+        [
+         59.12,
+         60.62
+        ]
+       ]
+      },
+      {
+       "text": "To Purchases A/c",
+       "dr": "",
+       "cr": "20,000",
+       "indent": 1,
+       "t": 55.82,
+       "hl": [
+        [
+         60.72,
+         63.12
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 63.42,
+   "end": 67.52,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab aap batao 👇",
+     "font": "head",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "t": 63.47,
+     "dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Credit sale to Aman ₹12,000,",
+     "x": 540,
+     "y": 580,
+     "size": 54,
+     "t": 63.77,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "**Purchases Book** mein chali gayi ❌",
+     "x": 540,
+     "y": 684,
+     "size": 50,
+     "t": 64.12,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Aman ke aage kitna? 🤔",
+     "x": 540,
+     "y": 784,
+     "size": 72,
+     "t": 64.47,
+     "dur": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "Comment karo 💬",
+     "x": 540,
+     "y": 986,
+     "size": 56,
+     "color": "green",
+     "rot": -4,
+     "t": 64.82000000000001
+    },
+    {
+     "type": "text",
+     "text": "5 examples: Part 2 ▶️ channel par",
+     "x": 540,
+     "y": 1166,
+     "size": 44,
+     "color": "#555",
+     "t": 64.62,
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.0,
+   "e": 3.72,
+   "text": "Ab yahan pe bhi dono ko mila ke **rectified entry** karni hai,"
+  },
+  {
+   "s": 3.72,
+   "e": 10.55,
+   "text": "but problem ye hai ki in dono entries mein __common kuch nahi__ hai, toh hum kuch bhi hata nahi sakte."
+  },
+  {
+   "s": 10.65,
+   "e": 17.57,
+   "text": "Common ye hai ki **Reena** dono entries mein aa raha hai: ek baar Reena **debit** hai, aur ek baar __credit__."
+  },
+  {
+   "s": 17.67,
+   "e": 23.34,
+   "text": "Ab jab hum rectified entry karenge, toh sabse pehle **correct entry** ke according chalenge."
+  },
+  {
+   "s": 23.44,
+   "e": 29.78,
+   "text": "Correct entry mein jo cheez hai, use **as it is** rakhna hai: Reena debit ho rahi hai, toh Reena **debit** hi hogi."
+  },
+  {
+   "s": 30.07,
+   "e": 36.22,
+   "text": "Lekin wrong entry mein Reena __credit__ ho rahi hai, use bhi theek karna hai: is Reena ko bhi **debit** karna padega."
+  },
+  {
+   "s": 36.61,
+   "e": 43.92,
+   "text": "Matlab Reena humein **do baar debit** karni padegi. Do baar na likh kar, hum **amount double** kar denge."
+  },
+  {
+   "s": 43.92,
+   "e": 48.82,
+   "text": "Toh **Reena A/c Dr.**, usmein hum **40,000** lenge."
+  },
+  {
+   "s": 49.11,
+   "e": 49.34,
+   "text": "**To Sales**, kyunki correct entry mein To Sales hai, wo toh rahega hi."
+  },
+  {
+   "s": 49.59,
+   "e": 56.46,
+   "text": "Toh hamari final entry banegi: **Reena Dr. To Sales A/c, To Purchases A/c**."
+  },
+  {
+   "s": 56.75,
+   "e": 63.28,
+   "text": "Reena ke aage debit mein **40,000**, Sales ke aage 20,000, aur Purchases ke aage 20,000."
+  }
+ ]
+}

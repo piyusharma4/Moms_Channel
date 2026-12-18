@@ -1,0 +1,176 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "duration": 27.62,
+ "brand": "Ma'am ki Copy ✏️",
+ "captionWords": 6,
+ "hideProgress": true,
+ "css": "\n#caption { bottom: 430px; max-width: 960px; font-size: 50px; padding: 12px 28px 14px; }\n#brand { top: 150px; left: 50%; right: auto; transform: translateX(-50%); font-size: 34px; }\n#brand img { width: 64px; height: 64px; }\n.qcard .q-text { font-size: 40px; line-height: 52px; }\n",
+ "scenes": [
+  {
+   "id": "main",
+   "start": -0.5,
+   "end": 24.02,
+   "items": [
+    {
+     "type": "text",
+     "text": "Question mein ye **1 word** dikhe? 👀",
+     "font": "head",
+     "x": 540,
+     "y": 300,
+     "size": 54,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "card",
+     "title": "Part 2 ke questions 📒",
+     "icon": "",
+     "color": "blue",
+     "x": 40,
+     "y": 400,
+     "w": 1000,
+     "h": 470,
+     "t": 1.5,
+     "hl": [
+      [
+       4.7,
+       5.9
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Sale ➜ Purchases **Book** mein",
+       "t": 2.0
+      },
+      {
+       "text": "Purchase ➜ Sales **Book** mein",
+       "t": 2.6
+      },
+      {
+       "text": "Return ➜ Purchases Return **Book** mein",
+       "t": 3.2
+      },
+      {
+       "text": "Return ➜ Sales Return **Book** mein",
+       "t": 3.8
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "'Book' likha hai ➜ Type 2 error",
+     "x": 540,
+     "y": 1000,
+     "size": 50,
+     "color": "red",
+     "rot": -3,
+     "slam": 0.6,
+     "t": 4.8
+    },
+    {
+     "type": "text",
+     "text": "Connected accounts bhi **lapete** mein ⛓️",
+     "x": 540,
+     "y": 1150,
+     "size": 48,
+     "t": 13.0
+    },
+    {
+     "type": "text",
+     "text": "Correct + Wrong ➜ **merge** ➜ Rectified entry 🛠️",
+     "x": 540,
+     "y": 1260,
+     "size": 42,
+     "t": 20.7
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 24.02,
+   "end": 28.12,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab aap batao 👇",
+     "font": "head",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "t": 24.07,
+     "dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Type 1 ya Type 2? 🤔",
+     "x": 540,
+     "y": 580,
+     "size": 76,
+     "t": 24.37,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "\"Cash paid to Ram was",
+     "x": 540,
+     "y": 706,
+     "size": 52,
+     "t": 24.720000000000002,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "debited to Shyam's A/c\"",
+     "x": 540,
+     "y": 808,
+     "size": 52,
+     "t": 25.07,
+     "dur": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "Comment karo 💬",
+     "x": 540,
+     "y": 990,
+     "size": 56,
+     "color": "green",
+     "rot": -4,
+     "t": 25.419999999999998
+    },
+    {
+     "type": "text",
+     "text": "5 examples: Part 2 ▶️ channel par",
+     "x": 540,
+     "y": 1170,
+     "size": 44,
+     "color": "#555",
+     "t": 25.22,
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.32,
+   "e": 5.22,
+   "text": "Dekhiye, jo bhi examples main aapko bata rahi hoon, in sab mein aap dekhenge"
+  },
+  {
+   "s": 5.22,
+   "e": 8.88,
+   "text": "ki **'Book'** word likha hua hai: iska matlab ye **Type 2 error** hai."
+  },
+  {
+   "s": 8.88,
+   "e": 16.47,
+   "text": "Type 2 error means aise error jo sirf ek account pe effect nahi daalte, connected accounts ko bhi **lapete** mein le lete hain."
+  },
+  {
+   "s": 16.57,
+   "e": 23.78,
+   "text": "Aur isiliye humein correct aur wrong entry ko **merge** karke ek nayi **rectified entry** banani padti hai."
+  }
+ ]
+}
