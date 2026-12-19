@@ -1,380 +1,368 @@
 1
-00:00:00,010 --> 00:00:02,120
-Do baar IOC credit nahi karenge,
-
-2
-00:00:02,180 --> 00:00:05,200
-lekin hum is amount ko double kar denge,
-
-3
-00:00:05,240 --> 00:00:08,090
-toh credit side IOC aa jaayega: 30,000.
-
-4
-00:00:08,300 --> 00:00:10,110
+00:00:00,000 --> 00:00:01,900
 Hello bachchon, kaise ho aap?
 
-5
-00:00:10,130 --> 00:00:12,610
+2
+00:00:01,920 --> 00:00:04,400
 Aaj hum Type 4 errors karenge.
 
-6
-00:00:12,630 --> 00:00:15,710
+3
+00:00:04,420 --> 00:00:07,500
 Aapko maine Type 1 error sikhaaya hai, jismein humne padha
 
-7
-00:00:15,780 --> 00:00:19,340
+4
+00:00:07,580 --> 00:00:11,130
 ki jo individual account ko affect karne waale errors hote hain,
 
-8
-00:00:19,590 --> 00:00:22,280
+5
+00:00:11,380 --> 00:00:14,080
 woh book error nahi hote, woh account error hote hain.
 
-9
-00:00:22,280 --> 00:00:25,260
+6
+00:00:14,080 --> 00:00:17,060
 Woh humne Type 1 mein padha. Phir humne Type 2 mein padha:
 
-10
-00:00:25,300 --> 00:00:29,730
+7
+00:00:17,100 --> 00:00:21,520
 book errors, aise errors jo apne saath connected account ko bhi affect kar dete the.
 
-11
-00:00:30,130 --> 00:00:34,980
+8
+00:00:21,920 --> 00:00:26,770
 Phir humne Type 3 mein undercast aur overcast waale questions kiye.
 
-12
-00:00:35,030 --> 00:00:39,000
+9
+00:00:26,830 --> 00:00:30,790
 Ab Type 4 jo hote hain, woh thoda sa complex hote hain,
 
-13
-00:00:39,000 --> 00:00:42,690
+10
+00:00:30,790 --> 00:00:34,480
 kyunki oot-patang type ki galtiyaan usmein hoti hain, aur students ko thoda sa
 
-14
-00:00:43,000 --> 00:00:46,010
+11
+00:00:34,790 --> 00:00:37,810
 mushkil lagta hai usko rectify karna aur identify karna.
 
-15
-00:00:46,090 --> 00:00:48,510
+12
+00:00:37,880 --> 00:00:40,310
 Koi baat nahi, main aapko sikhaaungi.
 
-16
-00:00:48,510 --> 00:00:50,690
+13
+00:00:40,310 --> 00:00:42,480
 Iske liye aap ek copy-pen nikaaliye ✍️
 
-17
-00:00:50,690 --> 00:00:56,500
+14
+00:00:42,480 --> 00:00:48,290
 Example ke saath main aapko ek-ek example karwaati jaaungi, aur aap mere saath kariye.
 
-18
-00:00:57,300 --> 00:00:58,160
+15
+00:00:49,090 --> 00:00:49,960
 Example 1:
 
-19
-00:00:58,940 --> 00:01:05,340
+16
+00:00:50,730 --> 00:00:57,130
 Preeti was paid ₹2,800 but Jyoti was debited by ₹2,000.
 
-20
-00:01:05,590 --> 00:01:09,900
+17
+00:00:57,380 --> 00:01:01,690
 Dekhiye, is question mein woh keh rahe hain ki Preeti ko 2,800 rupees pay kare.
 
-21
-00:01:10,070 --> 00:01:13,920
+18
+00:01:01,870 --> 00:01:05,710
 Pehle hum is first half se apni correct entry bana lenge:
 
-22
-00:01:14,050 --> 00:01:19,490
+19
+00:01:05,850 --> 00:01:11,290
 Preeti A/c Dr. To Cash, 2,800, 2,800.
 
-23
-00:01:19,650 --> 00:01:24,190
+20
+00:01:11,440 --> 00:01:15,980
 Galti kya hui hai? Jyoti was debited by ₹2,000.
 
-24
-00:01:24,760 --> 00:01:28,990
+21
+00:01:16,560 --> 00:01:20,790
 Aur inhone kya kara? Jyoti ko debit kar diya, 2,000 se.
 
-25
-00:01:29,380 --> 00:01:32,400
+22
+00:01:21,170 --> 00:01:24,190
 Naam bhi galat likh diya: Preeti ki jagah Jyoti ho gaya,
 
-26
-00:01:32,400 --> 00:01:36,670
+23
+00:01:24,190 --> 00:01:28,460
 aur amount bhi 2,000 rupees le liye, instead of 2,800.
 
-27
-00:01:36,880 --> 00:01:41,820
+24
+00:01:28,670 --> 00:01:33,620
 Toh hamaari jo wrong entry banegi, woh banegi: Jyoti A/c Dr. To Cash.
 
-28
-00:01:41,960 --> 00:01:46,480
+25
+00:01:33,750 --> 00:01:38,270
 Ab dekhiye amount kaise daalenge: Jyoti mein toh 2,000 aayega, kyunki unhone galti kari hai.
 
-29
-00:01:46,550 --> 00:01:50,530
+26
+00:01:38,350 --> 00:01:42,330
 But cash ke liye inhone kuch nahi kaha ki cash account mein kuch gadbad hui hai.
 
-30
-00:01:50,710 --> 00:01:58,010
+27
+00:01:42,500 --> 00:01:49,810
 Toh hum yahi maan ke chalenge ki cash mein koi gadbad nahi hui, toh cash mein 2,800 hi likhenge.
 
-31
-00:01:58,050 --> 00:02:03,090
+28
+00:01:49,850 --> 00:01:54,880
 Toh hamaari entry hogi: Jyoti Dr. 2,000 aur To Cash 2,800.
 
-32
-00:02:03,320 --> 00:02:07,190
+29
+00:01:55,120 --> 00:01:58,980
 Ab hum banaayenge rectified entry. Ab dekhiye, isme common kya hai?
 
-33
-00:02:07,280 --> 00:02:14,360
+30
+00:01:59,080 --> 00:02:06,150
 In dono mein common hai To Cash 2,800: correct entry mein bhi hai,
 
-34
-00:02:14,730 --> 00:02:18,420
+31
+00:02:06,520 --> 00:02:10,210
 wrong entry mein bhi hai. Ise hum hata denge ✂️
 
-35
-00:02:18,530 --> 00:02:23,360
+32
+00:02:10,330 --> 00:02:15,150
 Ab dekhiye, rectified entry kaise banegi. Pehle aap dekhenge:
 
-36
-00:02:23,360 --> 00:02:28,490
+33
+00:02:15,150 --> 00:02:20,290
 correct entry mein Preeti debit ho rahi hai 2,800 se. Debit kar dijiye: Preeti A/c Dr.
 
-37
-00:02:29,010 --> 00:02:34,480
+34
+00:02:20,810 --> 00:02:26,270
 2,800. Wrong entry mein hamaare paas Jyoti bachi hui hai, 2,000 ke saath debit ho rahi hai.
 
-38
-00:02:34,740 --> 00:02:40,230
+35
+00:02:26,540 --> 00:02:32,020
 Ise hum reverse karenge, kyunki yeh wrong entry hai: To Jyoti, 2,000 rupees likha jaayega.
 
-39
-00:02:40,340 --> 00:02:45,190
+36
+00:02:32,130 --> 00:02:36,980
 Ab dekhiye, balance equal nahi ho raha: Preeti ke aage 2,800, Jyoti 2,000.
 
-40
-00:02:45,690 --> 00:02:50,070
+37
+00:02:37,480 --> 00:02:41,870
 Toh jo hamaara bacha balance, usko hum likhenge To Suspense Account 800.
 
-41
-00:02:51,360 --> 00:02:57,050
+38
+00:02:43,150 --> 00:02:48,850
 A sale of ₹2,000 made to Mohan was correctly entered in the Sales Book
 
-42
-00:02:57,050 --> 00:03:01,630
+39
+00:02:48,850 --> 00:02:53,420
 but wrongly posted to the debit of Sohan as ₹200.
 
-43
-00:03:02,510 --> 00:03:06,980
+40
+00:02:54,310 --> 00:02:58,770
 Pehle hum correct entry banaate hain: a sale of 2,000 made to Mohan.
 
-44
-00:03:07,210 --> 00:03:11,810
+41
+00:02:59,000 --> 00:03:03,600
 Entry banegi: Mohan Dr. To Sales, 2,000 rupees.
 
-45
-00:03:12,080 --> 00:03:18,630
+42
+00:03:03,870 --> 00:03:10,430
 Wrongly posted to debit of Sohan: sirf Sohan mein gadbad hui hai.
 
-46
-00:03:18,690 --> 00:03:23,270
+43
+00:03:10,490 --> 00:03:15,060
 Toh Sohan ko inhone debit kar diya hai, 200 rupees se. Toh entry hogi:
 
-47
-00:03:23,270 --> 00:03:28,270
+44
+00:03:15,060 --> 00:03:20,060
 Sohan Dr. To Sales. Sales mein koi gadbad nahi boli gayi hai, isliye Sales mein 2,000 aayega,
 
-48
-00:03:28,290 --> 00:03:30,600
+45
+00:03:20,080 --> 00:03:22,390
 Sohan mein 200 rupees aayega.
 
-49
-00:03:30,650 --> 00:03:33,830
+46
+00:03:22,450 --> 00:03:25,620
 Ab isse rectified entry agar hum banaate hain, toh isse pehle dekhiye:
 
-50
-00:03:33,880 --> 00:03:38,710
+47
+00:03:25,680 --> 00:03:30,500
 To Sales A/c 2,000, To Sales A/c 2,000: dono mein common hai, hata dijiye ✂️
 
-51
-00:03:38,810 --> 00:03:43,170
+48
+00:03:30,600 --> 00:03:34,970
 Aur correct entry mein Mohan debit ho raha hai, toh entry banegi Mohan A/c Dr.
 
-52
-00:03:43,710 --> 00:03:48,580
+49
+00:03:35,500 --> 00:03:40,370
 Ab Sohan wrong entry mein debit ho raha hai; humein ise credit karna padega,
 
-53
-00:03:48,580 --> 00:03:53,270
+50
+00:03:40,370 --> 00:03:45,060
 kyunki isko reverse karna hai, yeh wrong hai. Toh hum To Sohan, aur amount iske aage 200.
 
-54
-00:03:54,210 --> 00:03:58,690
+51
+00:03:46,000 --> 00:03:50,490
 Hum dekhein: debit mein Mohan ke saamne 2,000 aur credit mein Sohan ke saamne 200.
 
-55
-00:03:58,690 --> 00:04:04,150
+52
+00:03:50,490 --> 00:03:55,950
 Toh baaki jo credit mein balance ban raha hai, 1,800 ka, use hum likhenge To Suspense Account.
 
-56
-00:04:06,410 --> 00:04:12,930
+53
+00:03:58,210 --> 00:04:04,730
 Discount allowed to Piyush of ₹50 on his payment of ₹4,450
 
-57
-00:04:12,930 --> 00:04:17,720
+54
+00:04:04,730 --> 00:04:09,510
 has not been entered in the discount column of Cash Book.
 
-58
-00:04:17,890 --> 00:04:23,860
+55
+00:04:09,690 --> 00:04:15,650
 The credit to Piyush's account stands at ₹4,500. Yeh hamaara question hai.
 
-59
-00:04:23,970 --> 00:04:32,620
+56
+00:04:15,760 --> 00:04:24,420
 Ab is question mein woh kehte hain ki Piyush ne humein payment kari 4,450 ki, aur 50 rupees ka humne use discount allow kar diya.
 
-60
-00:04:32,660 --> 00:04:38,860
+57
+00:04:24,460 --> 00:04:30,650
 Pehle hum correct entry banaate hain: Cash A/c Dr., Discount Allowed A/c Dr., To Piyush.
 
-61
-00:04:38,990 --> 00:04:45,430
+58
+00:04:30,780 --> 00:04:37,230
 Cash humein mila hai 4,450 ka, likh denge debit mein; Discount Allowed ke aage likh denge 50 rupees,
 
-62
-00:04:45,760 --> 00:04:50,550
+59
+00:04:37,550 --> 00:04:42,340
 aur To Piyush mein total aa jaayega 4,500. Yeh hamaari correct entry ban gayi.
 
-63
-00:04:50,660 --> 00:04:56,410
+60
+00:04:42,460 --> 00:04:48,210
 Ab wrong entry mein kya hai? Inhone bola hai ki humne cash book mein discount dikhaaya hi nahi.
 
-64
-00:04:56,780 --> 00:05:00,590
+61
+00:04:48,570 --> 00:04:52,380
 Toh hamaari wrong entry kya banegi? Cash A/c Dr. To Piyush.
 
-65
-00:05:00,760 --> 00:05:09,010
+62
+00:04:52,550 --> 00:05:00,800
 Aur yeh bhi bola gaya hai ki humne Piyush ko credit kara hai 4,500 se, toh Piyush ke aage 4,500 hi aa jaayega.
 
-66
-00:05:09,030 --> 00:05:15,030
+63
+00:05:00,820 --> 00:05:06,820
 But jo cash hai, uske liye kuch nahi kaha gaya. Iska matlab cash toh 4,450 hi hoga,
 
-67
-00:05:15,050 --> 00:05:21,870
+64
+00:05:06,840 --> 00:05:13,670
 aur humne discount ko debit nahi karna, kyunki discount inhone nahi dikhaaya. Toh hamaari wrong entry bani:
 
-68
-00:05:22,280 --> 00:05:29,700
+65
+00:05:14,070 --> 00:05:21,490
 Cash A/c Dr. 4,450 aur To Piyush 4,500. Dekhiye, yeh match nahi ho raha. Koi baat nahi,
 
-69
-00:05:29,720 --> 00:05:31,870
+66
+00:05:21,510 --> 00:05:23,670
 ab hum banaayenge rectified entry.
 
-70
-00:05:32,670 --> 00:05:41,340
+67
+00:05:24,460 --> 00:05:33,130
 Cash A/c Dr. 4,450 dono entries mein hai, wrong mein bhi: common hai, kaat dijiye ✂️ To Piyush
 
-71
-00:05:41,690 --> 00:05:49,000
+68
+00:05:33,480 --> 00:05:40,790
 4,500, To Piyush 4,500: dono entry se cancel kar dijiye. Same hai dono: amount bhi same, entry bhi same.
 
-72
-00:05:49,190 --> 00:05:56,300
+69
+00:05:40,980 --> 00:05:48,100
 Ab hamaare paas kya bachta hai? Sirf Discount Allowed, woh bhi correct entry mein, debit side. Toh hum iski rectified entry banaayenge:
 
-73
-00:05:56,800 --> 00:06:01,750
+70
+00:05:48,600 --> 00:05:53,540
 Discount Allowed A/c Dr. To Suspense A/c, rupees 50, rupees 50.
 
+71
+00:05:53,920 --> 00:05:58,900
+₹15,000 received from Ayushi were debited to her account.
+
+72
+00:05:59,270 --> 00:06:03,080
+'Her account' likha, means sirf Ayushi ke account mein gadbad hui hai.
+
+73
+00:06:03,150 --> 00:06:08,620
+Correct entry banaate hain: humein 15,000 received hue hain: Cash A/c Dr. To Ayushi,
+
 74
-00:06:02,130 --> 00:06:07,110
-₹15,000 received from IOC were debited to its account.
-
-75
-00:06:07,480 --> 00:06:11,280
-'Its account' likha, means sirf IOC ke account mein gadbad hui hai.
-
-76
-00:06:11,360 --> 00:06:16,820
-Correct entry banaate hain: humein 15,000 received hue hain: Cash A/c Dr. To IOC,
-
-77
-00:06:17,010 --> 00:06:20,710
+00:06:08,810 --> 00:06:12,500
 15,000, 15,000. Ab wrong entry kya hogi?
 
-78
-00:06:20,760 --> 00:06:25,800
-Were debited to its account: humne IOC ke account ko debit kar diya.
+75
+00:06:12,560 --> 00:06:17,600
+Were debited to her account: humne Ayushi ke account ko debit kar diya.
 
-79
-00:06:25,940 --> 00:06:30,750
-Sirf IOC ke account mein gadbad hui hai, toh cash as it is rahega, koi gadbad nahi hui hogi.
+76
+00:06:17,730 --> 00:06:22,540
+Sirf Ayushi ke account mein gadbad hui hai, toh cash as it is rahega, koi gadbad nahi hui hogi.
 
-80
-00:06:31,130 --> 00:06:34,730
+77
+00:06:22,920 --> 00:06:26,520
 Toh entry banegi: Cash A/c Dr.: jo pehle bhi debit tha, woh toh debit hi rahega.
 
-81
-00:06:34,900 --> 00:06:40,280
-Ek gadbad aur hogi: IOC ko humne usko bhi debit kar diya. Toh entry ban gayi: IOC A/c Dr.
+78
+00:06:26,690 --> 00:06:32,080
+Ek gadbad aur hogi: Ayushi ko humne usko bhi debit kar diya. Toh entry ban gayi: Ayushi A/c Dr.
 
-82
-00:06:40,880 --> 00:06:45,940
+79
+00:06:32,670 --> 00:06:37,730
 Ab credit kya hua? Kuch nahi. Entry aadhi-adhoori hai, but humein wrong entry mein yahi dikhaana hai:
 
-83
-00:06:45,960 --> 00:06:52,550
-Cash A/c Dr. 15,000 aur IOC A/c Dr. 15,000: dono 15,000-15,000 debit honge.
+80
+00:06:37,750 --> 00:06:44,350
+Cash A/c Dr. 15,000 aur Ayushi A/c Dr. 15,000: dono 15,000-15,000 debit honge.
 
-84
-00:06:52,570 --> 00:06:59,190
+81
+00:06:44,370 --> 00:06:50,980
 Aur mujhe lagta hai ki yeh gadbad zyaada accountant se us samay hui hogi, jab woh ledger posting kar rahe honge.
 
-85
-00:06:59,280 --> 00:07:06,150
-Unhone cash account ko toh debit kiya; jab IOC ke account mein posting karne lage, toh use bhi debit side daal diya amount ko.
+82
+00:06:51,080 --> 00:06:57,940
+Unhone cash account ko toh debit kiya; jab Ayushi ke account mein posting karne lage, toh use bhi debit side daal diya amount ko.
 
-86
-00:07:06,150 --> 00:07:09,590
+83
+00:06:57,940 --> 00:07:01,380
 Chaliye, koi baat nahi, aap isko rectify karte hain.
 
-87
-00:07:09,590 --> 00:07:18,480
+84
+00:07:01,380 --> 00:07:10,270
 Correct aur wrong, dono entries mein Cash A/c Dr. 15,000 ho raha hai: common hai,
 
+85
+00:07:10,560 --> 00:07:15,880
+hata dijiye ✂️ Ab rectified entry banaane ke liye: correct entry mein Ayushi credit ho rahi hai,
+
+86
+00:07:16,960 --> 00:07:21,630
+toh humein rectified entry mein Ayushi ko toh credit karna hi hai,
+
+87
+00:07:21,630 --> 00:07:25,940
+aur wrong entry mein Ayushi debit ho rahi hai; ise bhi humein theek karna hai, iski side change karni hai.
+
 88
-00:07:18,760 --> 00:07:24,090
-hata dijiye ✂️ Ab rectified entry banaane ke liye: correct entry mein IOC credit ho rahi hai,
+00:07:26,290 --> 00:07:30,210
+Toh Ayushi yahaan phir credit hogi. Do baar Ayushi credit nahi karenge,
 
 89
-00:07:25,170 --> 00:07:29,840
-toh humein rectified entry mein IOC ko toh credit karna hi hai,
+00:07:30,270 --> 00:07:36,170
+lekin hum is amount ko double kar denge, toh credit side Ayushi aa jaayega 30,000.
 
 90
-00:07:29,840 --> 00:07:34,150
-aur wrong entry mein IOC debit ho rahi hai; ise bhi humein theek karna hai, iski side change karni hai.
-
-91
-00:07:34,500 --> 00:07:38,420
-Toh IOC yahaan phir credit hogi. Do baar IOC credit nahi karenge,
-
-92
-00:07:38,480 --> 00:07:44,380
-lekin hum is amount ko double kar denge, toh credit side IOC aa jaayega 30,000.
-
-93
-00:07:44,550 --> 00:07:48,260
+00:07:36,350 --> 00:07:40,060
 Toh debit side kya aayega? Suspense Account. Toh entry ban jaayegi:
 
-94
-00:07:48,260 --> 00:07:52,710
-Suspense A/c Dr. 30,000 To IOC 30,000.
+91
+00:07:40,060 --> 00:07:44,500
+Suspense A/c Dr. 30,000 To Ayushi 30,000.
 
-95
-00:07:52,840 --> 00:07:54,440
+92
+00:07:44,630 --> 00:07:46,230
 Thank you 🙏
 

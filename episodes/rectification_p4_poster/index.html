@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rectification of Errors Part 4 · Knowledge Poster</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script src="data.js"></script>
+</head>
+<body>
+<script type="module">
+// Ma'am ki Copy · Rectification of Errors Part 4 in the "Subject Map & Knowledge Poster" style
+// (doorlessai/explainer-video, styles/domain-knowledge-poster). One illustrated sheet: each example is a
+// pastel region; the camera flies along a red pencil route and settles on a region while Ma'am teaches it.
+// Narration is Ma'am's own recording (voice_final.wav); every timing comes from window.P4 (scenes.json).
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { TAU, lerp, smoothstep, smootherstep, createRng } from "/core/runtime/motion.js";
+
+const P4 = window.P4;
+const FONTS = [
+  ["Kalam", "kalam-latin-400-normal", "400", "U+0000-00FF, U+2000-206F, U+20B9"],
+  ["Kalam", "kalam-latin-700-normal", "700", "U+0000-00FF, U+2000-206F, U+20B9"],
+  ["Kalam", "kalam-devanagari-700-normal", "700", "U+0900-097F, U+200C-200D, U+A8E0-A8FF"],
+  ["Poppins", "poppins-latin-600-normal", "600", "U+0000-00FF, U+2000-206F"],
+  ["Poppins", "poppins-latin-800-normal", "800", "U+0000-00FF, U+2000-206F"],
+  ["Hind", "hind-latin-600-normal", "600", "U+0000-00FF, U+20B9"],
+  ["Hind", "hind-latin-700-normal", "700", "U+0000-00FF, U+20B9"],
+];
+await Promise.all(FONTS.map(async ([fam, file, weight, range]) => {
+  const f = new FontFace(fam, `url(fonts/${file}.woff2)`, { weight, unicodeRange: range });
+  await f.load(); document.fonts.add(f);
+}));
+const avatar = new Image(); avatar.src = "avatar.png"; await avatar.decode();
+
+const scene = (id) => P4.scenes.find((s) => s.id === id);
+const S1 = scene("ex1"), S2 = scene("ex2"), S3 = scene("ex3"), S4 = scene("ex4"), SE = scene("end");
+const DUR = P4.duration;
+
+const stage = new ExplainerStage({
+  id: "rectification-p4-poster", title: "Rectification of Errors · Part 4", duration: DUR, fps: 30,
+  bg: "#ACD488",
+  chapters: [
+    { start: 0, title: "Type 4 errors" }, { start: S1.start, title: "Example 1" }, { start: S2.start, title: "Example 2" },
+    { start: S3.start, title: "Example 3" }, { start: S4.start, title: "Example 4" }, { start: SE.start, title: "Recap" },
+  ],
+  events: [],
+});
+const c = stage.ctx;
+
+// ---------------------------------------------------------------- palette (from the poster style)
+const ink = "#211B23", paper = "#FFF6DD", pencil = "#C42E29", sea = "#2F5FB3", wash = "rgba(49,25,45,.15)";
+const LAND = { A: "#FFD9A0", B: "#FFF0B5", E1: "#FFBDA8", E2: "#A9D9EF", E3: "#DAADE2", E4: "#B8E3C6" };
+const COL = { green: "#2E8B4A", red: "#D23A2C", blue: "#2F5FB3", purple: "#7B4FB8", orange: "#D9731A", ink };
+const col = (k) => COL[k] || k || ink;
+const EMO = '"Noto Color Emoji"';
+const HAND = `Kalam, Hind, ${EMO}, sans-serif`, HEAD = `Poppins, Hind, ${EMO}, sans-serif`;
+const { sin, cos, PI, min, max, abs } = Math;
+const clamp01 = (v) => min(1, max(0, v));
+
+// ---------------------------------------------------------------- world: 3 x 2 regions of 1920 x 1080 on one sheet
+const GAP = 280, TW = 1920, TH = 1080;
+const WW = 3 * TW + 2 * GAP, WH = 2 * TH + GAP;
+const TILES = {
+  A: [0, 0, "TYPES"], B: [1, 0, "THE MAP"], E1: [2, 0, "EX 1"],
+  E2: [2, 1, "EX 2"], E3: [1, 1, "EX 3"], E4: [0, 1, "EX 4"],
+};
+const TX = (k) => TILES[k][0] * (TW + GAP), TY = (k) => TILES[k][1] * (TH + GAP);
+const SCENE_TILE = { intro: "A", ex1: "E1", ex2: "E2", ex3: "E3", ex4: "E4", end: "B" };
+
+// hand-drawn coastline per region (fixed seed, built once)
+function coast(k, seed) {
+  const r = createRng(seed), x0 = TX(k) - 70, y0 = TY(k) - 70, w = TW + 140, h = TH + 140;
+  const pts = [], n = 22;
+  const edge = (ax, ay, bx, by, nx, ny) => {
+    for (let i = 0; i < n; i++) {
+      const u = i / n, j = (r() - 0.5) * 46 + 18 * sin(u * 9 + seed);
+      pts.push([lerp(ax, bx, u) + nx * j, lerp(ay, by, u) + ny * j]);
+    }
+  };
+  edge(x0, y0, x0 + w, y0, 0, -1); edge(x0 + w, y0, x0 + w, y0 + h, 1, 0);
+  edge(x0 + w, y0 + h, x0, y0 + h, 0, 1); edge(x0, y0 + h, x0, y0, -1, 0);
+  const p = new Path2D(); p.moveTo(...pts[0]);
+  for (let i = 1; i <= pts.length; i++) {
+    const a = pts[i % pts.length], b = pts[(i + 1) % pts.length];
+    p.quadraticCurveTo(a[0], a[1], (a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
+  }
+  p.closePath(); return p;
+}
+const COAST = Object.fromEntries(Object.keys(TILES).map((k, i) => [k, coast(k, 11 + i * 7)]));
+
+// paper grain plate (same recipe as the style demo)
+const grain = document.createElement("canvas"); grain.width = grain.height = 384;
+{ const g = grain.getContext("2d"), px = g.createImageData(384, 384), rng = createRng(122);
+  for (let i = 0; i < px.data.length; i += 4) { const v = rng() > .5 ? 255 : 32; px.data.set([v, v, v, Math.floor(rng() * 16)], i); }
+  g.putImageData(px, 0, 0); }
+const stock = c.createPattern(grain, "repeat");
+
+// felt-tip capitals from the style demo (100-unit cap height) + digits used here
+const alphabet = {
+  A:[78,"M1 96L39 1Q57 41 76 99M15 65L61 62"], B:[68,"M5 99L3 5C70 -14 83 33 15 46C88 34 83 101 6 98"],
+  C:[70,"M66 9C9 -29 -33 119 67 91"], D:[68,"M4 96L3 3C86 -9 87 92 4 96"], E:[61,"M59 0L3 5L1 100L60 95M5 52L46 47"],
+  F:[61,"M60 2L2 4L4 99M4 54L45 49"], G:[77,"M69 11C15 -34 -35 115 68 94L73 55L44 58"], H:[62,"M1 0L4 99M60 1L58 100M4 52L58 46"],
+  I:[12,"M5 1Q7 41 4 100"], J:[54,"M49 2L47 66Q41 117 1 85"], K:[66,"M3 2L4 99M61 2L4 56L64 98"], L:[57,"M3 1L4 99L55 96"],
+  M:[92,"M1 94L22 2L48 54L79 1L90 98"], N:[72,"M2 98L4 2L68 99L70 0"], O:[74,"M36 2C-12 2 -7 103 38 99C89 96 81 -4 36 2Z"],
+  P:[66,"M8 100L2 10C55 -21 101 38 12 55"], R:[72,"M4 100L2 6C68 -12 90 35 10 52L70 98"], S:[66,"M60 9C20 -19 -24 32 28 46C96 64 54 113 1 93"],
+  T:[80,"M1 10Q38 1 79 2M41 8L44 100"], U:[72,"M2 2C4 46 -6 101 36 99C74 97 65 45 70 0"], V:[74,"M1 1L37 99L74 0"],
+  W:[98,"M1 3L21 98L50 41L74 97L96 1"], X:[68,"M1 0L66 99M65 0L1 99"], Y:[80,"M2 3L44 49M78 1L19 99"],
+  "1":[30,"M4 22L22 1L24 100"], "2":[64,"M4 24C14 -10 70 -4 58 34Q46 64 2 98L64 95"], "3":[62,"M4 10C40 -12 74 18 26 46C84 44 70 116 2 90"],
+  "4":[72,"M52 100L50 2L3 66L72 63"], " ":[39,""], "·":[30,"M15 50L16 52"],
+};
+const pens = Object.fromEntries(Object.entries(alphabet).map(([k, [w, d]]) => [k, [w, new Path2D(d)]]));
+const tilts = [-.109, -.045, .084, -.068, .081, -.088, .097], rises = [.052, -.024, .014, .024, -.017, .058, .018];
+function letters(text, x, y, w, h, color, lw) {
+  const gap = 24, adv = [...text].reduce((s, k) => s + pens[k][0] + gap, -gap);
+  c.save(); c.translate(x - w / 2, y); c.scale(w / adv, h / 100);
+  c.strokeStyle = color; c.lineWidth = lw; c.lineCap = c.lineJoin = "round";
+  [...text].forEach((k, i) => {
+    const [wd, pen] = pens[k];
+    c.save(); c.translate(wd / 2, 100 * rises[i % 7]); c.rotate(tilts[i % 7] * .8);
+    c.transform(1, 0, -.09, 1, 0, 0); c.translate(-wd / 2, -50); c.stroke(pen); c.restore();
+    c.translate(wd + gap, 0);
+  });
+  c.restore();
+}
+
+// ---------------------------------------------------------------- camera
+const OV = { x: WW / 2 - TW / 2, y: WH / 2 - TH / 2, z: min(TW / (WW + 260), TH / (WH + 240)) };
+const HOLD = 0.95;
+const tileCam = (k) => ({ x: TX(k), y: TY(k), z: HOLD });
+const KEYS = [
+  [0, OV], [2.6, { ...OV, z: OV.z * 1.04 }], [4.3, tileCam("A"), 1],
+  [S1.start - 0.5, tileCam("A")], [S1.start + 1.5, tileCam("E1"), 1],
+  [S2.start - 0.5, tileCam("E1")], [S2.start + 1.3, tileCam("E2"), 1],
+  [S3.start - 0.5, tileCam("E2")], [S3.start + 1.3, tileCam("E3"), 1],
+  [S4.start - 0.5, tileCam("E3")], [S4.start + 1.3, tileCam("E4"), 1],
+  [SE.start - 0.1, tileCam("E4")], [SE.start + 2.4, OV, 0], [SE.start + 4.4, OV], [SE.start + 6.4, tileCam("B"), 1],
+  [DUR + 1, tileCam("B")],
+];
+function camera(t) {
+  let k = KEYS.findIndex((key) => key[0] > t); if (k < 1) k = k === 0 ? 1 : KEYS.length - 1;
+  const [ta, a] = KEYS[k - 1], [tb, b, arcFlag] = KEYS[k];
+  const f = smootherstep(ta, tb, t), arc = arcFlag ? sin(PI * f) : 0;
+  const zMid = lerp(a.z, b.z, 0.5), pull = arcFlag ? max(0, zMid - 0.42) : 0;
+  const breathe = 1 - min(1, abs(a.z - b.z) * 3) * sin(PI * f);
+  return {
+    x: lerp(a.x, b.x, f) + 9 * sin(t * .17) * breathe, y: lerp(a.y, b.y, f) + 5 * sin(t * .13) * breathe,
+    zoom: lerp(a.z, b.z, f) - pull * arc + .007 * sin(t * .23) * breathe, rotate: .012 * arc,
+  };
+}
+
+// ---------------------------------------------------------------- text helpers (registered + faded near edges)
+let EXCL = [];          // screen rects (captions, brand) that world text must not sit under
+let VIS = 1;            // extra alpha for the current item
+function screenBox(x0, y0, x1, y1) {
+  const m = c.getTransform(), pts = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]].map(([x, y]) => [x * m.a + y * m.c + m.e, x * m.b + y * m.d + m.f]);
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  return { x0: min(...xs), y0: min(...ys), x1: max(...xs), y1: max(...ys) };
+}
+function visibleAlpha(b) {
+  const W = stage.W, H = stage.H;
+  let a = smoothstep(0, 18, min(b.x0 - 8, W - 8 - b.x1, b.y0 - 8, H - 8 - b.y1));
+  for (const e of EXCL) if (b.x0 < e.x1 && b.x1 > e.x0 && b.y0 < e.y1 && b.y1 > e.y0) a = 0;
+  return a;
+}
+function parseRich(s) {
+  const out = [];
+  String(s).split(/(\*\*[^*]+\*\*)/).forEach((p) => { if (!p) return; out.push(p.startsWith("**") ? { t: p.slice(2, -2), b: 1 } : { t: p, b: 0 }); });
+  return out;
+}
+function fontOf(o, bold) { return `${bold ? o.bw : o.w} ${o.size}px ${o.fam}`; }
+function segWidth(seg, o) { c.font = fontOf(o, seg.b); return c.measureText(seg.t).width; }
+function richWidth(segs, o) { return segs.reduce((s, g) => s + segWidth(g, o), 0); }
+function wrapRich(segs, o, maxW) {
+  const words = []; segs.forEach((g) => g.t.split(/(\s+)/).forEach((w) => w && words.push({ t: w, b: g.b })));
+  const lines = [[]]; let wNow = 0;
+  for (const w of words) {
+    const ww = segWidth(w, o);
+    if (wNow + ww > maxW && lines.at(-1).length && w.t.trim()) { lines.push([]); wNow = 0; }
+    if (!lines.at(-1).length && !w.t.trim()) continue;
+    lines.at(-1).push(w); wNow += ww;
+  }
+  return lines;
+}
+// draw one rich line; align: left | center | right (x is the anchor), y = text middle
+function richLine(segs, x, y, o) {
+  const total = richWidth(segs, o);
+  let cx = o.align === "center" ? x - total / 2 : o.align === "right" ? x - total : x;
+  const b = screenBox(cx, y - o.size * .62, cx + total, y + o.size * .5);
+  const a = VIS * visibleAlpha(b);
+  if (a <= 0.01) return total;
+  for (const g of segs) {
+    stage.drawText(g.t, cx, y, { size: o.size, weight: g.b ? o.bw : o.w, family: o.fam, color: g.b ? (o.bc || o.color) : o.color,
+      baseline: "middle", alpha: a, role: o.role || "body" });
+    cx += segWidth(g, o);
+  }
+  return total;
+}
+function plain(text, x, y, o) { return richLine([{ t: text, b: 0 }], x, y, o); }
+
+// ---------------------------------------------------------------- drawing primitives (ink + pencil)
+function slipPath(x, y, w, h, seed = 1) {
+  const j = (i) => 3 * sin(seed * 7.3 + i * 2.1);
+  const p = new Path2D();
+  p.moveTo(x + j(1), y + j(2)); p.lineTo(x + w + j(3), y + j(4)); p.lineTo(x + w + j(5), y + h + j(6)); p.lineTo(x + j(7), y + h + j(8)); p.closePath();
+  return p;
+}
+function slip(x, y, w, h, fill, seed = 1, line = 2.4) {
+  c.save(); c.translate(7, 9); c.fillStyle = wash; c.fill(slipPath(x, y, w, h, seed)); c.restore();
+  const p = slipPath(x, y, w, h, seed);
+  c.fillStyle = fill; c.fill(p); c.lineWidth = line; c.strokeStyle = ink; c.stroke(p);
+}
+function pencilLine(x0, y0, x1, y1, prog, color = pencil, w = 5) {
+  if (prog <= 0) return;
+  c.save(); c.strokeStyle = color; c.lineWidth = w; c.lineCap = "round"; c.beginPath();
+  const n = 24; for (let i = 0; i <= n * prog; i++) { const u = i / n; c[i ? "lineTo" : "moveTo"](lerp(x0, x1, u), lerp(y0, y1, u) + 2.2 * sin(u * 17)); }
+  c.stroke(); c.restore();
+}
+function pencilCircle(cx, cy, rx, ry, prog) {
+  if (prog <= 0) return;
+  c.save(); c.strokeStyle = pencil; c.lineWidth = 5.5; c.lineCap = "round"; c.beginPath();
+  const n = 96;
+  for (let i = 0; i <= n * prog; i++) { const u = i / n, a = 3.9 + u * 6.82; c[i ? "lineTo" : "moveTo"](cx + rx * cos(a) + 6 * sin(3 * a), cy + ry * sin(a) - 5 * cos(a) + 6 * u); }
+  c.stroke(); c.restore();
+}
+function highlighter(x, y, w, h, a) {
+  if (a <= 0) return;
+  c.save(); c.globalAlpha *= a * .85; c.fillStyle = "#FFE45C";
+  c.beginPath(); c.moveTo(x - 6, y + 4); c.lineTo(x + w + 8, y); c.lineTo(x + w + 4, y + h - 2); c.lineTo(x - 2, y + h + 2); c.closePath(); c.fill(); c.restore();
+}
+const inHl = (hl, t) => (hl || []).reduce((a, [s, e]) => max(a, smoothstep(s, s + .25, t) * (1 - smoothstep(e, e + .3, t))), 0);
+const appear = (t, t0, d = .3) => smoothstep(t0, t0 + d, t);
+
+// ---------------------------------------------------------------- items (scenes.json types) in poster style
+function drawQuestion(it, t) {
+  const a = appear(t, it.t); if (a <= 0) return;
+  const o = { size: 42, fam: HEAD, w: 600, bw: 800, color: ink, bc: sea, align: "left", role: "question" };
+  const lines = wrapRich(parseRich(it.text), o, it.w - 190);
+  const h = 40 + lines.length * 56 + (it.galti ? 54 : 0);
+  c.save(); c.globalAlpha *= a;
+  const glow = inHl(it.hl, t);
+  if (glow > 0) { c.save(); c.globalAlpha *= glow; c.lineWidth = 14; c.strokeStyle = "#FFD357"; c.stroke(slipPath(it.x - 6, it.y - 6, it.w + 12, h + 12, 3)); c.restore(); }
+  slip(it.x, it.y, it.w, h, paper, it.num);
+  // example number in a felt-tip circle
+  c.save(); c.lineWidth = 4; c.strokeStyle = ink; c.fillStyle = "#FFD357";
+  c.beginPath(); c.ellipse(it.x + 78, it.y + h / 2, 52, 50, -.1, 0, TAU); c.fill(); c.stroke(); c.restore();
+  VIS = 1; plain("EX.", it.x + 78, it.y + h / 2 - 22, { size: 22, fam: HEAD, w: 800, bw: 800, color: ink, align: "center", role: "badge" });
+  plain(String(it.num), it.x + 78, it.y + h / 2 + 12, { size: 50, fam: HEAD, w: 800, bw: 800, color: ink, align: "center", role: "badge" });
+  lines.forEach((ln, i) => richLine(ln, it.x + 150, it.y + 46 + i * 56, o));
+  if (it.galti && t >= it.gt) {
+    const g = appear(t, it.gt, .35);
+    c.save(); c.globalAlpha *= g;
+    const gy = it.y + 46 + lines.length * 56 + 2;
+    const gw = plain(it.galti, it.x + 150, gy, { size: 32, fam: HAND, w: 700, bw: 700, color: pencil, align: "left", role: "galti" });
+    pencilLine(it.x + 148, gy + 22, it.x + 150 + gw * g, gy + 20, 1, pencil, 3.5);
+    c.restore();
+  }
+  c.restore();
+}
+function drawJbox(it, t, isAnswer) {
+  const a = appear(t, it.t); if (a <= 0) return;
+  const fs = it.fs || 50, rh = fs * 1.36, titleH = 66;
+  const rows = it.rows || [];
+  const h = titleH + rows.length * rh + 22;
+  const crR = it.x + it.w - 26, drR = crR - (it.amtw || 180);
+  c.save(); c.globalAlpha *= a;
+  slip(it.x, it.y, it.w, h, isAnswer ? "#FFF1B0" : paper, rows.length + it.x);
+  // ruled ledger lines + a coloured tab
+  c.save(); c.strokeStyle = "rgba(47,95,179,.22)"; c.lineWidth = 1.5;
+  for (let i = 0; i <= rows.length; i++) { const yy = it.y + titleH + i * rh; c.beginPath(); c.moveTo(it.x + 14, yy); c.lineTo(it.x + it.w - 14, yy); c.stroke(); }
+  c.strokeStyle = "rgba(196,46,41,.28)"; c.beginPath(); c.moveTo(drR - (it.amtw || 180) + 20, it.y + 8); c.lineTo(drR - (it.amtw || 180) + 20, it.y + h - 8); c.stroke();
+  c.restore();
+  c.fillStyle = col(it.color); c.fillRect(it.x + 2, it.y + 2, it.w - 4, 9);
+  VIS = 1;
+  plain(it.title.replace(/\s+/g, " "), it.x + 22, it.y + 40, { size: 34, fam: HEAD, w: 800, bw: 800, color: col(it.color), align: "left", role: "box-title" });
+  plain("Dr. (₹)", drR, it.y + 42, { size: 22, fam: HEAD, w: 600, bw: 600, color: "#6A5F55", align: "right", role: "col" });
+  plain("Cr. (₹)", crR, it.y + 42, { size: 22, fam: HEAD, w: 600, bw: 600, color: "#6A5F55", align: "right", role: "col" });
+  rows.forEach((r, i) => {
+    if (t < r.t) return;
+    const ry = it.y + titleH + i * rh, mid = ry + rh / 2 + 3;
+    highlighter(it.x + 14, ry + 6, it.w - 28, rh - 10, inHl(r.hl, t));
+    const w = clamp01((t - r.t) / .45), struck = r.strike != null && t >= r.strike;
+    c.save();
+    c.beginPath(); c.rect(it.x, ry - 10, 30 + (it.w) * w, rh + 20); c.clip();
+    c.globalAlpha *= struck ? .42 : 1;
+    const o = { size: fs, fam: HAND, w: 700, bw: 700, color: ink, align: "left", role: "entry" };
+    plain(r.text, it.x + 26 + (r.indent ? fs * 1.1 : 0), mid, o);
+    if (r.dr) plain(r.dr, drR, mid, { ...o, align: "right", color: sea, role: "amount" });
+    if (r.cr) plain(r.cr, crR, mid, { ...o, align: "right", color: sea, role: "amount" });
+    c.restore();
+    if (struck) pencilLine(it.x + 20, mid, it.x + it.w - 20, mid - 3, clamp01((t - r.strike) / .4), pencil, 4.5);
+    if (isAnswer && /Suspense/.test(r.text)) {
+      const amt = r.dr ? drR : crR;
+      pencilCircle(amt - 60, mid, 110, rh * .62, clamp01((t - r.t - .25) / .8));
+    }
+  });
+  c.restore();
+}
+function drawText(it, t) {
+  const a = appear(t, it.t) * (it.out != null ? 1 - smoothstep(it.out - .25, it.out, t) : 1); if (a <= 0) return;
+  c.save(); c.globalAlpha *= a; VIS = 1;
+  const head = it.font === "head";
+  const o = { size: it.size || 44, fam: head ? HEAD : HAND, w: head ? 800 : 700, bw: 800, color: col(it.color || "ink"),
+    bc: head ? sea : pencil, align: "center", role: head ? "heading" : "note" };
+  const segs = parseRich(it.text), w = richWidth(segs, o);
+  if (!head && it.y > 450) {       // lane notes sit on a torn paper strip
+    const sx = it.x - w / 2 - 30, sy = it.y - o.size * .72;
+    slip(sx, sy, w + 60, o.size * 1.45, "#FFFDF4", it.t, 2);
+  }
+  richLine(segs, it.x, it.y, o);
+  c.restore();
+}
+function drawStamp(it, t) {
+  const a = appear(t, it.t, .2) * (it.out != null ? 1 - smoothstep(it.out - .25, it.out, t) : 1); if (a <= 0) return;
+  const s = 1 + (it.slam ?? .2) * (1 - smoothstep(it.t, it.t + .28, t));
+  const o = { size: 38, fam: HAND, w: 700, bw: 700, color: col(it.color), align: "center", role: "stamp" };
+  const w = richWidth(parseRich(it.text), o);
+  c.save(); c.globalAlpha *= a; c.translate(it.x, it.y); c.rotate((it.rot || -1.5) * PI / 180); c.scale(s, s);
+  slip(-w / 2 - 28, -34, w + 56, 66, "#FFFDF4", it.t, 0);
+  c.lineWidth = 4; c.strokeStyle = col(it.color); c.stroke(slipPath(-w / 2 - 28, -34, w + 56, 66, it.t + 1));
+  VIS = 1; richLine(parseRich(it.text), 0, 0, o);
+  c.restore();
+}
+function drawCard(it, t) {
+  const a = appear(t, it.t, .35) * (it.out != null ? 1 - smoothstep(it.out - .3, it.out, t) : 1); if (a <= 0) return;
+  c.save(); c.globalAlpha *= a;
+  c.translate(it.x + it.w / 2, it.y + it.h / 2); c.rotate((it.tilt || 0) * PI / 180); c.translate(-it.x - it.w / 2, -it.y - it.h / 2);
+  const glow = inHl(it.hl, t);
+  if (glow > 0) { c.save(); c.globalAlpha *= glow; c.lineWidth = 16; c.strokeStyle = "#FFD357"; c.stroke(slipPath(it.x - 8, it.y - 8, it.w + 16, it.h + 16, 5)); c.restore(); }
+  slip(it.x, it.y, it.w, it.h, paper, it.w + it.h);
+  c.fillStyle = col(it.color); c.fillRect(it.x + 2, it.y + 2, it.w - 4, 12);
+  VIS = 1;
+  const big = it.w > 900;
+  plain(it.title, it.x + 34, it.y + (big ? 74 : 70), { size: big ? 60 : 50, fam: HEAD, w: 800, bw: 800, color: col(it.color), align: "left", role: "card-title" });
+  if (it.sub) plain(it.sub, it.x + 36, it.y + (big ? 128 : 122), { size: big ? 32 : 30, fam: HAND, w: 400, bw: 700, color: "#5B5048", align: "left", role: "card-sub" });
+  (it.lines || []).forEach((ln, i) => {
+    const la = appear(t, ln.t, .3); if (la <= 0) return;
+    c.save(); c.globalAlpha *= la;
+    const y = it.y + (big ? 200 : 190) + i * (big ? 78 : 60);
+    const o = { size: big ? 50 : 44, fam: HAND, w: 700, bw: 700, color: ink, bc: sea, align: "left", role: "card-line" };
+    plain("✓", it.x + 36, y, { ...o, color: col(it.color) });
+    richLine(parseRich(ln.text), it.x + 84, y, o);
+    c.restore();
+  });
+  c.restore();
+}
+function drawItems(sc, t) {
+  c.save(); c.translate(TX(SCENE_TILE[sc.id]), TY(SCENE_TILE[sc.id]));
+  for (const it of sc.items) {
+    if (it.type === "question") drawQuestion(it, t);
+    else if (it.type === "jbox") drawJbox(it, t, /Rectified/.test(it.title));
+    else if (it.type === "text") drawText(it, t);
+    else if (it.type === "stamp") drawStamp(it, t);
+    else if (it.type === "card") drawCard(it, t);
+  }
+  c.restore();
+}
+
+// ---------------------------------------------------------------- the sheet: regions, route, marginalia
+const ROUTE = [  // red pencil route, drawn as the camera travels (in the gutters, between regions)
+  { k: "B", from: [TX("A") + TW + 30, TY("A") + 540], to: [TX("E1") - 30, TY("E1") + 540], via: [TX("B") + 960, TY("B") - 150], t0: S1.start - .5, t1: S1.start + 1.5 },
+  { k: "E2", from: [TX("E1") + 960, TY("E1") + TH + 30], to: [TX("E2") + 960, TY("E2") - 30], via: [TX("E1") + 760, TY("E1") + TH + 140], t0: S2.start - .5, t1: S2.start + 1.3 },
+  { k: "E3", from: [TX("E2") - 30, TY("E2") + 540], to: [TX("E3") + TW + 30, TY("E3") + 540], via: [TX("E2") - 140, TY("E2") + 380], t0: S3.start - .5, t1: S3.start + 1.3 },
+  { k: "E4", from: [TX("E3") - 30, TY("E3") + 540], to: [TX("E4") + TW + 30, TY("E4") + 540], via: [TX("E3") - 140, TY("E3") + 700], t0: S4.start - .5, t1: S4.start + 1.3 },
+];
+function route(t) {
+  for (const r of ROUTE) {
+    const p = smoothstep(r.t0, r.t1, t); if (p <= 0) continue;
+    c.save(); c.strokeStyle = pencil; c.lineWidth = 9; c.setLineDash([4, 22]); c.lineCap = "round"; c.beginPath();
+    const n = 60;
+    for (let i = 0; i <= n * p; i++) {
+      const u = i / n, x = (1 - u) ** 2 * r.from[0] + 2 * (1 - u) * u * r.via[0] + u * u * r.to[0];
+      const y = (1 - u) ** 2 * r.from[1] + 2 * (1 - u) * u * r.via[1] + u * u * r.to[1];
+      c[i ? "lineTo" : "moveTo"](x, y);
+    }
+    c.stroke(); c.restore();
+  }
+}
+const REGION_NAME = {  // felt-tip names, written in the gutter above/below each region
+  A: ["TYPES 1 2 3 4", 0, -150], B: ["RECTIFICATION", 0, -150], E1: ["EX 1 PREETI", 0, -150],
+  E2: ["EX 2 MOHAN", 0, TH + 150], E3: ["EX 3 PIYUSH", 0, TH + 150], E4: ["EX 4 AYUSHI", 0, TH + 150],
+};
+function regionNames() {
+  for (const [k, [txt, dx, dy]] of Object.entries(REGION_NAME)) {
+    const w = txt.length * 62;
+    letters(txt, TX(k) + 960 + dx, TY(k) + dy, w, 110, ink, 13);
+  }
+}
+function coin(x, y, s) {
+  c.save(); c.translate(x, y); c.scale(s, s); c.lineWidth = 4; c.strokeStyle = ink;
+  c.fillStyle = "#FFD357"; c.beginPath(); c.ellipse(0, 0, 40, 40, 0, 0, TAU); c.fill(); c.stroke();
+  c.beginPath(); c.ellipse(0, 0, 30, 30, 0, 0, TAU); c.stroke();
+  c.font = `800 40px ${HEAD}`; c.fillStyle = ink; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("₹", 0, 3);
+  c.restore();
+}
+function ledgerBook(x, y, s, rot) {
+  c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); c.lineWidth = 4; c.strokeStyle = ink;
+  c.fillStyle = "#D23A2C"; c.fillRect(-60, -42, 120, 84); c.strokeRect(-60, -42, 120, 84);
+  c.fillStyle = paper; c.fillRect(-48, -30, 96, 60); c.strokeRect(-48, -30, 96, 60);
+  for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(-38, -18 + i * 13); c.lineTo(38, -18 + i * 13); c.stroke(); }
+  c.restore();
+}
+function scales(x, y, s) {
+  c.save(); c.translate(x, y); c.scale(s, s); c.lineWidth = 4.5; c.strokeStyle = ink; c.lineCap = "round";
+  c.beginPath(); c.moveTo(0, -60); c.lineTo(0, 50); c.moveTo(-40, 50); c.lineTo(40, 50); c.moveTo(-70, -45); c.lineTo(70, -45); c.stroke();
+  for (const sx of [-70, 70]) { c.beginPath(); c.moveTo(sx, -45); c.lineTo(sx - 26, 5); c.lineTo(sx + 26, 5); c.closePath(); c.stroke();
+    c.fillStyle = "#A9D9EF"; c.beginPath(); c.ellipse(sx, 8, 32, 10, 0, 0, TAU); c.fill(); c.stroke(); }
+  c.restore();
+}
+function marginalia() {   // small sketches in the gutters (decorative, no text)
+  coin(TX("A") + 300, TY("A") + TH + 140, 1.1); ledgerBook(TX("B") + 1500, TY("B") + TH + 140, 1.1, -.12);
+  scales(TX("E1") + 1600, TY("E1") + TH + 140, 1.0); coin(TX("E3") + 1650, TY("E3") - 140, 0.9);
+  ledgerBook(TX("A") + 1650, TY("A") - 150, 1.0, .1); coin(TX("E2") + 1700, TY("E2") + TH + 150, 1.0);
+  scales(TX("E4") + 300, TY("E4") + TH + 150, .9);
+}
+const SKETCH = {   // per-region doodles in the free side margins (x < 230 or x > 1690, y 600-900)
+  A: [["coin", 120, 700, 1], ["book", 1800, 760, .1], ["scales", 130, 860, .8]],
+  E1: [["coin", 115, 720, .9], ["coin", 160, 800, .7], ["scales", 1805, 760, .9]],
+  E2: [["book", 120, 740, -.12], ["coin", 1800, 720, .9]],
+  E3: [["coin", 1800, 780, 1], ["book", 120, 780, .08]],
+  E4: [["scales", 120, 760, .9], ["coin", 1800, 740, .9], ["coin", 1840, 820, .6]],
+  B: [["book", 1780, 900, -.1], ["coin", 1580, 960, .8]],
+};
+function sketches(k) {
+  c.save(); c.translate(TX(k), TY(k)); c.globalAlpha *= .9;
+  for (const [kind, x, y, v] of SKETCH[k] || []) {
+    if (kind === "coin") coin(x, y, v); else if (kind === "book") ledgerBook(x, y, 1, v); else scales(x, y, v);
+  }
+  c.restore();
+}
+function cartouche(t) {   // region B before the recap: the poster's title plate
+  const a = smoothstep(2.4, 3.0, t) * (1 - smoothstep(SE.start + .2, SE.start + 1.4, t)); if (a <= 0) return;
+  c.save(); c.globalAlpha *= a; c.translate(TX("B"), TY("B"));
+  slip(260, 200, 1400, 640, paper, 9, 3);
+  letters("RECTIFICATION", 960, 380, 1180, 150, ink, 16);
+  letters("OF ERRORS", 960, 570, 760, 120, pencil, 15);
+  letters("PART 4", 960, 730, 520, 110, sea, 15);
+  c.restore();
+}
+function land(k) {
+  c.save(); c.translate(10, 14); c.fillStyle = wash; c.fill(COAST[k]); c.restore();
+  c.fillStyle = LAND[k]; c.fill(COAST[k]); c.lineWidth = 6; c.strokeStyle = ink; c.stroke(COAST[k]);
+}
+function tileVisible(k, cam) {
+  const halfW = stage.W / 2 / cam.zoom + 200, halfH = stage.H / 2 / cam.zoom + 200;
+  const cx = cam.x + stage.W / 2, cy = cam.y + stage.H / 2;
+  return TX(k) < cx + halfW && TX(k) + TW > cx - halfW && TY(k) < cy + halfH && TY(k) + TH > cy - halfH;
+}
+
+// ---------------------------------------------------------------- screen-space layers
+function activeCaption(t) { return P4.captions.find((q) => t >= q.s && t < q.e); }
+function captionLayer(t) {
+  const q = activeCaption(t); if (!q) return null;
+  const o = { size: 44, fam: HEAD, w: 600, bw: 800, color: ink, bc: pencil, align: "center", role: "caption" };
+  let segs = parseRich(q.text), w = richWidth(segs, o);
+  if (w > 1640) { o.size = 44 * 1640 / w; w = 1640; }
+  const y = 1010, x0 = 960 - w / 2 - 34, h = o.size * 1.5;
+  const a = smoothstep(q.s, q.s + .12, t);
+  c.save(); c.globalAlpha *= a;
+  slip(x0, y - h / 2 - 4, w + 68, h + 8, "#FFFDF4", q.s * 3, 2.6);
+  VIS = 1; const saveEx = EXCL; EXCL = []; richLine(segs, 960, y + 2, o); EXCL = saveEx;
+  c.restore();
+  return { x0: x0 - 6, y0: y - h / 2 - 10, x1: x0 + w + 74, y1: y + h / 2 + 10 };
+}
+function brandLayer() {
+  c.save();
+  c.beginPath(); c.arc(1868, 38, 24, 0, TAU); c.closePath(); c.save(); c.clip(); c.drawImage(avatar, 1844, 14, 48, 48); c.restore();
+  c.lineWidth = 3; c.strokeStyle = ink; c.stroke();
+  VIS = 1; const saveEx = EXCL; EXCL = [];
+  plain("Ma'am ki Copy ✏️", 1832, 40, { size: 28, fam: HAND, w: 700, bw: 700, color: "#7A2E1E", align: "right", role: "brand" });
+  EXCL = saveEx; c.restore();
+}
+function cover(t) {
+  const a = 1 - smoothstep(2.2, 3.0, t); if (a <= 0) return;
+  c.save(); c.fillStyle = `rgba(10,7,14,${a * .68})`; c.fillRect(0, 0, stage.W, stage.H);
+  c.globalAlpha = a; const g = .95 + .05 * smoothstep(0, 2.5, t);
+  letters("RECTIFICATION", 960, 380, 1500 * g, 190 * g, "#FFFFFF", 20);
+  letters("PART 4", 960, 650, 720 * g, 190 * g, "#FFD357", 20);
+  VIS = 1; plain("Type 4 Errors • Class 11 Accountancy", 960, 860, { size: 46, fam: HEAD, w: 800, bw: 800, color: "#FFFFFF", align: "center", role: "title" });
+  c.restore();
+}
+
+// ---------------------------------------------------------------- frame
+stage.start((t, st) => {
+  c.lineJoin = "round"; c.lineCap = "round";
+  // reserve the caption + brand areas first so world text never hides under them
+  const q = activeCaption(t);
+  EXCL = [{ x0: 1560, y0: 0, x1: 1920, y1: 66 }];
+  if (q) EXCL.push({ x0: 120, y0: 960, x1: 1800, y1: 1066 });
+  if (t < 3.0) EXCL.push({ x0: 0, y0: 0, x1: 1920, y1: 1080 });   // cover: the map sits behind the title
+  const cam = camera(t);
+  c.fillStyle = "#ACD488"; c.fillRect(0, 0, st.W, st.H);
+  st.useCamera(cam, () => {
+    c.fillStyle = "#ACD488"; c.fillRect(-4000, -4000, WW + 8000, WH + 8000);
+    marginalia(); route(t); regionNames();
+    for (const k of Object.keys(TILES)) if (tileVisible(k, cam)) { land(k); sketches(k); }
+    if (tileVisible("B", cam)) cartouche(t);
+    for (const sc of P4.scenes) if (tileVisible(SCENE_TILE[sc.id], cam) && t >= sc.start - 2) drawItems(sc, t);
+  });
+  c.save(); c.globalAlpha = .55; c.fillStyle = stock; c.fillRect(0, 0, st.W, st.H); c.restore();
+  cover(t);
+  brandLayer();
+  captionLayer(t);
+});
+</script>
+</body>
+</html>

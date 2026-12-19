@@ -2,7 +2,7 @@
 VIDEO: Rectification of Errors Part 4
 TRACKER_ID: R4
 FILES: rectification_p4_FINAL.mp4 | thumbnail.jpg | captions.srt
-LENGTH: 8:10
+LENGTH: 8:02
 TYPE: long
 
 === TITLE ===
@@ -20,12 +20,12 @@ Class 11 Accountancy (CBSE / State Boards): Correct entry aur Wrong entry banao,
 
 ⏱️ Chapters
 00:00 Type 4 errors: Trial Balance bhi match nahi karta
-00:43 Type 4 ka 4-step tareeka (copy-pen nikaalo ✍️)
-00:57 Example 1: Preeti ko ₹2,800 paid, Jyoti debited ₹2,000
-02:51 Example 2: Mohan ki sale Sohan mein ₹200 post hui
-04:05 Example 3: Discount ₹50 Cash Book mein likha hi nahi
-06:02 Example 4: IOC se ₹15,000 mile, IOC debit ho gaya
-07:54 Recap: 4 steps yaad rakho
+00:34 Type 4 ka 4-step tareeka (copy-pen nikaalo ✍️)
+00:48 Example 1: Preeti ko ₹2,800 paid, Jyoti debited ₹2,000
+02:42 Example 2: Mohan ki sale Sohan mein ₹200 post hui
+03:57 Example 3: Discount ₹50 Cash Book mein likha hi nahi
+05:53 Example 4: Ayushi se ₹15,000 mile, Ayushi debit ho gayi
+07:46 Recap: 4 steps yaad rakho
 
 📝 Yaad rakho (Type 4)
 1. Correct ✅ entry aur Wrong ❌ entry dono banao
@@ -66,12 +66,12 @@ Automatic chapters: leave ON
 captions.srt | With timing | Hindi
 
 === END_SCREEN ===
-Starts 7:54, runs to the end (8:10). Right half only (the left half has the recap card).
+Starts 7:46, runs to the end (8:02). Right half only (the left half has the recap card).
 1. Playlist element: "Class 11 Accountancy: Rectification of Errors", upper right
 2. Subscribe element: right half, below the playlist tile
 
 === CARDS ===
-0:20 | Playlist: Class 11 Accountancy: Rectification of Errors | Teaser: Type 1, 2, 3 yahan
+0:15 | Playlist: Class 11 Accountancy: Rectification of Errors | Teaser: Type 1, 2, 3 yahan
 
 === SCHEDULE ===
 Sunday 20 Dec 2026, 6:00 PM IST (only once the Tracker says Maam approved = YES). If she approves after 5 PM on the 20th, schedule for 6:00 PM IST the next day.

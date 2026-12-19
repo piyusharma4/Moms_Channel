@@ -3,74 +3,12 @@
  "topic": "Class 11 • Accountancy • Rectification of Errors • Part 4",
  "captionWords": 8,
  "css": "#stage { --capfs: 46px; }",
- "duration": 490.48,
+ "duration": 482.27,
  "scenes": [
   {
-   "id": "teaser",
-   "start": -0.5,
-   "end": 8.25,
-   "items": [
-    {
-     "type": "question",
-     "num": 4,
-     "text": "**₹15,000** received from **IOC** were debited to its account.",
-     "galti": "₹15,000 ki galti ➜ entry ₹30,000 ki? 🤔",
-     "x": 90,
-     "y": 84,
-     "w": 1740,
-     "t": 0.01,
-     "gt": 2.22,
-     "hl": []
-    },
-    {
-     "type": "text",
-     "text": "Galti **₹15,000** ki ➜ entry **₹30,000** ki? 🤔",
-     "font": "head",
-     "x": 960,
-     "y": 380,
-     "size": 72,
-     "t": -0.4,
-     "write": false
-    },
-    {
-     "type": "jbox",
-     "title": "🛠️ Rectified entry  (answer)",
-     "color": "blue",
-     "x": 240,
-     "y": 604,
-     "w": 1440,
-     "fs": 54,
-     "amtw": 200,
-     "t": 3.28,
-     "rows": [
-      {
-       "text": "Suspense A/c ...Dr.",
-       "dr": "30,000",
-       "cr": "",
-       "indent": 0,
-       "t": 6.55
-      },
-      {
-       "text": "To IOC A/c",
-       "dr": "",
-       "cr": "30,000",
-       "indent": 1,
-       "t": 6.74,
-       "hl": [
-        [
-         5.78,
-         8.09
-        ]
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "intro",
-   "start": 8.3,
-   "end": 57.09,
+   "start": -0.5,
+   "end": 48.88,
    "items": [
     {
      "type": "text",
@@ -79,7 +17,7 @@
      "x": 960,
      "y": 170,
      "size": 80,
-     "t": 8.3
+     "t": 0.0
     },
     {
      "type": "card",
@@ -91,13 +29,13 @@
      "y": 250,
      "w": 420,
      "h": 300,
-     "out": 42.71,
-     "t": 12.61,
+     "out": 34.5,
+     "t": 4.4,
      "tilt": -0.8,
      "lines": [
       {
        "text": "Part 1 ✅",
-       "t": 12.9
+       "t": 4.69
       }
      ]
     },
@@ -111,13 +49,13 @@
      "y": 250,
      "w": 420,
      "h": 300,
-     "out": 42.71,
-     "t": 23.48,
+     "out": 34.5,
+     "t": 15.27,
      "tilt": 0.6,
      "lines": [
       {
        "text": "Part 2 ✅",
-       "t": 23.76
+       "t": 15.56
       }
      ]
     },
@@ -131,13 +69,13 @@
      "y": 250,
      "w": 420,
      "h": 300,
-     "out": 42.71,
-     "t": 30.11,
+     "out": 34.5,
+     "t": 21.9,
      "tilt": -0.6,
      "lines": [
       {
        "text": "Part 3 ✅",
-       "t": 30.4
+       "t": 22.19
       }
      ]
     },
@@ -151,19 +89,19 @@
      "y": 250,
      "w": 420,
      "h": 300,
-     "out": 42.71,
-     "t": 35.01,
+     "out": 34.5,
+     "t": 26.81,
      "tilt": 0.8,
      "hl": [
       [
-       35.01,
-       57.09
+       26.81,
+       48.88
       ]
      ],
      "lines": [
       {
        "text": "**Aaj** 👈",
-       "t": 35.3
+       "t": 27.1
       }
      ]
     },
@@ -177,23 +115,23 @@
      "y": 260,
      "w": 1400,
      "h": 600,
-     "t": 43.0,
+     "t": 34.79,
      "lines": [
       {
        "text": "1. **Correct** ✅ + **Wrong** ❌ entry banao",
-       "t": 43.76
+       "t": 35.56
       },
       {
        "text": "2. **Common** hatao ✂️",
-       "t": 45.3
+       "t": 37.1
       },
       {
        "text": "3. Correct ➜ side **wahi** • Wrong ➜ **ulti** 🔁",
-       "t": 46.84
+       "t": 38.63
       },
       {
        "text": "4. Bacha **farak** ➜ **Suspense A/c** ⚖️",
-       "t": 48.19
+       "t": 39.98
       }
      ]
     }
@@ -201,8 +139,8 @@
   },
   {
    "id": "ex1",
-   "start": 57.09,
-   "end": 171.0,
+   "start": 48.88,
+   "end": 162.79,
    "items": [
     {
      "type": "question",
@@ -212,16 +150,16 @@
      "x": 90,
      "y": 84,
      "w": 1740,
-     "t": 57.28,
-     "gt": 89.38,
+     "t": 49.07,
+     "gt": 81.17,
      "hl": [
       [
-       58.9,
-       65.34
+       50.69,
+       57.13
       ],
       [
-       79.67,
-       84.19
+       71.46,
+       75.98
       ]
      ]
     },
@@ -234,18 +172,18 @@
      "w": 924,
      "fs": 50,
      "amtw": 175,
-     "t": 70.05,
+     "t": 61.85,
      "rows": [
       {
        "text": "Preeti's A/c ...Dr.",
        "dr": "2,800",
        "cr": "",
        "indent": 0,
-       "t": 74.09,
+       "t": 65.88,
        "hl": [
         [
-         143.32,
-         148.51
+         135.12,
+         140.31
         ]
        ]
       },
@@ -254,14 +192,14 @@
        "dr": "",
        "cr": "2,800",
        "indent": 1,
-       "t": 76.01,
+       "t": 67.81,
        "hl": [
         [
-         127.26,
-         134.38
+         119.06,
+         126.17
         ]
        ],
-       "strike": 136.69
+       "strike": 128.48
       }
      ]
     },
@@ -274,18 +212,18 @@
      "w": 924,
      "fs": 50,
      "amtw": 175,
-     "t": 96.88,
+     "t": 88.67,
      "rows": [
       {
        "text": "Jyoti's A/c ...Dr.",
        "dr": "2,000",
        "cr": "",
        "indent": 0,
-       "t": 98.9,
+       "t": 90.69,
        "hl": [
         [
-         150.05,
-         157.17
+         141.85,
+         148.96
         ]
        ]
       },
@@ -294,14 +232,14 @@
        "dr": "",
        "cr": "2,800",
        "indent": 1,
-       "t": 101.3,
+       "t": 93.1,
        "hl": [
         [
-         134.67,
-         136.69
+         126.46,
+         128.48
         ]
        ],
-       "strike": 136.69
+       "strike": 128.48
       }
      ]
     },
@@ -311,8 +249,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 101.98,
-     "out": 110.53
+     "t": 93.77,
+     "out": 102.33
     },
     {
      "type": "text",
@@ -320,8 +258,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 110.73,
-     "out": 123.13
+     "t": 102.52,
+     "out": 114.92
     },
     {
      "type": "stamp",
@@ -332,8 +270,8 @@
      "color": "purple",
      "rot": -1.5,
      "slam": 0.15,
-     "t": 125.44,
-     "out": 138.42
+     "t": 117.23,
+     "out": 130.21
     },
     {
      "type": "text",
@@ -341,8 +279,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 143.32,
-     "out": 148.51
+     "t": 135.12,
+     "out": 140.31
     },
     {
      "type": "text",
@@ -350,8 +288,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 150.05,
-     "out": 160.24
+     "t": 141.85,
+     "out": 152.04
     },
     {
      "type": "text",
@@ -359,8 +297,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 160.34,
-     "out": 170.15
+     "t": 152.13,
+     "out": 161.94
     },
     {
      "type": "jbox",
@@ -371,32 +309,32 @@
      "w": 1440,
      "fs": 54,
      "amtw": 200,
-     "t": 138.51,
+     "t": 130.31,
      "rows": [
       {
        "text": "Preeti's A/c ...Dr.",
        "dr": "2,800",
        "cr": "",
        "indent": 0,
-       "t": 147.17
+       "t": 138.96
       },
       {
        "text": "To Jyoti's A/c",
        "dr": "",
        "cr": "2,000",
        "indent": 1,
-       "t": 157.26
+       "t": 149.06
       },
       {
        "text": "To Suspense A/c",
        "dr": "",
        "cr": "800",
        "indent": 1,
-       "t": 165.73,
+       "t": 157.52,
        "hl": [
         [
-         165.73,
-         170.15
+         157.52,
+         161.94
         ]
        ]
       }
@@ -406,8 +344,8 @@
   },
   {
    "id": "ex2",
-   "start": 171.0,
-   "end": 245.81,
+   "start": 162.79,
+   "end": 237.6,
    "items": [
     {
      "type": "question",
@@ -417,12 +355,12 @@
      "x": 90,
      "y": 84,
      "w": 1740,
-     "t": 171.3,
-     "gt": 197.15,
+     "t": 163.1,
+     "gt": 188.95,
      "hl": [
       [
-       171.4,
-       181.59
+       163.19,
+       173.38
       ]
      ]
     },
@@ -435,18 +373,18 @@
      "w": 924,
      "fs": 50,
      "amtw": 175,
-     "t": 182.55,
+     "t": 174.35,
      "rows": [
       {
        "text": "Mohan's A/c ...Dr.",
        "dr": "2,000",
        "cr": "",
        "indent": 0,
-       "t": 189.65,
+       "t": 181.45,
        "hl": [
         [
-         218.79,
-         223.21
+         210.58,
+         215.0
         ]
        ]
       },
@@ -455,14 +393,14 @@
        "dr": "",
        "cr": "2,000",
        "indent": 1,
-       "t": 190.71,
+       "t": 182.5,
        "hl": [
         [
-         213.88,
-         215.04
+         205.68,
+         206.83
         ]
        ],
-       "strike": 218.12
+       "strike": 209.91
       }
      ]
     },
@@ -475,18 +413,18 @@
      "w": 924,
      "fs": 50,
      "amtw": 175,
-     "t": 198.69,
+     "t": 190.49,
      "rows": [
       {
        "text": "Sohan's A/c ...Dr.",
        "dr": "200",
        "cr": "",
        "indent": 0,
-       "t": 203.31,
+       "t": 195.1,
        "hl": [
         [
-         223.69,
-         230.33
+         215.49,
+         222.12
         ]
        ]
       },
@@ -495,14 +433,14 @@
        "dr": "",
        "cr": "2,000",
        "indent": 1,
-       "t": 203.88,
+       "t": 195.68,
        "hl": [
         [
-         215.33,
-         216.29
+         207.12,
+         208.08
         ]
        ],
-       "strike": 218.12
+       "strike": 209.91
       }
      ]
     },
@@ -512,8 +450,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 204.65,
-     "out": 210.62
+     "t": 196.45,
+     "out": 202.41
     },
     {
      "type": "stamp",
@@ -524,8 +462,8 @@
      "color": "purple",
      "rot": -1.5,
      "slam": 0.15,
-     "t": 213.88,
-     "out": 218.69
+     "t": 205.87,
+     "out": 210.29
     },
     {
      "type": "text",
@@ -533,8 +471,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 218.79,
-     "out": 223.21
+     "t": 210.58,
+     "out": 215.0
     },
     {
      "type": "text",
@@ -542,8 +480,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 223.69,
-     "out": 230.23
+     "t": 215.49,
+     "out": 222.02
     },
     {
      "type": "stamp",
@@ -554,8 +492,8 @@
      "color": "purple",
      "rot": -1.5,
      "slam": 0.15,
-     "t": 230.33,
-     "out": 233.98
+     "t": 222.12,
+     "out": 225.77
     },
     {
      "type": "text",
@@ -563,8 +501,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 234.17,
-     "out": 244.17
+     "t": 225.97,
+     "out": 235.97
     },
     {
      "type": "jbox",
@@ -575,25 +513,25 @@
      "w": 1440,
      "fs": 54,
      "amtw": 200,
-     "t": 210.62,
+     "t": 202.41,
      "rows": [
       {
        "text": "Mohan's A/c ...Dr.",
        "dr": "2,000",
        "cr": "",
        "indent": 0,
-       "t": 221.1
+       "t": 212.89
       },
       {
        "text": "To Sohan's A/c",
        "dr": "",
        "cr": "200",
        "indent": 1,
-       "t": 231.1,
+       "t": 222.89,
        "hl": [
         [
-         230.33,
-         233.31
+         222.12,
+         225.1
         ]
        ]
       },
@@ -602,11 +540,11 @@
        "dr": "",
        "cr": "1,800",
        "indent": 1,
-       "t": 241.67,
+       "t": 233.47,
        "hl": [
         [
-         240.71,
-         244.17
+         232.5,
+         235.97
         ]
        ]
       }
@@ -616,8 +554,8 @@
   },
   {
    "id": "ex3",
-   "start": 245.81,
-   "end": 362.05,
+   "start": 237.6,
+   "end": 353.84,
    "items": [
     {
      "type": "question",
@@ -627,12 +565,12 @@
      "x": 90,
      "y": 84,
      "w": 1740,
-     "t": 246.39,
-     "gt": 292.49,
+     "t": 238.19,
+     "gt": 284.28,
      "hl": [
       [
-       246.43,
-       257.68
+       238.23,
+       249.48
       ]
      ]
     },
@@ -645,26 +583,26 @@
      "w": 924,
      "fs": 50,
      "amtw": 175,
-     "t": 272.68,
+     "t": 264.48,
      "rows": [
       {
        "text": "Cash A/c ...Dr.",
        "dr": "4,450",
        "cr": "",
        "indent": 0,
-       "t": 274.41,
-       "strike": 339.17
+       "t": 266.21,
+       "strike": 330.96
       },
       {
        "text": "Discount Allowed A/c ...Dr.",
        "dr": "50",
        "cr": "",
        "indent": 0,
-       "t": 276.05,
+       "t": 267.84,
        "hl": [
         [
-         349.21,
-         353.82
+         341.0,
+         345.62
         ]
        ]
       },
@@ -673,8 +611,8 @@
        "dr": "",
        "cr": "4,500",
        "indent": 1,
-       "t": 278.07,
-       "strike": 344.5
+       "t": 269.86,
+       "strike": 336.29
       }
      ]
     },
@@ -687,35 +625,35 @@
      "w": 924,
      "fs": 50,
      "amtw": 175,
-     "t": 296.82,
+     "t": 288.61,
      "rows": [
       {
        "text": "Cash A/c ...Dr.",
        "dr": "4,450",
        "cr": "",
        "indent": 0,
-       "t": 298.36,
+       "t": 290.15,
        "hl": [
         [
-         309.03,
-         314.99
+         300.82,
+         306.78
         ]
        ],
-       "strike": 339.17
+       "strike": 330.96
       },
       {
        "text": "To Piyush's A/c",
        "dr": "",
        "cr": "4,500",
        "indent": 1,
-       "t": 299.41,
+       "t": 291.21,
        "hl": [
         [
-         300.76,
-         309.03
+         292.55,
+         300.82
         ]
        ],
-       "strike": 344.5
+       "strike": 336.29
       }
      ]
     },
@@ -728,8 +666,8 @@
      "color": "red",
      "rot": -1.5,
      "slam": 0.15,
-     "t": 322.28,
-     "out": 331.82
+     "t": 314.07,
+     "out": 323.61
     },
     {
      "type": "stamp",
@@ -740,8 +678,8 @@
      "color": "purple",
      "rot": -1.5,
      "slam": 0.15,
-     "t": 332.67,
-     "out": 349.01
+     "t": 324.46,
+     "out": 340.71
     },
     {
      "type": "text",
@@ -749,8 +687,8 @@
      "x": 960,
      "y": 720,
      "size": 44,
-     "t": 349.21,
-     "out": 353.92
+     "t": 341.0,
+     "out": 345.71
     },
     {
      "type": "jbox",
@@ -761,25 +699,25 @@
      "w": 1440,
      "fs": 54,
      "amtw": 200,
-     "t": 354.01,
+     "t": 345.81,
      "rows": [
       {
        "text": "Discount Allowed A/c ...Dr.",
        "dr": "50",
        "cr": "",
        "indent": 0,
-       "t": 356.8
+       "t": 348.6
       },
       {
        "text": "To Suspense A/c",
        "dr": "",
        "cr": "50",
        "indent": 1,
-       "t": 358.15,
+       "t": 349.94,
        "hl": [
         [
-         358.15,
-         361.71
+         349.94,
+         353.5
         ]
        ]
       }
@@ -789,23 +727,23 @@
   },
   {
    "id": "ex4",
-   "start": 362.05,
-   "end": 474.68,
+   "start": 353.84,
+   "end": 466.46999999999997,
    "items": [
     {
      "type": "question",
      "num": 4,
-     "text": "**₹15,000** received from **IOC** were debited to its account.",
-     "galti": "Galti: IOC Cr. ki jagah Dr. ❌",
+     "text": "**₹15,000** received from **Ayushi** were debited to her account.",
+     "galti": "Galti: Ayushi Cr. ki jagah Dr. ❌",
      "x": 90,
      "y": 84,
      "w": 1740,
-     "t": 362.14,
-     "gt": 380.73,
+     "t": 353.94,
+     "gt": 372.52,
      "hl": [
       [
-       362.13,
-       367.07
+       353.92,
+       358.87
       ]
      ]
     },
@@ -818,26 +756,26 @@
      "w": 924,
      "fs": 50,
      "amtw": 175,
-     "t": 371.4,
+     "t": 363.19,
      "rows": [
       {
        "text": "Cash A/c ...Dr.",
        "dr": "15,000",
        "cr": "",
        "indent": 0,
-       "t": 374.38,
-       "strike": 438.42
+       "t": 366.17,
+       "strike": 430.21
       },
       {
-       "text": "To IOC A/c",
+       "text": "To Ayushi A/c",
        "dr": "",
        "cr": "15,000",
        "indent": 1,
-       "t": 375.73,
+       "t": 367.52,
        "hl": [
         [
-         441.5,
-         449.86
+         433.29,
+         441.65
         ]
        ]
       }
@@ -852,36 +790,36 @@
      "w": 924,
      "fs": 50,
      "amtw": 175,
-     "t": 391.11,
+     "t": 382.9,
      "rows": [
       {
        "text": "Cash A/c ...Dr.",
        "dr": "15,000",
        "cr": "",
        "indent": 0,
-       "t": 391.98,
+       "t": 383.77,
        "hl": [
         [
-         385.92,
-         390.73
+         377.71,
+         382.52
         ]
        ],
-       "strike": 438.42
+       "strike": 430.21
       },
       {
-       "text": "IOC A/c ...Dr.",
+       "text": "Ayushi A/c ...Dr.",
        "dr": "15,000",
        "cr": "",
        "indent": 0,
-       "t": 399.09,
+       "t": 390.88,
        "hl": [
         [
-         394.86,
-         400.25
+         386.65,
+         392.04
         ],
         [
-         449.86,
-         454.19
+         441.65,
+         445.98
         ]
        ]
       }
@@ -889,12 +827,12 @@
     },
     {
      "type": "text",
-     "text": "Sirf **IOC** mein galti  •  Cash ➜ **as it is** ✅",
+     "text": "Sirf **Ayushi** mein galti  •  Cash ➜ **as it is** ✅",
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 380.73,
-     "out": 390.73
+     "t": 372.52,
+     "out": 382.52
     },
     {
      "type": "stamp",
@@ -905,8 +843,8 @@
      "color": "red",
      "rot": -1.5,
      "slam": 0.15,
-     "t": 400.88,
-     "out": 412.46
+     "t": 392.67,
+     "out": 404.25
     },
     {
      "type": "text",
@@ -914,8 +852,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 412.55,
-     "out": 426.11
+     "t": 404.35,
+     "out": 417.9
     },
     {
      "type": "stamp",
@@ -926,26 +864,26 @@
      "color": "purple",
      "rot": -1.5,
      "slam": 0.15,
-     "t": 429.57,
-     "out": 441.11
+     "t": 421.37,
+     "out": 432.9
     },
     {
      "type": "text",
-     "text": "Correct ✅ IOC **Cr.**  •  Wrong ❌ IOC Dr. ➜ ulti ➜ **Cr.** 🔁",
+     "text": "Correct ✅ Ayushi **Cr.**  •  Wrong ❌ Ayushi Dr. ➜ ulti ➜ **Cr.** 🔁",
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 441.5,
-     "out": 454.19
+     "t": 433.29,
+     "out": 445.98
     },
     {
      "type": "text",
-     "text": "IOC **2 baar Cr.** ➜ ek baar likho, amount **double** ✖️2",
+     "text": "Ayushi **2 baar Cr.** ➜ ek baar likho, amount **double** ✖️2",
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 454.48,
-     "out": 464.38
+     "t": 446.27,
+     "out": 456.17
     },
     {
      "type": "text",
@@ -953,8 +891,8 @@
      "x": 960,
      "y": 557,
      "size": 44,
-     "t": 464.57,
-     "out": 472.75
+     "t": 456.37,
+     "out": 464.54
     },
     {
      "type": "jbox",
@@ -965,35 +903,35 @@
      "w": 1440,
      "fs": 54,
      "amtw": 200,
-     "t": 441.21,
+     "t": 433.0,
      "rows": [
       {
        "text": "Suspense A/c ...Dr.",
        "dr": "30,000",
        "cr": "",
        "indent": 0,
-       "t": 466.4,
+       "t": 458.19,
        "hl": [
         [
-         468.23,
-         469.38
+         460.02,
+         461.17
         ]
        ]
       },
       {
-       "text": "To IOC A/c",
+       "text": "To Ayushi A/c",
        "dr": "",
        "cr": "30,000",
        "indent": 1,
-       "t": 462.07,
+       "t": 453.87,
        "hl": [
         [
-         462.07,
-         464.38
+         453.87,
+         456.17
         ],
         [
-         469.57,
-         472.75
+         461.37,
+         464.54
         ]
        ]
       }
@@ -1003,8 +941,8 @@
   },
   {
    "id": "end",
-   "start": 474.68,
-   "end": 490.48,
+   "start": 466.46999999999997,
+   "end": 482.27,
    "items": [
     {
      "type": "text",
@@ -1013,7 +951,7 @@
      "x": 640,
      "y": 170,
      "size": 64,
-     "t": 474.78000000000003
+     "t": 466.57
     },
     {
      "type": "card",
@@ -1025,23 +963,23 @@
      "y": 240,
      "w": 1080,
      "h": 560,
-     "t": 475.28000000000003,
+     "t": 467.07,
      "lines": [
       {
        "text": "1. Correct ✅ + Wrong ❌ entry",
-       "t": 475.88
+       "t": 467.66999999999996
       },
       {
        "text": "2. Common hatao ✂️",
-       "t": 476.48
+       "t": 468.27
       },
       {
        "text": "3. Correct ➜ side wahi • Wrong ➜ ulti 🔁",
-       "t": 477.08000000000004
+       "t": 468.87
       },
       {
        "text": "4. Farak ➜ Suspense A/c ⚖️",
-       "t": 477.68
+       "t": 469.46999999999997
       }
      ]
     },
@@ -1053,7 +991,7 @@
      "y": 880,
      "size": 52,
      "color": "red",
-     "t": 478.88
+     "t": 470.66999999999996
     },
     {
      "type": "text",
@@ -1062,485 +1000,470 @@
      "y": 965,
      "size": 36,
      "color": "#444",
-     "t": 479.48
+     "t": 471.27
     }
    ]
   }
  ],
  "captions": [
   {
-   "s": 0.01,
-   "e": 2.12,
-   "text": "Do baar IOC credit nahi karenge,"
-  },
-  {
-   "s": 2.18,
-   "e": 5.2,
-   "text": "lekin hum is amount ko **double** kar denge,"
-  },
-  {
-   "s": 5.24,
-   "e": 8.09,
-   "text": "toh credit side IOC aa jaayega: **30,000**."
-  },
-  {
-   "s": 8.3,
-   "e": 10.11,
+   "s": 0.0,
+   "e": 1.9,
    "text": "Hello bachchon, kaise ho aap?"
   },
   {
-   "s": 10.13,
-   "e": 12.61,
+   "s": 1.92,
+   "e": 4.4,
    "text": "Aaj hum **Type 4** errors karenge."
   },
   {
-   "s": 12.63,
-   "e": 15.71,
+   "s": 4.42,
+   "e": 7.5,
    "text": "Aapko maine **Type 1** error sikhaaya hai, jismein humne padha"
   },
   {
-   "s": 15.78,
-   "e": 19.34,
+   "s": 7.58,
+   "e": 11.13,
    "text": "ki jo **individual account** ko affect karne waale errors hote hain,"
   },
   {
-   "s": 19.59,
-   "e": 22.28,
+   "s": 11.38,
+   "e": 14.08,
    "text": "woh **book** error nahi hote, woh **account** error hote hain."
   },
   {
-   "s": 22.28,
-   "e": 25.26,
+   "s": 14.08,
+   "e": 17.06,
    "text": "Woh humne Type 1 mein padha. Phir humne **Type 2** mein padha:"
   },
   {
-   "s": 25.3,
-   "e": 29.73,
+   "s": 17.1,
+   "e": 21.52,
    "text": "**book** errors, aise errors jo apne saath **connected account** ko bhi affect kar dete the."
   },
   {
-   "s": 30.13,
-   "e": 34.98,
+   "s": 21.92,
+   "e": 26.77,
    "text": "Phir humne **Type 3** mein **undercast** aur **overcast** waale questions kiye."
   },
   {
-   "s": 35.03,
-   "e": 39.0,
+   "s": 26.83,
+   "e": 30.79,
    "text": "Ab **Type 4** jo hote hain, woh thoda sa **complex** hote hain,"
   },
   {
-   "s": 39.0,
-   "e": 42.69,
+   "s": 30.79,
+   "e": 34.48,
    "text": "kyunki **oot-patang** type ki galtiyaan usmein hoti hain, aur students ko thoda sa"
   },
   {
-   "s": 43.0,
-   "e": 46.01,
+   "s": 34.79,
+   "e": 37.81,
    "text": "mushkil lagta hai usko **rectify** karna aur **identify** karna."
   },
   {
-   "s": 46.09,
-   "e": 48.51,
+   "s": 37.88,
+   "e": 40.31,
    "text": "Koi baat nahi, main aapko sikhaaungi."
   },
   {
-   "s": 48.51,
-   "e": 50.69,
+   "s": 40.31,
+   "e": 42.48,
    "text": "Iske liye aap ek **copy-pen** nikaaliye ✍️"
   },
   {
-   "s": 50.69,
-   "e": 56.5,
+   "s": 42.48,
+   "e": 48.29,
    "text": "Example ke saath main aapko ek-ek example karwaati jaaungi, aur aap mere saath kariye."
   },
   {
-   "s": 57.3,
-   "e": 58.16,
+   "s": 49.09,
+   "e": 49.96,
    "text": "**Example 1**:"
   },
   {
-   "s": 58.94,
-   "e": 65.34,
+   "s": 50.73,
+   "e": 57.13,
    "text": "Preeti was paid **₹2,800** but **Jyoti** was debited by **₹2,000**."
   },
   {
-   "s": 65.59,
-   "e": 69.9,
+   "s": 57.38,
+   "e": 61.69,
    "text": "Dekhiye, is question mein woh keh rahe hain ki Preeti ko 2,800 rupees pay kare."
   },
   {
-   "s": 70.07,
-   "e": 73.92,
+   "s": 61.87,
+   "e": 65.71,
    "text": "Pehle hum is **first half** se apni **correct entry** bana lenge:"
   },
   {
-   "s": 74.05,
-   "e": 79.49,
+   "s": 65.85,
+   "e": 71.29,
    "text": "**Preeti A/c Dr. To Cash**, 2,800, 2,800."
   },
   {
-   "s": 79.65,
-   "e": 84.19,
+   "s": 71.44,
+   "e": 75.98,
    "text": "Galti kya hui hai? **Jyoti** was debited by ₹2,000."
   },
   {
-   "s": 84.76,
-   "e": 88.99,
+   "s": 76.56,
+   "e": 80.79,
    "text": "Aur inhone kya kara? Jyoti ko debit kar diya, 2,000 se."
   },
   {
-   "s": 89.38,
-   "e": 92.4,
+   "s": 81.17,
+   "e": 84.19,
    "text": "**Naam bhi galat** likh diya: Preeti ki jagah Jyoti ho gaya,"
   },
   {
-   "s": 92.4,
-   "e": 96.67,
+   "s": 84.19,
+   "e": 88.46,
    "text": "aur **amount bhi** 2,000 rupees le liye, instead of 2,800."
   },
   {
-   "s": 96.88,
-   "e": 101.82,
+   "s": 88.67,
+   "e": 93.62,
    "text": "Toh hamaari jo **wrong entry** banegi, woh banegi: **Jyoti A/c Dr. To Cash**."
   },
   {
-   "s": 101.96,
-   "e": 106.48,
+   "s": 93.75,
+   "e": 98.27,
    "text": "Ab dekhiye amount kaise daalenge: Jyoti mein toh **2,000** aayega, kyunki unhone galti kari hai."
   },
   {
-   "s": 106.55,
-   "e": 110.53,
+   "s": 98.35,
+   "e": 102.33,
    "text": "But cash ke liye inhone kuch nahi kaha ki cash account mein kuch gadbad hui hai."
   },
   {
-   "s": 110.71,
-   "e": 118.01,
+   "s": 102.5,
+   "e": 109.81,
    "text": "Toh hum yahi maan ke chalenge ki cash mein koi gadbad nahi hui, toh cash mein **2,800** hi likhenge."
   },
   {
-   "s": 118.05,
-   "e": 123.09,
+   "s": 109.85,
+   "e": 114.88,
    "text": "Toh hamaari entry hogi: **Jyoti Dr. 2,000** aur **To Cash 2,800**."
   },
   {
-   "s": 123.32,
-   "e": 127.19,
+   "s": 115.12,
+   "e": 118.98,
    "text": "Ab hum banaayenge **rectified entry**. Ab dekhiye, isme **common** kya hai?"
   },
   {
-   "s": 127.28,
-   "e": 134.36,
+   "s": 119.08,
+   "e": 126.15,
    "text": "In dono mein common hai **To Cash 2,800**: correct entry mein bhi hai,"
   },
   {
-   "s": 134.73,
-   "e": 138.42,
+   "s": 126.52,
+   "e": 130.21,
    "text": "wrong entry mein bhi hai. Ise hum **hata denge** ✂️"
   },
   {
-   "s": 138.53,
-   "e": 143.36,
+   "s": 130.33,
+   "e": 135.15,
    "text": "Ab dekhiye, rectified entry kaise banegi. Pehle aap dekhenge:"
   },
   {
-   "s": 143.36,
-   "e": 148.49,
+   "s": 135.15,
+   "e": 140.29,
    "text": "correct entry mein **Preeti debit** ho rahi hai 2,800 se. Debit kar dijiye: **Preeti A/c Dr.**"
   },
   {
-   "s": 149.01,
-   "e": 154.48,
+   "s": 140.81,
+   "e": 146.27,
    "text": "2,800. Wrong entry mein hamaare paas **Jyoti** bachi hui hai, 2,000 ke saath debit ho rahi hai."
   },
   {
-   "s": 154.74,
-   "e": 160.23,
+   "s": 146.54,
+   "e": 152.02,
    "text": "Ise hum **reverse** karenge, kyunki yeh wrong entry hai: **To Jyoti**, 2,000 rupees likha jaayega."
   },
   {
-   "s": 160.34,
-   "e": 165.19,
+   "s": 152.13,
+   "e": 156.98,
    "text": "Ab dekhiye, **balance equal nahi** ho raha: Preeti ke aage 2,800, Jyoti 2,000."
   },
   {
-   "s": 165.69,
-   "e": 170.07,
+   "s": 157.48,
+   "e": 161.87,
    "text": "Toh jo hamaara bacha balance, usko hum likhenge **To Suspense Account 800**."
   },
   {
-   "s": 171.36,
-   "e": 177.05,
+   "s": 163.15,
+   "e": 168.85,
    "text": "A sale of **₹2,000** made to **Mohan** was correctly entered in the Sales Book"
   },
   {
-   "s": 177.05,
-   "e": 181.63,
+   "s": 168.85,
+   "e": 173.42,
    "text": "but wrongly posted to the debit of **Sohan** as **₹200**."
   },
   {
-   "s": 182.51,
-   "e": 186.98,
+   "s": 174.31,
+   "e": 178.77,
    "text": "Pehle hum **correct entry** banaate hain: a sale of 2,000 made to Mohan."
   },
   {
-   "s": 187.21,
-   "e": 191.81,
+   "s": 179.0,
+   "e": 183.6,
    "text": "Entry banegi: **Mohan Dr. To Sales**, 2,000 rupees."
   },
   {
-   "s": 192.08,
-   "e": 198.63,
+   "s": 183.87,
+   "e": 190.43,
    "text": "Wrongly posted to debit of **Sohan**: sirf Sohan mein gadbad hui hai."
   },
   {
-   "s": 198.69,
-   "e": 203.27,
+   "s": 190.49,
+   "e": 195.06,
    "text": "Toh Sohan ko inhone debit kar diya hai, 200 rupees se. Toh entry hogi:"
   },
   {
-   "s": 203.27,
-   "e": 208.27,
+   "s": 195.06,
+   "e": 200.06,
    "text": "**Sohan Dr. To Sales**. Sales mein koi gadbad nahi boli gayi hai, isliye Sales mein **2,000** aayega,"
   },
   {
-   "s": 208.29,
-   "e": 210.6,
+   "s": 200.08,
+   "e": 202.39,
    "text": "Sohan mein **200** rupees aayega."
   },
   {
-   "s": 210.65,
-   "e": 213.83,
+   "s": 202.45,
+   "e": 205.62,
    "text": "Ab isse **rectified entry** agar hum banaate hain, toh isse pehle dekhiye:"
   },
   {
-   "s": 213.88,
-   "e": 218.71,
+   "s": 205.68,
+   "e": 210.5,
    "text": "**To Sales A/c 2,000**, To Sales A/c 2,000: dono mein **common** hai, hata dijiye ✂️"
   },
   {
-   "s": 218.81,
-   "e": 223.17,
+   "s": 210.6,
+   "e": 214.97,
    "text": "Aur correct entry mein Mohan debit ho raha hai, toh entry banegi **Mohan A/c Dr.**"
   },
   {
-   "s": 223.71,
-   "e": 228.58,
+   "s": 215.5,
+   "e": 220.37,
    "text": "Ab Sohan wrong entry mein debit ho raha hai; humein ise **credit** karna padega,"
   },
   {
-   "s": 228.58,
-   "e": 233.27,
+   "s": 220.37,
+   "e": 225.06,
    "text": "kyunki isko **reverse** karna hai, yeh wrong hai. Toh hum **To Sohan**, aur amount iske aage **200**."
   },
   {
-   "s": 234.21,
-   "e": 238.69,
+   "s": 226.0,
+   "e": 230.49,
    "text": "Hum dekhein: debit mein Mohan ke saamne **2,000** aur credit mein Sohan ke saamne **200**."
   },
   {
-   "s": 238.69,
-   "e": 244.15,
+   "s": 230.49,
+   "e": 235.95,
    "text": "Toh baaki jo credit mein balance ban raha hai, **1,800** ka, use hum likhenge **To Suspense Account**."
   },
   {
-   "s": 246.41,
-   "e": 252.93,
+   "s": 238.21,
+   "e": 244.73,
    "text": "**Discount allowed** to Piyush of **₹50** on his payment of **₹4,450**"
   },
   {
-   "s": 252.93,
-   "e": 257.72,
+   "s": 244.73,
+   "e": 249.51,
    "text": "has **not been entered** in the discount column of Cash Book."
   },
   {
-   "s": 257.89,
-   "e": 263.86,
+   "s": 249.69,
+   "e": 255.65,
    "text": "The credit to Piyush's account stands at **₹4,500**. Yeh hamaara question hai."
   },
   {
-   "s": 263.97,
-   "e": 272.62,
+   "s": 255.76,
+   "e": 264.42,
    "text": "Ab is question mein woh kehte hain ki Piyush ne humein payment kari 4,450 ki, aur 50 rupees ka humne use discount allow kar diya."
   },
   {
-   "s": 272.66,
-   "e": 278.86,
+   "s": 264.46,
+   "e": 270.65,
    "text": "Pehle hum **correct entry** banaate hain: **Cash A/c Dr., Discount Allowed A/c Dr., To Piyush**."
   },
   {
-   "s": 278.99,
-   "e": 285.43,
+   "s": 270.78,
+   "e": 277.23,
    "text": "Cash humein mila hai 4,450 ka, likh denge debit mein; Discount Allowed ke aage likh denge 50 rupees,"
   },
   {
-   "s": 285.76,
-   "e": 290.55,
+   "s": 277.55,
+   "e": 282.34,
    "text": "aur To Piyush mein total aa jaayega **4,500**. Yeh hamaari correct entry ban gayi."
   },
   {
-   "s": 290.66,
-   "e": 296.41,
+   "s": 282.46,
+   "e": 288.21,
    "text": "Ab wrong entry mein kya hai? Inhone bola hai ki humne cash book mein **discount dikhaaya hi nahi**."
   },
   {
-   "s": 296.78,
-   "e": 300.59,
+   "s": 288.57,
+   "e": 292.38,
    "text": "Toh hamaari **wrong entry** kya banegi? **Cash A/c Dr. To Piyush**."
   },
   {
-   "s": 300.76,
-   "e": 309.01,
+   "s": 292.55,
+   "e": 300.8,
    "text": "Aur yeh bhi bola gaya hai ki humne Piyush ko credit kara hai 4,500 se, toh Piyush ke aage **4,500** hi aa jaayega."
   },
   {
-   "s": 309.03,
-   "e": 315.03,
+   "s": 300.82,
+   "e": 306.82,
    "text": "But jo cash hai, uske liye kuch nahi kaha gaya. Iska matlab cash toh **4,450** hi hoga,"
   },
   {
-   "s": 315.05,
-   "e": 321.87,
+   "s": 306.84,
+   "e": 313.67,
    "text": "aur humne discount ko debit nahi karna, kyunki discount inhone nahi dikhaaya. Toh hamaari wrong entry bani:"
   },
   {
-   "s": 322.28,
-   "e": 329.7,
+   "s": 314.07,
+   "e": 321.49,
    "text": "**Cash A/c Dr. 4,450** aur **To Piyush 4,500**. Dekhiye, yeh **match nahi** ho raha. Koi baat nahi,"
   },
   {
-   "s": 329.72,
-   "e": 331.87,
+   "s": 321.51,
+   "e": 323.67,
    "text": "ab hum banaayenge **rectified entry**."
   },
   {
-   "s": 332.67,
-   "e": 341.34,
+   "s": 324.46,
+   "e": 333.13,
    "text": "**Cash A/c Dr. 4,450** dono entries mein hai, wrong mein bhi: common hai, kaat dijiye ✂️ **To Piyush**"
   },
   {
-   "s": 341.69,
-   "e": 349.0,
+   "s": 333.48,
+   "e": 340.79,
    "text": "4,500, To Piyush 4,500: dono entry se **cancel** kar dijiye. Same hai dono: amount bhi same, entry bhi same."
   },
   {
-   "s": 349.19,
-   "e": 356.3,
+   "s": 340.98,
+   "e": 348.1,
    "text": "Ab hamaare paas kya bachta hai? Sirf **Discount Allowed**, woh bhi correct entry mein, debit side. Toh hum iski rectified entry banaayenge:"
   },
   {
-   "s": 356.8,
-   "e": 361.75,
+   "s": 348.6,
+   "e": 353.54,
    "text": "**Discount Allowed A/c Dr. To Suspense A/c**, rupees 50, rupees 50."
   },
   {
-   "s": 362.13,
-   "e": 367.11,
-   "text": "**₹15,000** received from **IOC** were **debited** to its account."
+   "s": 353.92,
+   "e": 358.9,
+   "text": "**₹15,000** received from **Ayushi** were **debited** to her account."
   },
   {
-   "s": 367.48,
-   "e": 371.28,
-   "text": "'Its account' likha, means sirf **IOC ke account** mein gadbad hui hai."
+   "s": 359.27,
+   "e": 363.08,
+   "text": "'Her account' likha, means sirf **Ayushi ke account** mein gadbad hui hai."
   },
   {
-   "s": 371.36,
-   "e": 376.82,
-   "text": "**Correct entry** banaate hain: humein 15,000 received hue hain: **Cash A/c Dr. To IOC**,"
+   "s": 363.15,
+   "e": 368.62,
+   "text": "**Correct entry** banaate hain: humein 15,000 received hue hain: **Cash A/c Dr. To Ayushi**,"
   },
   {
-   "s": 377.01,
-   "e": 380.71,
+   "s": 368.81,
+   "e": 372.5,
    "text": "15,000, 15,000. Ab **wrong entry** kya hogi?"
   },
   {
-   "s": 380.76,
-   "e": 385.8,
-   "text": "Were debited to its account: humne IOC ke account ko **debit** kar diya."
+   "s": 372.56,
+   "e": 377.6,
+   "text": "Were debited to her account: humne Ayushi ke account ko **debit** kar diya."
   },
   {
-   "s": 385.94,
-   "e": 390.75,
-   "text": "Sirf IOC ke account mein gadbad hui hai, toh **cash as it is** rahega, koi gadbad nahi hui hogi."
+   "s": 377.73,
+   "e": 382.54,
+   "text": "Sirf Ayushi ke account mein gadbad hui hai, toh **cash as it is** rahega, koi gadbad nahi hui hogi."
   },
   {
-   "s": 391.13,
-   "e": 394.73,
+   "s": 382.92,
+   "e": 386.52,
    "text": "Toh entry banegi: **Cash A/c Dr.**: jo pehle bhi debit tha, woh toh debit hi rahega."
   },
   {
-   "s": 394.9,
-   "e": 400.28,
-   "text": "Ek gadbad aur hogi: IOC ko humne usko bhi debit kar diya. Toh entry ban gayi: **IOC A/c Dr.**"
+   "s": 386.69,
+   "e": 392.08,
+   "text": "Ek gadbad aur hogi: Ayushi ko humne usko bhi debit kar diya. Toh entry ban gayi: **Ayushi A/c Dr.**"
   },
   {
-   "s": 400.88,
-   "e": 405.94,
+   "s": 392.67,
+   "e": 397.73,
    "text": "Ab credit kya hua? **Kuch nahi**. Entry aadhi-adhoori hai, but humein wrong entry mein yahi dikhaana hai:"
   },
   {
-   "s": 405.96,
-   "e": 412.55,
-   "text": "Cash A/c Dr. 15,000 aur IOC A/c Dr. 15,000: dono 15,000-15,000 **debit** honge."
+   "s": 397.75,
+   "e": 404.35,
+   "text": "Cash A/c Dr. 15,000 aur Ayushi A/c Dr. 15,000: dono 15,000-15,000 **debit** honge."
   },
   {
-   "s": 412.57,
-   "e": 419.19,
+   "s": 404.37,
+   "e": 410.98,
    "text": "Aur mujhe lagta hai ki yeh gadbad zyaada accountant se us samay hui hogi, jab woh **ledger posting** kar rahe honge."
   },
   {
-   "s": 419.28,
-   "e": 426.15,
-   "text": "Unhone cash account ko toh debit kiya; jab IOC ke account mein posting karne lage, toh use bhi **debit side** daal diya amount ko."
+   "s": 411.08,
+   "e": 417.94,
+   "text": "Unhone cash account ko toh debit kiya; jab Ayushi ke account mein posting karne lage, toh use bhi **debit side** daal diya amount ko."
   },
   {
-   "s": 426.15,
-   "e": 429.59,
+   "s": 417.94,
+   "e": 421.38,
    "text": "Chaliye, koi baat nahi, aap isko **rectify** karte hain."
   },
   {
-   "s": 429.59,
-   "e": 438.48,
+   "s": 421.38,
+   "e": 430.27,
    "text": "Correct aur wrong, dono entries mein **Cash A/c Dr. 15,000** ho raha hai: **common** hai,"
   },
   {
-   "s": 438.76,
-   "e": 444.09,
-   "text": "hata dijiye ✂️ Ab rectified entry banaane ke liye: correct entry mein **IOC credit** ho rahi hai,"
+   "s": 430.56,
+   "e": 435.88,
+   "text": "hata dijiye ✂️ Ab rectified entry banaane ke liye: correct entry mein **Ayushi credit** ho rahi hai,"
   },
   {
-   "s": 445.17,
-   "e": 449.84,
-   "text": "toh humein rectified entry mein IOC ko toh credit karna hi hai,"
+   "s": 436.96,
+   "e": 441.63,
+   "text": "toh humein rectified entry mein Ayushi ko toh credit karna hi hai,"
   },
   {
-   "s": 449.84,
-   "e": 454.15,
-   "text": "aur wrong entry mein IOC **debit** ho rahi hai; ise bhi humein theek karna hai, iski **side change** karni hai."
+   "s": 441.63,
+   "e": 445.94,
+   "text": "aur wrong entry mein Ayushi **debit** ho rahi hai; ise bhi humein theek karna hai, iski **side change** karni hai."
   },
   {
-   "s": 454.5,
-   "e": 458.42,
-   "text": "Toh IOC yahaan phir **credit** hogi. Do baar IOC credit nahi karenge,"
+   "s": 446.29,
+   "e": 450.21,
+   "text": "Toh Ayushi yahaan phir **credit** hogi. Do baar Ayushi credit nahi karenge,"
   },
   {
-   "s": 458.48,
-   "e": 464.38,
-   "text": "lekin hum is amount ko **double** kar denge, toh credit side IOC aa jaayega **30,000**."
+   "s": 450.27,
+   "e": 456.17,
+   "text": "lekin hum is amount ko **double** kar denge, toh credit side Ayushi aa jaayega **30,000**."
   },
   {
-   "s": 464.55,
-   "e": 468.26,
+   "s": 456.35,
+   "e": 460.06,
    "text": "Toh debit side kya aayega? **Suspense Account**. Toh entry ban jaayegi:"
   },
   {
-   "s": 468.26,
-   "e": 472.71,
-   "text": "**Suspense A/c Dr. 30,000 To IOC 30,000**."
+   "s": 460.06,
+   "e": 464.5,
+   "text": "**Suspense A/c Dr. 30,000 To Ayushi 30,000**."
   },
   {
-   "s": 472.84,
-   "e": 474.44,
+   "s": 464.63,
+   "e": 466.23,
    "text": "Thank you 🙏"
   }
  ]

@@ -1,8 +1,7 @@
 """Part 4: 5 WhatsApp recordings (WA0006-10), joined in order (raw_parts.json), already in teaching order.
 
-Strategy Log 19 Dec: P1 lost 56% of viewers by 0:30, so Part 4 opens with a cold open: ~8 s of her own words from the
-last example's climax (IOC: "do baar IOC credit nahi karenge, lekin hum is amount ko double kar denge... 30,000"),
-then the whole lesson from the start. The teaser repeats in the lesson; that's intended (it's the payoff).
+v1 had an 8 s cold open (her Example 4 payoff). The user found it confusing (it looked like a leftover from the last
+video), so v2 is the whole lesson from "Hello bachchon", nothing reordered.
 Usage: python3 episodes/rectification_p4/reorder.py
 """
 import json, os, subprocess
@@ -13,7 +12,6 @@ SR = 48000
 GAP = 0.9  # silence between sections (teaser -> lesson: a beat for the title card)
 
 SECTIONS = [  # (name, src start, src end)
-    ("teaser", 482.58, 491.05),  # "do baar IOC credit nahi karenge, lekin ... double kar denge, to credit side to IOC aajayega 30,000"
     ("all", 1.20, 501.75),       # "Hello bachchon..." ... 4 examples ... "thank you"
 ]
 

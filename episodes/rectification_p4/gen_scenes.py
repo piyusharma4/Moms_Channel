@@ -2,8 +2,9 @@
 put the Trial Balance out, so the difference goes to Suspense A/c). Last part of the series.
 
 5 recordings (WA0006-10, joined in order). All times below are voice_clean.wav seconds (transcript_merged.json).
-T(t) maps them through order_map.json (cold open + lesson) and edit_map.json (pauses + 3 example labels removed) onto
-the final audio. T(t, "teaser") maps a time inside the cold open (src 482.6-491.0, the IOC payoff).
+T(t) maps them through order_map.json (the lesson from "Hello bachchon") and edit_map.json (pauses + 3 example labels
+removed) onto the final audio. No cold open (the user found it confusing; v2 starts straight with the lesson).
+Example 4's name is Ayushi (the first transcript misheard it as "IOC").
 
 Layout = Part 2 (Part 1 rules): question y 84 • correct (left) + wrong (right) y 285 • one note in the lane y 557 •
 rectified entry (answer) y 604 • captions. Common lines are struck through when she says "hata dijiye".
@@ -17,14 +18,8 @@ from tmap import T  # noqa: E402
 TAIL = 16.0  # end card; YouTube end-screen elements go on its right half
 END_SPEECH = T(501.5)
 DUR = round(END_SPEECH + TAIL, 2)
-TS = lambda t: T(t, "teaser")
 
 # ------------------------------------------------------------------ captions: her words in Roman Hinglish (src start, src end, text)
-CAP_TEASER = [
-    (482.6, 484.8, "Do baar IOC credit nahi karenge,"),
-    (484.86, 488.0, "lekin hum is amount ko **double** kar denge,"),
-    (488.04, 491.0, "toh credit side IOC aa jaayega: **30,000**."),
-]
 CAP = [
     (1.4, 3.4, "Hello bachchon, kaise ho aap?"),
     (3.42, 6.0, "Aaj hum **Type 4** errors karenge."),
@@ -99,31 +94,31 @@ CAP = [
     (358.38, 365.98, "4,500, To Piyush 4,500: dono entry se **cancel** kar dijiye. Same hai dono: amount bhi same, entry bhi same."),
     (366.18, 373.58, "Ab hamaare paas kya bachta hai? Sirf **Discount Allowed**, woh bhi correct entry mein, debit side. Toh hum iski rectified entry banaayenge:"),
     (374.1, 379.24, "**Discount Allowed A/c Dr. To Suspense A/c**, rupees 50, rupees 50."),
-    # ex 4: IOC debited instead of credited
-    (384.62, 389.84, "**₹15,000** received from **IOC** were **debited** to its account."),
-    (390.22, 394.18, "'Its account' likha, means sirf **IOC ke account** mein gadbad hui hai."),
-    (394.26, 399.94, "**Correct entry** banaate hain: humein 15,000 received hue hain: **Cash A/c Dr. To IOC**,"),
+    # ex 4: Ayushi debited instead of credited
+    (384.62, 389.84, "**₹15,000** received from **Ayushi** were **debited** to her account."),
+    (390.22, 394.18, "'Her account' likha, means sirf **Ayushi ke account** mein gadbad hui hai."),
+    (394.26, 399.94, "**Correct entry** banaate hain: humein 15,000 received hue hain: **Cash A/c Dr. To Ayushi**,"),
     (400.14, 403.98, "15,000, 15,000. Ab **wrong entry** kya hogi?"),
-    (404.04, 409.28, "Were debited to its account: humne IOC ke account ko **debit** kar diya."),
-    (409.42, 414.42, "Sirf IOC ke account mein gadbad hui hai, toh **cash as it is** rahega, koi gadbad nahi hui hogi."),
+    (404.04, 409.28, "Were debited to her account: humne Ayushi ke account ko **debit** kar diya."),
+    (409.42, 414.42, "Sirf Ayushi ke account mein gadbad hui hai, toh **cash as it is** rahega, koi gadbad nahi hui hogi."),
     (414.82, 418.56, "Toh entry banegi: **Cash A/c Dr.**: jo pehle bhi debit tha, woh toh debit hi rahega."),
-    (418.74, 424.34, "Ek gadbad aur hogi: IOC ko humne usko bhi debit kar diya. Toh entry ban gayi: **IOC A/c Dr.**"),
+    (418.74, 424.34, "Ek gadbad aur hogi: Ayushi ko humne usko bhi debit kar diya. Toh entry ban gayi: **Ayushi A/c Dr.**"),
     (424.96, 430.22, "Ab credit kya hua? **Kuch nahi**. Entry aadhi-adhoori hai, but humein wrong entry mein yahi dikhaana hai:"),
-    (430.24, 437.1, "Cash A/c Dr. 15,000 aur IOC A/c Dr. 15,000: dono 15,000-15,000 **debit** honge."),
+    (430.24, 437.1, "Cash A/c Dr. 15,000 aur Ayushi A/c Dr. 15,000: dono 15,000-15,000 **debit** honge."),
     (437.12, 444.0, "Aur mujhe lagta hai ki yeh gadbad zyaada accountant se us samay hui hogi, jab woh **ledger posting** kar rahe honge."),
-    (444.1, 451.24, "Unhone cash account ko toh debit kiya; jab IOC ke account mein posting karne lage, toh use bhi **debit side** daal diya amount ko."),
+    (444.1, 451.24, "Unhone cash account ko toh debit kiya; jab Ayushi ke account mein posting karne lage, toh use bhi **debit side** daal diya amount ko."),
     (451.24, 454.82, "Chaliye, koi baat nahi, aap isko **rectify** karte hain."),
     (454.82, 464.06, "Correct aur wrong, dono entries mein **Cash A/c Dr. 15,000** ho raha hai: **common** hai,"),
-    (464.36, 469.9, "hata dijiye ✂️ Ab rectified entry banaane ke liye: correct entry mein **IOC credit** ho rahi hai,"),
-    (471.02, 475.88, "toh humein rectified entry mein IOC ko toh credit karna hi hai,"),
-    (475.88, 480.36, "aur wrong entry mein IOC **debit** ho rahi hai; ise bhi humein theek karna hai, iski **side change** karni hai."),
-    (480.72, 484.8, "Toh IOC yahaan phir **credit** hogi. Do baar IOC credit nahi karenge,"),
-    (484.86, 491.0, "lekin hum is amount ko **double** kar denge, toh credit side IOC aa jaayega **30,000**."),
+    (464.36, 469.9, "hata dijiye ✂️ Ab rectified entry banaane ke liye: correct entry mein **Ayushi credit** ho rahi hai,"),
+    (471.02, 475.88, "toh humein rectified entry mein Ayushi ko toh credit karna hi hai,"),
+    (475.88, 480.36, "aur wrong entry mein Ayushi **debit** ho rahi hai; ise bhi humein theek karna hai, iski **side change** karni hai."),
+    (480.72, 484.8, "Toh Ayushi yahaan phir **credit** hogi. Do baar Ayushi credit nahi karenge,"),
+    (484.86, 491.0, "lekin hum is amount ko **double** kar denge, toh credit side Ayushi aa jaayega **30,000**."),
     (491.18, 495.04, "Toh debit side kya aayega? **Suspense Account**. Toh entry ban jaayegi:"),
-    (495.04, 499.66, "**Suspense A/c Dr. 30,000 To IOC 30,000**."),
+    (495.04, 499.66, "**Suspense A/c Dr. 30,000 To Ayushi 30,000**."),
     (499.8, 501.46, "Thank you 🙏"),
 ]
-captions = [{"s": TS(s), "e": TS(e), "text": txt} for s, e, txt in CAP_TEASER] + [{"s": T(s), "e": T(e), "text": txt} for s, e, txt in CAP]
+captions = [{"s": T(s), "e": T(e), "text": txt} for s, e, txt in CAP]
 
 # ------------------------------------------------------------------ building blocks (Part 1 layout rules; see pipeline/README.md)
 scenes = []
@@ -161,19 +156,9 @@ def lane_text(t, out, text, size=44, y=LANE_Y):
     return {"type": "text", "text": text, "x": 960, "y": y, "size": size, "t": T(t), "out": T(out)}
 
 
-# ------------------------------------------------------------------ 0. cold open: the IOC payoff (her own words, ~8 s)
-S("teaser", -0.5, T(1.2) - 0.05, [
-    q(4, "**₹15,000** received from **IOC** were debited to its account.", "₹15,000 ki galti ➜ entry ₹30,000 ki? 🤔", 482.6, 484.9,
-      tf=TS),
-    {"type": "text", "text": "Galti **₹15,000** ki ➜ entry **₹30,000** ki? 🤔", "font": "head", "x": 960, "y": 380, "size": 72, "t": -0.4,
-     "write": False},
-    box("rect", [("Suspense A/c ...Dr.", "30,000", "", 489.4, None),
-                 ("To IOC A/c", "", "30,000", 489.6, [(488.6, 491.0)])], 486.0, tf=TS),
-])
-
 # ------------------------------------------------------------------ 1. intro: types 1-3 recap, type 4, the method
 INTRO_END = T(53.9)
-S("intro", T(1.2), INTRO_END, [
+S("intro", -0.5, INTRO_END, [
     {"type": "text", "text": "Part 4: **Type 4 Errors** 🧩", "font": "head", "x": 960, "y": 170, "size": 80, "t": T(1.3)},
     {"type": "card", "title": "Type 1 👤", "sub": "Account ki galti", "icon": "", "color": "green", "x": 60, "y": 250, "w": 420, "h": 300, "out": T(37.3),
      "t": T(6.0), "tilt": -0.8, "lines": [{"text": "Part 1 ✅", "t": T(6.3)}]},
@@ -219,7 +204,7 @@ S("ex2", T(173.8), T(254.3), [
     box("wrong", [("Sohan's A/c ...Dr.", "200", "", 210.1, [(231.3, 238.2)]),
                   ("To Sales A/c", "", "2,000", 210.7, [(222.6, 223.6)], 225.5)], 205.3),
     lane_text(211.5, 217.7, "Sales mein galti nahi ➜ **2,000 hi** ✅  •  Sohan ➜ **200**"),
-    lane_stamp(221.1, 226.1, "Common: To Sales 2,000 ➜ hatao ✂️", "purple"),
+    lane_stamp(221.3, 225.9, "Common: To Sales 2,000 ➜ hatao ✂️", "purple"),
     lane_text(226.2, 230.8, "Correct ✅ ➜ side **wahi**: **Mohan Dr.**"),
     lane_text(231.3, 238.1, "Wrong ❌ ➜ side **ulti** 🔁: Sohan Dr. ➜ **Cr.**"),
     lane_stamp(238.2, 242.0, "To Sohan's A/c ➜ 200 ✅", "purple"),
@@ -240,30 +225,30 @@ S("ex3", T(254.3), T(380.2), [
                   ("To Piyush's A/c", "", "4,500", 313.2, [(314.6, 323.2)], 361.3)], 310.5),
     # correct entry has 3 rows here, so the notes sit in the (still empty) answer band
     lane_stamp(336.98, 346.9, "Dr. 4,450 ≠ Cr. 4,500 ➜ match nahi ⚖️", "red", y=720),
-    lane_stamp(348.5, 366.0, "Common: Cash 4,450 + To Piyush 4,500 ➜ hatao ✂️", "purple", y=720),
+    lane_stamp(348.5, 365.9, "Common: Cash 4,450 + To Piyush 4,500 ➜ hatao ✂️", "purple", y=720),
     lane_text(366.2, 371.1, "Bacha: sirf **Discount Allowed Dr.** ✅ ➜ doosri side **Suspense**", y=720),
     box("rect", [("Discount Allowed A/c ...Dr.", "50", "", 374.1, None),
                  ("To Suspense A/c", "", "50", 375.5, [(375.5, 379.2)])], 371.2, y=660),
 ])
 
-# ------------------------------------------------------------------ 5. example 4: receipt from IOC debited to its account (the payoff)
+# ------------------------------------------------------------------ 5. example 4: receipt from Ayushi debited to her account (the payoff)
 E = END_SPEECH
 S("ex4", T(380.2), E + 0.2, [
-    q(4, "**₹15,000** received from **IOC** were debited to its account.", "Galti: IOC Cr. ki jagah Dr. ❌", 383.3, 404.0,
+    q(4, "**₹15,000** received from **Ayushi** were debited to her account.", "Galti: Ayushi Cr. ki jagah Dr. ❌", 383.3, 404.0,
       hl=[(384.6, 389.8)]),
     box("correct", [("Cash A/c ...Dr.", "15,000", "", 397.4, None, 464.0),
-                    ("To IOC A/c", "", "15,000", 398.8, [(467.2, 475.9)])], 394.3),
+                    ("To Ayushi A/c", "", "15,000", 398.8, [(467.2, 475.9)])], 394.3),
     box("wrong", [("Cash A/c ...Dr.", "15,000", "", 415.7, [(409.4, 414.4)], 464.0),
-                  ("IOC A/c ...Dr.", "15,000", "", 423.1, [(418.7, 424.3), (475.9, 480.4)])], 414.8),
-    lane_text(404.0, 414.4, "Sirf **IOC** mein galti  •  Cash ➜ **as it is** ✅"),
+                  ("Ayushi A/c ...Dr.", "15,000", "", 423.1, [(418.7, 424.3), (475.9, 480.4)])], 414.8),
+    lane_text(404.0, 414.4, "Sirf **Ayushi** mein galti  •  Cash ➜ **as it is** ✅"),
     lane_stamp(424.96, 437.0, "Credit side? Kuch nahi ➜ entry adhoori ❗", "red"),
     lane_text(437.1, 451.2, "Ledger posting mein dono taraf **Dr.** daal diya 🙈"),
     lane_stamp(454.8, 466.8, "Common: Cash 15,000 ➜ hatao ✂️", "purple"),
-    lane_text(467.2, 480.4, "Correct ✅ IOC **Cr.**  •  Wrong ❌ IOC Dr. ➜ ulti ➜ **Cr.** 🔁"),
-    lane_text(480.7, 491.0, "IOC **2 baar Cr.** ➜ ek baar likho, amount **double** ✖️2"),
+    lane_text(467.2, 480.4, "Correct ✅ Ayushi **Cr.**  •  Wrong ❌ Ayushi Dr. ➜ ulti ➜ **Cr.** 🔁"),
+    lane_text(480.7, 491.0, "Ayushi **2 baar Cr.** ➜ ek baar likho, amount **double** ✖️2"),
     lane_text(491.2, 499.7, "Doosri side ➜ **Suspense A/c** ⚖️"),
     box("rect", [("Suspense A/c ...Dr.", "30,000", "", 493.1, [(495.0, 496.2)]),
-                 ("To IOC A/c", "", "30,000", 488.6, [(488.6, 491.0), (496.4, 499.7)])], 466.9),
+                 ("To Ayushi A/c", "", "30,000", 488.6, [(488.6, 491.0), (496.4, 499.7)])], 466.9),
 ])
 
 # ------------------------------------------------------------------ end card: the method on the left, right half free for the end screen

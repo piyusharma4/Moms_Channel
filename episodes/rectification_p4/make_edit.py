@@ -1,6 +1,6 @@
 """Writes edit.json for edit_audio.py. Cuts are in voice_clean.wav (source) seconds, mapped onto the reordered
-timeline (voice_ordered.wav) through order_map.json. Source times inside the teaser range exist twice (teaser + lesson);
-O() maps them to the lesson ("all") unless sec="teaser"."""
+timeline (voice_ordered.wav) through order_map.json (one section, "all", since v2 dropped the cold open).
+"""
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 OM = json.load(open(os.path.join(HERE, 'order_map.json')))['sections']
