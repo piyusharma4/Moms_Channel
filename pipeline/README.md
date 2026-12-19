@@ -125,3 +125,11 @@ as subjects need them.
   line "from he is taking"). That is fine: we use it for timing only, and Claude rewrites the words.
   Once real recordings arrive, try Sarvam Saaras or ElevenLabs Scribe on the same clip and keep the better one.
 - Fonts (Kalam, Poppins, Hind) are SIL Open Font License; see `engine/fonts/OFL-LICENSE.txt`.
+
+## Release to Drive (after every final render)
+The Chrome skills (`skills/`) read releases from Drive, so every finished video gets:
+1. A folder in **Mom's Channel / 01 Ready to Upload** (id `1GpZxAI5VefF64IRoCVmKUZrm6dMPei8e`) named `YYYY-MM-DD <Video>`.
+2. In it: `upload.txt` (format: see `episodes/rectification_p3` / the P3 Drive folder; sections TITLE, TITLE_B, TITLE_C, DESCRIPTION, TAGS, PLAYLIST, SETTINGS, SUBTITLES, END_SCREEN, CARDS, SCHEDULE, PINNED_COMMENT, PINNED_COMMENT_ANSWER, AFTER_LIVE), `thumbnail.jpg` and `captions.srt`.
+   - Upload them with the Drive connector as **plain files** (`disableConversionToGoogleType: true`). A markdown → Google Doc conversion mangles emojis.
+   - The mp4 is over the connector's ~7 MB limit, so the user adds it by hand.
+3. A row in **Video Tracker** (00 Channel HQ, id `1xqUVD2b6canK0Xzk9h9HoIzddCyrGUaywcJ9cA568eE`) with Maam approved = NO and Status "Ready - waiting for Ma'am".

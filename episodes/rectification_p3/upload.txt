@@ -1,0 +1,96 @@
+=== MAAM KI COPY UPLOAD FILE v1 ===
+VIDEO: Rectification of Errors Part 3
+TRACKER_ID: R3
+FILES: rectification_p3_FINAL.mp4 | thumbnail.jpg | captions.srt
+LENGTH: 4:42
+TYPE: long
+
+=== TITLE ===
+Rectification of Errors Class 11 | Suspense Account Part 3 in Hindi
+
+=== TITLE_B ===
+Overcast Undercast Trick | Rectification of Errors Part 3 | Class 11
+
+=== TITLE_C ===
+Trial Balance Match Nahi? Suspense A/c | Rectification Part 3
+
+=== DESCRIPTION ===
+Rectification of Errors (Part 3 of 4): Total ki galti (Type 3 / one-sided errors) aur Suspense Account, 7 examples step by step, aasaan Hinglish mein 📒
+Class 11 Accountancy (CBSE / State Boards): jab Sales Book, Purchases Book ya Return Books ka total galat ho jaaye (overcast ya undercast), Trial Balance match nahi karta. Farak Suspense Account mein jaata hai, aur ek direct entry se galti sudhar jaati hai. Ek simple trick se: overcast ➜ side ulti, undercast ➜ side wahi.
+
+⏱️ Chapters
+00:00 Type 3 errors: total ki galti, one-sided error, Suspense A/c
+00:32 Overcast vs Undercast: side ulti ya side wahi? (trick)
+01:07 Example 1: Sales Book overcast ₹2,000
+01:54 Example 2: Purchases Book overcast ₹1,000
+02:18 Example 3: Sales Book undercast ₹3,000
+02:46 Example 4: Purchases Book undercast ₹5,000
+03:05 Example 5: Sales Book totalled ₹4,000 short
+03:36 Example 6: Purchases Return Book overcast ₹6,000
+04:03 Example 7: Sales Return Book undercast ₹3,000
+04:26 Saare 7 answers (pause karke revise karo)
+
+📝 Yaad rakho
+1. Book ka total galat ➜ Type 3 (one-sided) error ➜ Trial Balance match nahi karta
+2. Correct / Wrong entry nahi banani, direct rectified entry
+3. Overcast (zyada) ➜ affected account ki side ulti 🔁
+4. Undercast / short (kam) ➜ affected account ki side wahi ✅
+5. Doosri side ➜ Suspense A/c
+
+▶️ Part 1 (Simple Errors): https://youtu.be/LQDi4HUjnyM
+▶️ Part 2 (Book Errors): <R2 link>
+Part 4 jald aa raha hai. Playlist save kar lo 📌
+
+──────────
+Ma'am ki Copy ✏️: Class 11-12 Accountancy, Business Studies, Economics aur Maths, 25+ saal ke teaching experience ke saath, aasaan Hinglish mein.
+Subscribe karo 🔔 taaki agla part miss na ho. Doubt ho toh comment mein likho, Ma'am padhti hain. 🙏
+
+#Class11Accountancy #RectificationOfErrors #SuspenseAccount
+
+=== TAGS ===
+rectification of errors,rectification of errors class 11,rectification of errors part 3,suspense account,suspense account class 11,overcast and undercast,one sided errors,errors of casting,rectification of errors in hindi,trial balance does not agree,class 11 accountancy,accountancy class 11 hindi,maam ki copy
+
+=== PLAYLIST ===
+Class 11 Accountancy: Rectification of Errors (put it below Part 2)
+
+=== SETTINGS ===
+Audience: No, it's not made for kids
+Paid promotion: No
+Altered or synthetic content: No
+Video language: Hindi
+Caption certification: None
+Category: Education
+License: Standard YouTube License; Allow embedding ON; Publish to subscriptions feed ON
+Shorts remixing: Allow video and audio remixing
+Comments: On; Hold potentially inappropriate comments for review; Sort by Newest
+Automatic chapters: leave ON
+
+=== SUBTITLES ===
+captions.srt | With timing | Hindi
+
+=== END_SCREEN ===
+Starts 4:26, runs to the end (4:42). Right half only (the left half has on-screen text).
+1. Video element: specific video = "Rectification of Errors Class 11 | Book Errors Part 2 in Hindi", upper right
+2. Subscribe element: right half, below the video tile
+
+=== CARDS ===
+0:30 | Playlist: Class 11 Accountancy: Rectification of Errors | Teaser: Part 1 & 2 yahan
+
+=== SCHEDULE ===
+6:00 PM IST on the day Ma'am approves (if she approves after 5 PM, publish right away)
+
+=== PINNED_COMMENT ===
+Practice karo 👇 Trick lagao aur rectified entry banao:
+"The Sales Return Book was overcast by ₹1,500."
+Apna answer comment mein likho. Ma'am check karengi ✅
+Hint: Sales Return normally kis side? Overcast hai toh... 🔁
+
+=== PINNED_COMMENT_ANSWER (do not post; for replying to students) ===
+Suspense A/c Dr. 1,500 / To Sales Return A/c 1,500
+
+=== AFTER_LIVE ===
+1. Part 2 (R2): end screen -> add a second video element = Part 3. Description: add this line above the "──────────" line:
+▶️ Part 3 (Suspense Account, Overcast / Undercast): <R3 link>
+2. Part 1 (R1): end screen video element -> Part 2 (if not done yet). Description: add the Part 2 and Part 3 links above the "──────────" line.
+3. Part 3 (R3): Test & Compare -> titles = TITLE, TITLE_B, TITLE_C (the thumbnail stays the same).
+=== END ===
