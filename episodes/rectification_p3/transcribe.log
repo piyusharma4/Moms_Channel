@@ -1,0 +1,56 @@
+[   0.9-   2.7] Rectification of Error
+[   2.7-   5.2] टाइफ 3 के अर्रर होते हैं
+[   5.2-   7.8] टोटल के mistake वाले अर्रर होते हैं
+[   7.8-  10.3] यह general entry की गलती नहीं है
+[  10.8-  14.4] ऐसे questions में हम correct और wrong entry नहीं बनाते हैं
+[  14.4-  17.1] direct rectified entry बनाते हैं
+[  17.1-  19.9] इन्हें हम one sided error भी कहते हैं
+[  19.9-  21.9] और अगर यह mistake हो गई हो
+[  21.9-  24.9] तो हमारा trial balance match नहीं करता
+[  24.9-  30.0] और trial balance को match करने के लिए हम उसमें suspense account लिख देते हैं
+[  30.0-  33.6] और general entry करके उस गलती को सुधार देते हैं
+[  34.3-  38.2] जो correct type के error हैं
+[  38.2-  42.1] इन्हें undercast या overcast वाले questions भी कहते हैं
+[  42.1-  44.5] अगर overcast हो गया हो
+[  45.7-  50.7] तो इसका मतलब है कि हमने total में ज्यादा लिख दिया है
+[  51.1-  56.1] तो हम affected account को general entry में reverse
+[  56.4-  58.9] साइड लेंगे और अगर undercast हुआ है
+[  58.9-  63.5] तो affected amount को same side दिखाएंगे यह बहुत important point है
+[  63.5-  67.4] कि अगर undercast लिखा है तो आपको same side दिखाना है
+[  67.4-  72.3] और अगर overcast लिखा है तो आपने side को reverse कर देना है
+[  72.3-  75.1] तो लिए example से समझ लेते है example number one
+[  75.1-  79.3] the sale book was overcast by rupees 2000
+[  80.1-  86.7] इसमें क्या हुआ कि sale book को हमने overcast कर दिया हमने उसको 2000 ज्यादा दिखा दिया
+[  86.7-  91.1] अब sale book पर effect पढ़ा है तो हम क्या करेंगे entry होगी
+[  91.1-  95.7] sales account debit to suspense account क्यों किया हमने इसे
+[  96.0- 101.9] sales account तो credit होता है पर debit क्यों किया क्यों कि इसमें overcast word लिखा हुआ था
+[ 101.9- 108.0] जब भी overcast होगा तो हमने जो भी affected account है उसको हमने reverse कर देना है
+[ 108.0- 114.1] हमारा जो sales account होता है यह हमेशा credit होता है but overcast word है इसलिए
+[ 114.1- 119.9] sales account debit to आप credit side क्या लिखें suspense account 2000 2000
+[ 121.1- 128.2] second the purchase book was overcast by rupees 1000 purchase book overcast होगी
+[ 128.2- 131.9] आप purchase book क्या होती है debit side लिखते हैं हम purchase को debit लिखते हैं
+[ 131.9- 139.2] but overcast है इसलिए purchase credit हो जाएगी और फिर debit side क्या बचेगा वो suspense account हो जाएगा
+[ 139.2- 144.7] तो entry बनेगी suspense account debit to purchase account 1000 1000
+[ 146.3- 155.3] third the sales book was undercast by rupees 3000 sales book को हमने undercast किया है कम दिखाया है 3000
+[ 155.9- 161.3] अगर sales book में 3000 कम दिखाया है तो मैंने बताया था कि जब भी undercast लिखा होता है
+[ 161.3- 170.3] तो हम same side लेते हैं हम उसको reverse नहीं करते इसलिए sales तो credit होगी अब debit में कोई क्या लिखना है suspense account
+[ 170.3- 174.8] तो entry बनेगी suspense account debit to sales account 3000
+[ 176.6- 185.5] next question number 4 the purchase book was undercast by rupees 5000 अब purchase book undercast हो गई
+[ 185.5- 190.2] अगर undercast लिखा है तो सीधा ही लेना है purchase को हम debit करते हैं
+[ 190.2- 195.7] debit ही करेंगे purchase account debit और credit किसको करना पड़ेगा suspense account
+[ 195.7- 205.7] next fifth example the sale book has been totaled of rupees 4000 short
+[ 205.7- 211.8] यहां लिखा है कि sale book को हमने 4000 total करते समय short ले लिया
+[ 211.8- 217.7] means short means वो ही undercast हो गया undercast है तो हमें same entry लेनी है
+[ 217.7- 219.2] कोई change नहीं करना
+[ 220.2- 224.4] होती है तो हम credit ही करेंगे तो sale credit होगी तो debit क्या होगा
+[ 224.4- 228.4] suspense suspense account debit to sales account 4000
+[ 232.3- 239.2] purchase return book overcast by rupees 6000 purchase return book overcast हो गई है
+[ 239.2- 243.6] purchase return book को हम क्या करते हैं credit करते हैं generally क्योंकि
+[ 243.6- 248.1] purchase is debit होती है purchase return credit होते हैं लेकिन वो overcast हो गई है
+[ 248.1- 249.5] तो हमें reverse करना पड़ेगा
+[ 250.2- 255.6] credit के बजाए हमें उसे debit side लेना पड़ेगा entry बनेगी purchase is return account
+[ 255.6- 257.7] debit to suspense account 6000
+[ 259.3- 267.9] seventh example sales return book undercast by rupees 3000 अब sales return book है वो undercast हो गई है
+[ 267.9- 273.8] undercast है तो same ही लेना है sales return book को हम कहां लेते है sales हमारी credit होती है
+[ 273.8- 280.2] sales return book हमारी debit होती है और बनेगी sales return account debit to suspense account 6000
+[ 280.2- 283.6] रूपी 3000 थैंक यू

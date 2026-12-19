@@ -1,0 +1,1216 @@
+{
+ "brand": "Ma'am ki Copy ✏️",
+ "topic": "Class 11 • Accountancy • Rectification of Errors • Part 3",
+ "captionWords": 8,
+ "css": "#stage { --capfs: 46px; } .tbl td { font-size: 36px; padding: 5px 22px; } .tbl th { font-size: 30px; padding: 8px 22px; }",
+ "duration": 282.27,
+ "scenes": [
+  {
+   "id": "intro",
+   "start": 0,
+   "end": 32.17,
+   "items": [
+    {
+     "type": "text",
+     "text": "Trial Balance **match nahi** ho raha? ⚖️🤔",
+     "font": "head",
+     "x": 960,
+     "y": 190,
+     "size": 76,
+     "t": -0.2,
+     "write": false,
+     "out": 3.67
+    },
+    {
+     "type": "text",
+     "text": "Part 3: **Type 3 Errors** 🧮",
+     "font": "head",
+     "x": 960,
+     "y": 190,
+     "size": 80,
+     "t": 3.87
+    },
+    {
+     "type": "card",
+     "title": "Total ki galti ➕",
+     "sub": "Book ka total galat",
+     "icon": "🧮",
+     "color": "blue",
+     "x": 130,
+     "y": 290,
+     "w": 800,
+     "h": 540,
+     "t": 4.44,
+     "tilt": -0.8,
+     "lines": [
+      {
+       "text": "Journal entry ki galti nahi",
+       "t": 7.04
+      },
+      {
+       "text": "Correct / Wrong entry __nahi__",
+       "t": 9.86
+      },
+      {
+       "text": "**Direct** rectified entry",
+       "t": 13.23
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "One-sided error ⚖️",
+     "sub": "Trial Balance match nahi karta",
+     "icon": "📒",
+     "color": "purple",
+     "x": 990,
+     "y": 290,
+     "w": 800,
+     "h": 540,
+     "t": 15.82,
+     "tilt": 0.8,
+     "hl": [
+      [
+       23.23,
+       28.13
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Farak ➜ **Suspense A/c** mein",
+       "t": 24.28
+      },
+      {
+       "text": "Journal entry se sudhaaro ✍️",
+       "t": 28.32
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "start": 32.17,
+   "end": 67.77,
+   "items": [
+    {
+     "type": "text",
+     "text": "Undercast ya Overcast? 🔍",
+     "font": "head",
+     "x": 960,
+     "y": 170,
+     "size": 72,
+     "t": 35.44
+    },
+    {
+     "type": "card",
+     "title": "OVERCAST ⬆️",
+     "sub": "total mein zyada likh diya",
+     "icon": "➕",
+     "color": "red",
+     "x": 130,
+     "y": 260,
+     "w": 800,
+     "h": 470,
+     "t": 39.1,
+     "tilt": -0.8,
+     "hl": [
+      [
+       39.1,
+       52.87
+      ],
+      [
+       63.16,
+       67.68
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Affected A/c ➜ side **reverse** 🔁",
+       "t": 47.75
+      },
+      {
+       "text": "Dr. tha ➜ **Cr.**  •  Cr. tha ➜ **Dr.**",
+       "t": 52.1
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "UNDERCAST ⬇️",
+     "sub": "total mein kam likh diya",
+     "icon": "➖",
+     "color": "green",
+     "x": 990,
+     "y": 260,
+     "w": 800,
+     "h": 470,
+     "t": 53.16,
+     "tilt": 0.8,
+     "hl": [
+      [
+       53.16,
+       57.87
+      ],
+      [
+       59.41,
+       63.16
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Affected A/c ➜ **same** side ✅",
+       "t": 54.99
+      },
+      {
+       "text": "Dr. tha ➜ **Dr.**  •  Cr. tha ➜ **Cr.**",
+       "t": 57.0
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Bahut important point ⭐",
+     "x": 960,
+     "y": 830,
+     "size": 48,
+     "color": "purple",
+     "rot": -2,
+     "slam": 0.5,
+     "t": 57.97
+    }
+   ]
+  },
+  {
+   "id": "ex1",
+   "start": 67.77,
+   "end": 114.09,
+   "items": [
+    {
+     "type": "question",
+     "num": 1,
+     "text": "The Sales Book was **overcast** by **₹2,000**.",
+     "galti": "Overcast ⬆️ ➜ side ulti 🔁",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 67.87,
+     "gt": 94.6,
+     "hl": [
+      [
+       70.56,
+       74.6
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Overcast = total **₹2,000 zyada** ⬆️",
+     "x": 960,
+     "y": 335,
+     "size": 54,
+     "t": 78.06
+    },
+    {
+     "type": "text",
+     "text": "Sales A/c normally **Cr.** ➜ overcast ➜ ulta ➜ **Dr.** 🔁",
+     "x": 960,
+     "y": 425,
+     "size": 54,
+     "t": 90.66
+    },
+    {
+     "type": "text",
+     "text": "Doosri side ➜ **Suspense A/c** 🧾",
+     "x": 960,
+     "y": 515,
+     "size": 54,
+     "t": 109.95
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 58,
+     "amtw": 210,
+     "t": 84.89,
+     "rows": [
+      {
+       "text": "Sales A/c ...Dr.",
+       "dr": "2,000",
+       "cr": "",
+       "indent": 0,
+       "t": 85.95,
+       "hl": [
+        [
+         90.66,
+         96.24
+        ],
+        [
+         107.84,
+         109.28
+        ]
+       ]
+      },
+      {
+       "text": "To Suspense A/c",
+       "dr": "",
+       "cr": "2,000",
+       "indent": 1,
+       "t": 87.97,
+       "hl": [
+        [
+         111.39,
+         113.32
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex2",
+   "start": 114.09,
+   "end": 138.13,
+   "items": [
+    {
+     "type": "question",
+     "num": 2,
+     "text": "The Purchases Book was **overcast** by **₹1,000**.",
+     "galti": "Overcast ⬆️ ➜ side ulti 🔁",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 114.57,
+     "gt": 125.91,
+     "hl": [
+      [
+       115.24,
+       119.18
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Overcast = total **₹1,000 zyada** ⬆️",
+     "x": 960,
+     "y": 335,
+     "size": 54,
+     "t": 119.18
+    },
+    {
+     "type": "text",
+     "text": "Purchases A/c normally **Dr.** ➜ overcast ➜ ulta ➜ **Cr.** 🔁",
+     "x": 960,
+     "y": 425,
+     "size": 54,
+     "t": 121.88
+    },
+    {
+     "type": "text",
+     "text": "Debit side bachi ➜ **Suspense A/c** 🧾",
+     "x": 960,
+     "y": 515,
+     "size": 54,
+     "t": 129.28
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 58,
+     "amtw": 210,
+     "t": 131.97,
+     "rows": [
+      {
+       "text": "Suspense A/c ...Dr.",
+       "dr": "1,000",
+       "cr": "",
+       "indent": 0,
+       "t": 133.13,
+       "hl": [
+        [
+         133.13,
+         134.18
+        ]
+       ]
+      },
+      {
+       "text": "To Purchases A/c",
+       "dr": "",
+       "cr": "1,000",
+       "indent": 1,
+       "t": 134.57,
+       "hl": [
+        [
+         134.57,
+         136.01
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex3",
+   "start": 138.13,
+   "end": 166.96,
+   "items": [
+    {
+     "type": "question",
+     "num": 3,
+     "text": "The Sales Book was **undercast** by **₹3,000**.",
+     "galti": "Undercast ⬇️ ➜ side wahi ✅",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 138.59,
+     "gt": 151.86,
+     "hl": [
+      [
+       139.26,
+       142.63
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Undercast = total **₹3,000 kam** ⬇️",
+     "x": 960,
+     "y": 335,
+     "size": 54,
+     "t": 145.8
+    },
+    {
+     "type": "text",
+     "text": "Sales A/c normally **Cr.** ➜ undercast ➜ **Cr.** hi ✅",
+     "x": 960,
+     "y": 425,
+     "size": 54,
+     "t": 156.67
+    },
+    {
+     "type": "text",
+     "text": "Debit side ➜ **Suspense A/c** 🧾",
+     "x": 960,
+     "y": 515,
+     "size": 54,
+     "t": 159.55
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 58,
+     "amtw": 210,
+     "t": 161.67,
+     "rows": [
+      {
+       "text": "Suspense A/c ...Dr.",
+       "dr": "3,000",
+       "cr": "",
+       "indent": 0,
+       "t": 162.73,
+       "hl": [
+        [
+         162.73,
+         163.59
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "3,000",
+       "indent": 1,
+       "t": 163.69,
+       "hl": [
+        [
+         163.69,
+         165.8
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex4",
+   "start": 166.96,
+   "end": 185.2,
+   "items": [
+    {
+     "type": "question",
+     "num": 4,
+     "text": "The Purchases Book was **undercast** by **₹5,000**.",
+     "galti": "Undercast ⬇️ ➜ side wahi ✅",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 166.96,
+     "gt": 176.4,
+     "hl": [
+      [
+       169.1,
+       173.04
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Undercast = total **₹5,000 kam** ⬇️",
+     "x": 960,
+     "y": 335,
+     "size": 54,
+     "t": 174.58
+    },
+    {
+     "type": "text",
+     "text": "Purchases A/c normally **Dr.** ➜ undercast ➜ **Dr.** hi ✅",
+     "x": 960,
+     "y": 425,
+     "size": 54,
+     "t": 178.33
+    },
+    {
+     "type": "text",
+     "text": "Credit side ➜ **Suspense A/c** 🧾",
+     "x": 960,
+     "y": 515,
+     "size": 54,
+     "t": 183.04
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 58,
+     "amtw": 210,
+     "t": 180.73,
+     "rows": [
+      {
+       "text": "Purchases A/c ...Dr.",
+       "dr": "5,000",
+       "cr": "",
+       "indent": 0,
+       "t": 181.12,
+       "hl": [
+        [
+         181.12,
+         182.37
+        ]
+       ]
+      },
+      {
+       "text": "To Suspense A/c",
+       "dr": "",
+       "cr": "5,000",
+       "indent": 1,
+       "t": 184.39
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex5",
+   "start": 185.2,
+   "end": 216.5,
+   "items": [
+    {
+     "type": "question",
+     "num": 5,
+     "text": "The Sales Book was totalled **₹4,000 short**.",
+     "galti": "Short = Undercast ⬇️ ➜ side wahi ✅",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 185.25,
+     "gt": 200.62,
+     "hl": [
+      [
+       187.76,
+       193.53
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Short** = total **kam** = **Undercast** ⬇️",
+     "x": 960,
+     "y": 335,
+     "size": 54,
+     "t": 199.86
+    },
+    {
+     "type": "text",
+     "text": "Sales A/c normally **Cr.** ➜ **Cr.** hi ✅",
+     "x": 960,
+     "y": 425,
+     "size": 54,
+     "t": 206.97
+    },
+    {
+     "type": "text",
+     "text": "Debit side ➜ **Suspense A/c** 🧾",
+     "x": 960,
+     "y": 515,
+     "size": 54,
+     "t": 211.11
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 58,
+     "amtw": 210,
+     "t": 211.97,
+     "rows": [
+      {
+       "text": "Suspense A/c ...Dr.",
+       "dr": "4,000",
+       "cr": "",
+       "indent": 0,
+       "t": 211.98,
+       "hl": [
+        [
+         211.98,
+         213.51
+        ]
+       ]
+      },
+      {
+       "text": "To Sales A/c",
+       "dr": "",
+       "cr": "4,000",
+       "indent": 1,
+       "t": 213.61,
+       "hl": [
+        [
+         213.61,
+         215.44
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex6",
+   "start": 216.5,
+   "end": 243.62,
+   "items": [
+    {
+     "type": "question",
+     "num": 6,
+     "text": "The Purchases Return Book was **overcast** by **₹6,000**.",
+     "galti": "Overcast ⬆️ ➜ side ulti 🔁",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 216.65,
+     "gt": 232.62,
+     "hl": [
+      [
+       218.48,
+       222.33
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Overcast = total **₹6,000 zyada** ⬆️",
+     "x": 960,
+     "y": 335,
+     "size": 54,
+     "t": 223.77
+    },
+    {
+     "type": "text",
+     "text": "Purchases Return A/c normally **Cr.** ➜ overcast ➜ **Dr.** 🔁",
+     "x": 960,
+     "y": 425,
+     "size": 54,
+     "t": 226.85
+    },
+    {
+     "type": "text",
+     "text": "Credit side ➜ **Suspense A/c** 🧾",
+     "x": 960,
+     "y": 515,
+     "size": 54,
+     "t": 241.17
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 58,
+     "amtw": 210,
+     "t": 238.48,
+     "rows": [
+      {
+       "text": "Purchases Return A/c ...Dr.",
+       "dr": "6,000",
+       "cr": "",
+       "indent": 0,
+       "t": 239.54,
+       "hl": [
+        [
+         239.54,
+         241.17
+        ]
+       ]
+      },
+      {
+       "text": "To Suspense A/c",
+       "dr": "",
+       "cr": "6,000",
+       "indent": 1,
+       "t": 241.27,
+       "hl": [
+        [
+         241.27,
+         242.9
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex7",
+   "start": 243.62,
+   "end": 266.27,
+   "items": [
+    {
+     "type": "question",
+     "num": 7,
+     "text": "The Sales Return Book was **undercast** by **₹3,000**.",
+     "galti": "Undercast ⬇️ ➜ side wahi ✅",
+     "x": 90,
+     "y": 84,
+     "w": 1740,
+     "t": 243.62,
+     "gt": 251.66,
+     "hl": [
+      [
+       244.54,
+       248.0
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Undercast = total **₹3,000 kam** ⬇️",
+     "x": 960,
+     "y": 335,
+     "size": 54,
+     "t": 250.5
+    },
+    {
+     "type": "text",
+     "text": "Sales Return A/c normally **Dr.** ➜ undercast ➜ **Dr.** hi ✅",
+     "x": 960,
+     "y": 425,
+     "size": 54,
+     "t": 257.33
+    },
+    {
+     "type": "text",
+     "text": "Credit side ➜ **Suspense A/c** 🧾",
+     "x": 960,
+     "y": 515,
+     "size": 54,
+     "t": 261.85
+    },
+    {
+     "type": "jbox",
+     "title": "🛠️ Rectified entry  (answer)",
+     "color": "blue",
+     "x": 240,
+     "y": 604,
+     "w": 1440,
+     "fs": 58,
+     "amtw": 210,
+     "t": 259.74,
+     "rows": [
+      {
+       "text": "Sales Return A/c ...Dr.",
+       "dr": "3,000",
+       "cr": "",
+       "indent": 0,
+       "t": 260.41,
+       "hl": [
+        [
+         260.41,
+         261.75
+        ]
+       ]
+      },
+      {
+       "text": "To Suspense A/c",
+       "dr": "",
+       "cr": "3,000",
+       "indent": 1,
+       "t": 261.85,
+       "hl": [
+        [
+         261.85,
+         264.35
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 266.46999999999997,
+   "end": 282.27,
+   "items": [
+    {
+     "type": "text",
+     "text": "Part 3 ✅ Saare 7 answers 📝",
+     "font": "head",
+     "x": 620,
+     "y": 150,
+     "size": 60,
+     "t": 266.57
+    },
+    {
+     "type": "table",
+     "x": 50,
+     "y": 215,
+     "cols": [
+      "#",
+      "Galti",
+      "Rectified entry"
+     ],
+     "colW": [
+      60,
+      520,
+      560
+     ],
+     "rows": [
+      [
+       [
+        "1",
+        267.07
+       ],
+       [
+        "Sales Book overcast ₹2,000",
+        267.07
+       ],
+       [
+        "Sales Dr. / To Suspense",
+        267.27,
+        "blue"
+       ]
+      ],
+      [
+       [
+        "2",
+        267.46999999999997
+       ],
+       [
+        "Purchases Book overcast ₹1,000",
+        267.46999999999997
+       ],
+       [
+        "Suspense Dr. / To Purchases",
+        267.66999999999996,
+        "blue"
+       ]
+      ],
+      [
+       [
+        "3",
+        267.87
+       ],
+       [
+        "Sales Book undercast ₹3,000",
+        267.87
+       ],
+       [
+        "Suspense Dr. / To Sales",
+        268.07,
+        "blue"
+       ]
+      ],
+      [
+       [
+        "4",
+        268.27
+       ],
+       [
+        "Purchases Book undercast ₹5,000",
+        268.27
+       ],
+       [
+        "Purchases Dr. / To Suspense",
+        268.46999999999997,
+        "blue"
+       ]
+      ],
+      [
+       [
+        "5",
+        268.67
+       ],
+       [
+        "Sales Book ₹4,000 short",
+        268.67
+       ],
+       [
+        "Suspense Dr. / To Sales",
+        268.87,
+        "blue"
+       ]
+      ],
+      [
+       [
+        "6",
+        269.07
+       ],
+       [
+        "Purchases Return overcast ₹6,000",
+        269.07
+       ],
+       [
+        "Purchases Return Dr. / To Suspense",
+        269.27,
+        "blue"
+       ]
+      ],
+      [
+       [
+        "7",
+        269.46999999999997
+       ],
+       [
+        "Sales Return undercast ₹3,000",
+        269.46999999999997
+       ],
+       [
+        "Sales Return Dr. / To Suspense",
+        269.66999999999996,
+        "blue"
+       ]
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Overcast ➜ side ulti 🔁  •  Undercast ➜ side wahi ✅",
+     "x": 620,
+     "y": 880,
+     "size": 40,
+     "color": "purple",
+     "t": 270.46999999999997
+    },
+    {
+     "type": "text",
+     "text": "Part 2 dekho 👉  •  Part 4 jald 🔔",
+     "font": "head",
+     "x": 620,
+     "y": 960,
+     "size": 44,
+     "color": "red",
+     "t": 271.07
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.31,
+   "e": 4.35,
+   "text": "Rectification of Errors: **Type 3** ke errors hote hain,"
+  },
+  {
+   "s": 4.44,
+   "e": 6.94,
+   "text": "**total** ki mistake wale errors."
+  },
+  {
+   "s": 6.94,
+   "e": 9.28,
+   "text": "Ye journal entry ki galti nahi hai."
+  },
+  {
+   "s": 9.67,
+   "e": 13.13,
+   "text": "Aise questions mein hum __correct aur wrong entry nahi__ banate,"
+  },
+  {
+   "s": 13.13,
+   "e": 15.73,
+   "text": "**direct rectified entry** banate hain."
+  },
+  {
+   "s": 15.73,
+   "e": 18.42,
+   "text": "Inhe hum **one-sided error** bhi kehte hain."
+  },
+  {
+   "s": 18.42,
+   "e": 23.23,
+   "text": "Aur agar ye mistake ho gayi ho, toh hamara **Trial Balance match nahi** karta."
+  },
+  {
+   "s": 23.23,
+   "e": 28.13,
+   "text": "Trial Balance ko match karne ke liye hum usmein **Suspense Account** likh dete hain,"
+  },
+  {
+   "s": 28.13,
+   "e": 31.59,
+   "text": "aur journal entry karke us galti ko sudhaar dete hain."
+  },
+  {
+   "s": 32.26,
+   "e": 35.35,
+   "text": "Jo is type ke errors hain,"
+  },
+  {
+   "s": 35.35,
+   "e": 39.1,
+   "text": "inhe **undercast** ya **overcast** wale questions bhi kehte hain."
+  },
+  {
+   "s": 39.1,
+   "e": 41.4,
+   "text": "Agar **overcast** ho gaya ho,"
+  },
+  {
+   "s": 42.56,
+   "e": 47.37,
+   "text": "toh iska matlab hai ki humne total mein **zyada** likh diya hai."
+  },
+  {
+   "s": 47.75,
+   "e": 52.87,
+   "text": "Toh hum affected account ko journal entry mein **reverse side** lenge."
+  },
+  {
+   "s": 53.16,
+   "e": 57.87,
+   "text": "Aur agar **undercast** hua hai, toh affected amount ko **same side** dikhayenge."
+  },
+  {
+   "s": 57.97,
+   "e": 59.31,
+   "text": "Ye bahut **important point** hai:"
+  },
+  {
+   "s": 59.41,
+   "e": 63.16,
+   "text": "agar **undercast** likha hai, toh aapko **same side** dikhana hai,"
+  },
+  {
+   "s": 63.16,
+   "e": 67.77,
+   "text": "aur agar **overcast** likha hai, toh aapne side ko **reverse** kar dena hai."
+  },
+  {
+   "s": 67.87,
+   "e": 70.47,
+   "text": "Toh chaliye, example se samajh lete hain. **Example number 1**:"
+  },
+  {
+   "s": 70.56,
+   "e": 74.6,
+   "text": "The Sales Book was **overcast** by ₹2,000."
+  },
+  {
+   "s": 75.37,
+   "e": 81.62,
+   "text": "Isme kya hua ki Sales Book ko humne overcast kar diya: humne usko **2,000 zyada** dikha diya."
+  },
+  {
+   "s": 81.72,
+   "e": 85.85,
+   "text": "Ab Sales Book par effect pada hai, toh hum kya karenge? Entry hogi:"
+  },
+  {
+   "s": 85.95,
+   "e": 90.37,
+   "text": "**Sales A/c Dr. To Suspense A/c**. Kyun kiya humne ise?"
+  },
+  {
+   "s": 90.66,
+   "e": 96.24,
+   "text": "Sales account toh __credit__ hota hai, par **debit** kyun kiya? Kyunki isme **overcast** word likha hua tha."
+  },
+  {
+   "s": 96.33,
+   "e": 102.1,
+   "text": "Jab bhi overcast hoga, toh jo bhi affected account hai, usko humne **reverse** kar dena hai."
+  },
+  {
+   "s": 102.2,
+   "e": 107.74,
+   "text": "Hamara Sales account hamesha credit hota hai, but overcast word hai, isliye"
+  },
+  {
+   "s": 107.84,
+   "e": 113.41,
+   "text": "**Sales A/c Dr.**, aur credit side kya likhein? **Suspense A/c**: 2,000, 2,000."
+  },
+  {
+   "s": 114.57,
+   "e": 121.3,
+   "text": "**Second**: The Purchases Book was **overcast** by ₹1,000. Purchases Book overcast hogi."
+  },
+  {
+   "s": 121.39,
+   "e": 124.95,
+   "text": "Purchases ko hum **debit** side likhte hain,"
+  },
+  {
+   "s": 124.95,
+   "e": 131.97,
+   "text": "but overcast hai, isliye Purchases **credit** ho jaayegi. Debit side kya bachega? **Suspense account**."
+  },
+  {
+   "s": 131.97,
+   "e": 137.26,
+   "text": "Toh entry banegi: **Suspense A/c Dr. To Purchases A/c**, 1,000, 1,000."
+  },
+  {
+   "s": 138.59,
+   "e": 147.25,
+   "text": "**Third**: The Sales Book was **undercast** by ₹3,000. Sales Book ko humne **kam** dikhaya hai."
+  },
+  {
+   "s": 147.82,
+   "e": 153.01,
+   "text": "Agar Sales Book mein 3,000 kam dikhaya hai, toh maine bataya tha: jab bhi undercast likha hota hai,"
+  },
+  {
+   "s": 153.01,
+   "e": 156.57,
+   "text": "toh hum **same side** lete hain, usko reverse nahi karte."
+  },
+  {
+   "s": 156.67,
+   "e": 161.57,
+   "text": "Isliye Sales toh **credit** hogi. Ab debit mein kya likhna hai? **Suspense account**."
+  },
+  {
+   "s": 161.67,
+   "e": 166.0,
+   "text": "Toh entry banegi: **Suspense A/c Dr. To Sales A/c**, 3,000."
+  },
+  {
+   "s": 166.96,
+   "e": 175.35,
+   "text": "Next, **question number 4**: The Purchases Book was **undercast** by ₹5,000."
+  },
+  {
+   "s": 175.44,
+   "e": 181.02,
+   "text": "Agar undercast likha hai toh **seedha** hi lena hai: Purchases ko hum debit karte hain, debit hi karenge."
+  },
+  {
+   "s": 181.12,
+   "e": 185.15,
+   "text": "**Purchases A/c Dr.**, aur credit kisko karna padega? **Suspense account**."
+  },
+  {
+   "s": 185.25,
+   "e": 194.11,
+   "text": "Next, **fifth example**: The Sales Book has been totalled ₹4,000 **short**."
+  },
+  {
+   "s": 194.21,
+   "e": 199.76,
+   "text": "Yahan likha hai ki Sales Book ko humne total karte samay 4,000 **short** le liya."
+  },
+  {
+   "s": 199.86,
+   "e": 206.68,
+   "text": "**Short** means wahi **undercast** ho gaya. Undercast hai toh **same** entry leni hai, koi change nahi karna."
+  },
+  {
+   "s": 206.97,
+   "e": 211.78,
+   "text": "Sales Book hamari **credit** hoti hai, toh hum credit hi karenge. Toh debit kya hoga?"
+  },
+  {
+   "s": 211.97,
+   "e": 215.44,
+   "text": "**Suspense A/c Dr. To Sales A/c**, 4,000."
+  },
+  {
+   "s": 216.65,
+   "e": 225.02,
+   "text": "**Sixth**: Purchases Return Book **overcast** by ₹6,000."
+  },
+  {
+   "s": 225.12,
+   "e": 231.56,
+   "text": "Purchases Return ko hum generally **credit** karte hain: Purchases debit hoti hai, Purchases Return credit."
+  },
+  {
+   "s": 231.75,
+   "e": 238.29,
+   "text": "Lekin wo overcast ho gayi hai, toh humein **reverse** karna padega: credit ke bajaye **debit** side lena padega."
+  },
+  {
+   "s": 238.48,
+   "e": 242.9,
+   "text": "Entry banegi: **Purchases Return A/c Dr. To Suspense A/c**, 6,000."
+  },
+  {
+   "s": 243.62,
+   "e": 248.0,
+   "text": "**Seventh example**: Sales Return Book **undercast** by ₹3,000."
+  },
+  {
+   "s": 248.1,
+   "e": 253.58,
+   "text": "Ab Sales Return Book undercast ho gayi hai. Undercast hai toh **same** hi lena hai."
+  },
+  {
+   "s": 253.68,
+   "e": 259.64,
+   "text": "Sales hamari credit hoti hai, toh Sales Return Book hamari **debit** hoti hai."
+  },
+  {
+   "s": 259.74,
+   "e": 264.35,
+   "text": "Aur banegi: **Sales Return A/c Dr. To Suspense A/c**, ₹3,000."
+  },
+  {
+   "s": 264.45,
+   "e": 266.27,
+   "text": "Thank you."
+  }
+ ]
+}

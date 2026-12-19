@@ -1,0 +1,212 @@
+1
+00:00:00,310 --> 00:00:04,350
+Rectification of Errors: Type 3 ke errors hote hain,
+
+2
+00:00:04,440 --> 00:00:06,940
+total ki mistake wale errors.
+
+3
+00:00:06,940 --> 00:00:09,280
+Ye journal entry ki galti nahi hai.
+
+4
+00:00:09,670 --> 00:00:13,130
+Aise questions mein hum correct aur wrong entry nahi banate,
+
+5
+00:00:13,130 --> 00:00:15,730
+direct rectified entry banate hain.
+
+6
+00:00:15,730 --> 00:00:18,420
+Inhe hum one-sided error bhi kehte hain.
+
+7
+00:00:18,420 --> 00:00:23,230
+Aur agar ye mistake ho gayi ho, toh hamara Trial Balance match nahi karta.
+
+8
+00:00:23,230 --> 00:00:28,130
+Trial Balance ko match karne ke liye hum usmein Suspense Account likh dete hain,
+
+9
+00:00:28,130 --> 00:00:31,590
+aur journal entry karke us galti ko sudhaar dete hain.
+
+10
+00:00:32,260 --> 00:00:35,350
+Jo is type ke errors hain,
+
+11
+00:00:35,350 --> 00:00:39,100
+inhe undercast ya overcast wale questions bhi kehte hain.
+
+12
+00:00:39,100 --> 00:00:41,400
+Agar overcast ho gaya ho,
+
+13
+00:00:42,560 --> 00:00:47,370
+toh iska matlab hai ki humne total mein zyada likh diya hai.
+
+14
+00:00:47,750 --> 00:00:52,870
+Toh hum affected account ko journal entry mein reverse side lenge.
+
+15
+00:00:53,160 --> 00:00:57,870
+Aur agar undercast hua hai, toh affected amount ko same side dikhayenge.
+
+16
+00:00:57,970 --> 00:00:59,310
+Ye bahut important point hai:
+
+17
+00:00:59,410 --> 00:01:03,160
+agar undercast likha hai, toh aapko same side dikhana hai,
+
+18
+00:01:03,160 --> 00:01:07,770
+aur agar overcast likha hai, toh aapne side ko reverse kar dena hai.
+
+19
+00:01:07,870 --> 00:01:10,470
+Toh chaliye, example se samajh lete hain. Example number 1:
+
+20
+00:01:10,560 --> 00:01:14,600
+The Sales Book was overcast by ₹2,000.
+
+21
+00:01:15,370 --> 00:01:21,620
+Isme kya hua ki Sales Book ko humne overcast kar diya: humne usko 2,000 zyada dikha diya.
+
+22
+00:01:21,720 --> 00:01:25,850
+Ab Sales Book par effect pada hai, toh hum kya karenge? Entry hogi:
+
+23
+00:01:25,950 --> 00:01:30,370
+Sales A/c Dr. To Suspense A/c. Kyun kiya humne ise?
+
+24
+00:01:30,660 --> 00:01:36,240
+Sales account toh credit hota hai, par debit kyun kiya? Kyunki isme overcast word likha hua tha.
+
+25
+00:01:36,330 --> 00:01:42,100
+Jab bhi overcast hoga, toh jo bhi affected account hai, usko humne reverse kar dena hai.
+
+26
+00:01:42,200 --> 00:01:47,740
+Hamara Sales account hamesha credit hota hai, but overcast word hai, isliye
+
+27
+00:01:47,840 --> 00:01:53,410
+Sales A/c Dr., aur credit side kya likhein? Suspense A/c: 2,000, 2,000.
+
+28
+00:01:54,570 --> 00:02:01,300
+Second: The Purchases Book was overcast by ₹1,000. Purchases Book overcast hogi.
+
+29
+00:02:01,390 --> 00:02:04,950
+Purchases ko hum debit side likhte hain,
+
+30
+00:02:04,950 --> 00:02:11,970
+but overcast hai, isliye Purchases credit ho jaayegi. Debit side kya bachega? Suspense account.
+
+31
+00:02:11,970 --> 00:02:17,260
+Toh entry banegi: Suspense A/c Dr. To Purchases A/c, 1,000, 1,000.
+
+32
+00:02:18,590 --> 00:02:27,250
+Third: The Sales Book was undercast by ₹3,000. Sales Book ko humne kam dikhaya hai.
+
+33
+00:02:27,820 --> 00:02:33,010
+Agar Sales Book mein 3,000 kam dikhaya hai, toh maine bataya tha: jab bhi undercast likha hota hai,
+
+34
+00:02:33,010 --> 00:02:36,570
+toh hum same side lete hain, usko reverse nahi karte.
+
+35
+00:02:36,670 --> 00:02:41,570
+Isliye Sales toh credit hogi. Ab debit mein kya likhna hai? Suspense account.
+
+36
+00:02:41,670 --> 00:02:46,000
+Toh entry banegi: Suspense A/c Dr. To Sales A/c, 3,000.
+
+37
+00:02:46,960 --> 00:02:55,350
+Next, question number 4: The Purchases Book was undercast by ₹5,000.
+
+38
+00:02:55,440 --> 00:03:01,020
+Agar undercast likha hai toh seedha hi lena hai: Purchases ko hum debit karte hain, debit hi karenge.
+
+39
+00:03:01,120 --> 00:03:05,150
+Purchases A/c Dr., aur credit kisko karna padega? Suspense account.
+
+40
+00:03:05,250 --> 00:03:14,110
+Next, fifth example: The Sales Book has been totalled ₹4,000 short.
+
+41
+00:03:14,210 --> 00:03:19,760
+Yahan likha hai ki Sales Book ko humne total karte samay 4,000 short le liya.
+
+42
+00:03:19,860 --> 00:03:26,680
+Short means wahi undercast ho gaya. Undercast hai toh same entry leni hai, koi change nahi karna.
+
+43
+00:03:26,970 --> 00:03:31,780
+Sales Book hamari credit hoti hai, toh hum credit hi karenge. Toh debit kya hoga?
+
+44
+00:03:31,970 --> 00:03:35,440
+Suspense A/c Dr. To Sales A/c, 4,000.
+
+45
+00:03:36,650 --> 00:03:45,020
+Sixth: Purchases Return Book overcast by ₹6,000.
+
+46
+00:03:45,120 --> 00:03:51,560
+Purchases Return ko hum generally credit karte hain: Purchases debit hoti hai, Purchases Return credit.
+
+47
+00:03:51,750 --> 00:03:58,290
+Lekin wo overcast ho gayi hai, toh humein reverse karna padega: credit ke bajaye debit side lena padega.
+
+48
+00:03:58,480 --> 00:04:02,900
+Entry banegi: Purchases Return A/c Dr. To Suspense A/c, 6,000.
+
+49
+00:04:03,620 --> 00:04:08,000
+Seventh example: Sales Return Book undercast by ₹3,000.
+
+50
+00:04:08,100 --> 00:04:13,580
+Ab Sales Return Book undercast ho gayi hai. Undercast hai toh same hi lena hai.
+
+51
+00:04:13,680 --> 00:04:19,640
+Sales hamari credit hoti hai, toh Sales Return Book hamari debit hoti hai.
+
+52
+00:04:19,740 --> 00:04:24,350
+Aur banegi: Sales Return A/c Dr. To Suspense A/c, ₹3,000.
+
+53
+00:04:24,450 --> 00:04:26,270
+Thank you.
+

@@ -1,0 +1,13 @@
+{
+ "cuts": [
+  [
+   223.82,
+   224.2,
+   "stutter: 'suspense, suspense account' - keep one 'suspense account'"
+  ]
+ ],
+ "max_pause": 0.4,
+ "min_pause": 0.55,
+ "tempo": 1.04,
+ "silence_below": -24
+}
