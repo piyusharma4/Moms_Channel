@@ -1,4 +1,4 @@
-# Rectification of Errors: 3 Shorts, with upload sheets
+# Rectification of Errors: Shorts, with upload sheets
 
 All three Shorts are cut from the approved long videos, in Ma'am's own voice; no new words were added.
 **Ma'am should watch all three once (2 minutes in total) and OK the practice questions on the end cards before they go up.**
@@ -140,7 +140,21 @@ PINNED COMMENT
 ```
 **Answer:** Type 1. No "Book" is mentioned; it's the wrong person's account, like Ram/Raman in Part 1. **Ma'am, please confirm this follows your classification.**
 
-## Settings (the same for all three)
+## Short 4: Overcast ya Undercast? Ek rule (`s04_overcast/s04_overcast.mp4`, 0:32)
+
+This comes from the 19 Dec analytics review (Strategy Log action 1). It's cut from Part 3, 0:39–1:08 of the source recording, which is her rule explanation.
+
+**On screen:**
+- **Hook:** "Overcast ya Undercast? 🤔 Bas **1 rule** yaad karo ✅"
+- **Cards:**
+  - OVERCAST ⬆️ ➜ side **ulti** 🔁
+  - UNDERCAST ⬇️ ➜ side **wahi** ✅
+- **End card:** "Purchases Book **overcast** by ₹1,500 ⬆️ Rectified entry? 🤔 Comment karo 💬"
+
+All copy (title, description, related video, pinned comment, schedule **Mon 21 Dec 6 PM IST**) is in `s04_overcast/upload.txt`, and the same file is in Drive → 01 Ready to Upload → `2026-12-21 Short RS4 Overcast`.
+**Answer:** Suspense A/c Dr. 1,500 / To Purchases A/c 1,500.
+
+## Settings (the same for all Shorts)
 | Setting | Choose |
 |---|---|
 | Audience | No, it's not made for kids |

@@ -1,0 +1,95 @@
+=== MAAM KI COPY UPLOAD FILE v1 ===
+VIDEO: Rectification of Errors Part 4
+TRACKER_ID: R4
+FILES: rectification_p4_FINAL.mp4 | thumbnail.jpg | captions.srt
+LENGTH: 8:10
+TYPE: long
+
+=== TITLE ===
+Rectification of Errors Class 11 | Two-Sided Errors Part 4 in Hindi
+
+=== TITLE_B ===
+Galti ₹15,000, Entry ₹30,000? | Rectification of Errors Part 4 | Class 11
+
+=== TITLE_C ===
+Suspense A/c 4-Step Trick | Rectification of Errors Part 4 | Class 11
+
+=== DESCRIPTION ===
+Rectification of Errors (Part 4 of 4): Type 4 errors, jahan naam bhi galat, amount bhi galat, aur Trial Balance bhi match nahi karta. 4 examples step by step, aasaan Hinglish mein 📒
+Class 11 Accountancy (CBSE / State Boards): Correct entry aur Wrong entry banao, common hatao, correct ki side wahi aur wrong ki side ulti, aur bacha hua farak Suspense Account mein. Isi ek tareeke se har Type 4 question solve ho jaata hai.
+
+⏱️ Chapters
+00:00 Type 4 errors: Trial Balance bhi match nahi karta
+00:43 Type 4 ka 4-step tareeka (copy-pen nikaalo ✍️)
+00:57 Example 1: Preeti ko ₹2,800 paid, Jyoti debited ₹2,000
+02:51 Example 2: Mohan ki sale Sohan mein ₹200 post hui
+04:05 Example 3: Discount ₹50 Cash Book mein likha hi nahi
+06:02 Example 4: IOC se ₹15,000 mile, IOC debit ho gaya
+07:54 Recap: 4 steps yaad rakho
+
+📝 Yaad rakho (Type 4)
+1. Correct ✅ entry aur Wrong ❌ entry dono banao
+2. Jo dono mein common hai, use hata do ✂️
+3. Correct entry ka account ➜ side wahi • Wrong entry ka account ➜ side ulti 🔁
+4. Dr. aur Cr. ka bacha hua farak ➜ Suspense A/c ⚖️
+
+▶️ Part 1 (Simple Errors): https://youtu.be/LQDi4HUjnyM
+▶️ Part 2 (Book Errors): https://youtu.be/zgody9cROUc
+▶️ Part 3 (Suspense A/c, Overcast / Undercast): https://youtu.be/_Id5-I9Wymk
+Series complete ✅ Poori playlist save kar lo 📌
+
+──────────
+Ma'am ki Copy ✏️: Class 11-12 Accountancy, Business Studies, Economics aur Maths, 25+ saal ke teaching experience ke saath, aasaan Hinglish mein.
+Subscribe karo 🔔 taaki agla chapter miss na ho. Doubt ho toh comment mein likho, Ma'am padhti hain. 🙏
+
+#Class11Accountancy #RectificationOfErrors #SuspenseAccount
+
+=== TAGS ===
+rectification of errors,rectification of errors class 11,rectification of errors part 4,two sided errors,suspense account,suspense account class 11,rectification of errors suspense account,errors affecting two accounts,rectification of errors in hindi,trial balance does not agree,class 11 accountancy,accountancy class 11 hindi,maam ki copy
+
+=== PLAYLIST ===
+Class 11 Accountancy: Rectification of Errors (put it below Part 3)
+
+=== SETTINGS ===
+Audience: No, it's not made for kids
+Paid promotion: No
+Altered or synthetic content: No
+Video language: Hindi
+Caption certification: None
+Category: Education
+License: Standard YouTube License; Allow embedding ON; Publish to subscriptions feed ON
+Shorts remixing: Allow video and audio remixing
+Comments: On; Hold potentially inappropriate comments for review; Sort by Newest
+Automatic chapters: leave ON
+
+=== SUBTITLES ===
+captions.srt | With timing | Hindi
+
+=== END_SCREEN ===
+Starts 7:54, runs to the end (8:10). Right half only (the left half has the recap card).
+1. Playlist element: "Class 11 Accountancy: Rectification of Errors", upper right
+2. Subscribe element: right half, below the playlist tile
+
+=== CARDS ===
+0:20 | Playlist: Class 11 Accountancy: Rectification of Errors | Teaser: Type 1, 2, 3 yahan
+
+=== SCHEDULE ===
+Sunday 20 Dec 2026, 6:00 PM IST (only once the Tracker says Maam approved = YES). If she approves after 5 PM on the 20th, schedule for 6:00 PM IST the next day.
+
+=== PINNED_COMMENT ===
+Practice karo 👇 4 steps lagao aur rectified entry banao:
+"Cash paid to Ravi ₹1,500 was debited to Kavi's account as ₹1,050."
+Apna answer comment mein likho. Ma'am check karengi ✅
+Hint: common kya hai? Farak kahan jaayega? ⚖️
+
+=== PINNED_COMMENT_ANSWER (do not post; for replying to students) ===
+Ravi's A/c Dr. 1,500 / To Kavi's A/c 1,050 / To Suspense A/c 450
+
+=== AFTER_LIVE ===
+1. Part 3 (R3): end screen -> add a video element = Part 4. Description: replace the line "Part 4 jald aa raha hai. Playlist save kar lo 📌" with:
+▶️ Part 4 (Two-Sided Errors): <R4 link>
+Series complete ✅ Poori playlist save kar lo 📌
+2. Part 1 (R1) and Part 2 (R2): description -> add this line above the "──────────" line:
+▶️ Part 4 (Two-Sided Errors): <R4 link>
+3. Part 4 (R4): Test & Compare -> titles = TITLE, TITLE_B, TITLE_C (the thumbnail stays the same).
+=== END ===

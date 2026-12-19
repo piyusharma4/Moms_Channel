@@ -3,6 +3,7 @@
   s01_rent    Part 1, Example 4: rent debited to the Landlord's A/c (the whole 4-step method in 39 s)
   s02_reena   Part 2, Example 1: why a Rs 20,000 mistake needs a Rs 40,000 entry (one cut inside)
   s03_type2   Part 2: the one word that tells you it's a Type 2 error
+  s04_overcast Part 3: the Overcast / Undercast rule (side ulti / side wahi)
 
 Times below are in the LONG video's seconds (its voice_final.wav / captions.srt), so they can be checked
 against the long video; T() maps them onto the Short. Cut points were chosen in the gaps between words
@@ -169,3 +170,22 @@ def s03(T):
 build('s03_type2', 'rectification_p2', [(424.6, 448.62)], s03,
       lambda E: end_card(E, [("Type 1 ya Type 2? 🤔", 76), ("\"Cash paid to Ram was", 52), ("debited to Shyam's A/c\"", 52)],
                          "Comment karo 💬", "5 examples: Part 2 ▶️ channel par"))
+
+
+# ------------------------------------------------------------------ s04: Part 3, Overcast / Undercast rule
+def s04(T):
+    return [
+        {"type": "text", "text": "Overcast ya Undercast? 🤔", "font": "head", "x": 540, "y": 300, "size": 64, "t": -0.5, "write": False},
+        {"type": "text", "text": "Bas **1 rule** yaad karo ✅", "x": 540, "y": 400, "size": 52, "t": 0.4},
+        {"type": "card", "title": "OVERCAST ⬆️", "sub": "total mein zyada likh diya", "icon": "➕", "color": "red", "x": X, "y": 480, "w": W, "h": 360,
+         "t": T(39.2), "hl": [[T(42.6), T(52.9)], [T(63.2), T(67.7)]],
+         "lines": [{"text": "Affected A/c ➜ side **ulti** 🔁", "t": T(48.2)}]},
+        {"type": "card", "title": "UNDERCAST ⬇️", "sub": "total mein kam likh diya", "icon": "➖", "color": "green", "x": X, "y": 880, "w": W, "h": 360,
+         "t": T(53.2), "hl": [[T(53.2), T(57.9)], [T(59.4), T(63.1)]],
+         "lines": [{"text": "Affected A/c ➜ side **wahi** ✅", "t": T(55.5)}]},
+    ]
+
+
+build('s04_overcast', 'rectification_p3', [(39.0, 67.8)], s04,
+      lambda E: end_card(E, [("Purchases Book", 54), ("**overcast** by ₹1,500 ⬆️", 54), ("Rectified entry? 🤔", 76)],
+                         "Comment karo 💬", "7 examples: Part 3 ▶️ channel par"))

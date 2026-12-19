@@ -1,0 +1,34 @@
+[   1.4-  13.0] Hello बच्चों कैसे हो आप, आज हम type 4 error करेंगे, आपको मैंने type 1 error सिखाया है जिसमें हम नहीं पढ़ा, कि जो individual account को effect करने वाले error होते हैं वो,
+[  13.3-  23.8] Book error नहीं होते, वो account error होते हैं, जो हमने type 1 में पढ़ा, फिर हमने type 2 में पढ़ा, book error ऐसे error जो अपने साथ connected account को भी effect कर देते थे.
+[  24.2-  37.3] फिर हमने Type 3 में undercast और overcast वाले questions किये, अब Type 4 जो होते हैं, वो complex होते हैं थोड़ा सा, क्योंकि उठ पर टाइप की गलतियां उसमें होती हैं, और students को थोड़ा सा.
+[  37.6-  51.6] मुश्किल लगता है उसको rectify करना और identify करना, कोई बात नहीं, मैं आपको सिखाऊंगी, इसके लिए आप एक copy pen निकालिये, example के साथ मैं आपको एक example करवाती जाओंगी, और आप मेरे साथ करें.
+[  54.1-  55.0] Example 1
+[  56.1-  61.6] Preeti was paid Rs. 2800 but Jyoti was debited by Rs.
+[  62.3-  73.2] 2000, देखे इस question में वो कह रहे हैं कि प्रीती को 2800 उपीज पे करे, पहले हम इस से, इस first half से अपनी correct entry बना लेंगे, प्रीती account debit,
+[  73.9-  87.4] to cash, 2800, 2800, गलती क्या हुई है, जोती was debited by rupees 2000, और इन्होंने क्या करा, जोती को debit कर दिया, 2000 से,
+[  87.8-  99.6] Name भी गलत लिख दिया, प्रिती के जगा जोती हो गया, और amount भी 2000 रुपीज ले लिये, instead of 2800, तो हमारी जो wrong entry बनेगी, वो बनेगी जोती, account, debit.
+[ 100.2- 109.8] 2 cash, अब देखे amount कैसे डालेंगे, Jyoti में तो 2000 आएगा क्योंकि वो उन्होंने गलती करी है, बट cash के लिए इन्होंने कुछ में नहीं कहा कि cash account में कुछ गडबड हुई है.
+[ 110.0- 124.9] तो हम यही मान के चलेंगे कि cash account में कोई गडबर नहीं हुई है, तो हम cash account में 2800 ही लिखेंगे, तो हमारी entry होगी Jyoti debit 2000 और 2 cash 2800, अब हम बनाएंगे rectified entry.
+[ 125.3- 134.6] अब देखें इसमें common क्या है, इन दोनों में common है, cash, 2 cash, 2800, correct entry में भी है, 2800.
+[ 135.0- 149.3] 2 cash, wrong entry में भी है, इसे हम हटा देंगे, अब देखें हम इससे क्या बनाते हैं, rectified entry कैसे बनेगी, पहले आप देखेंगे, correct entry में Preeti debit हो रही है, 2800 से, debit कर दीजिए, Preeti account debit,
+[ 149.8- 159.4] 2,800, wrong entry में हमारे पार जोती बची हुई है, 2,000 के साथ debit हो रही है, इसे हम reverse करेंगे कि क्यों यह wrong entry है, 2 जोती,
+[ 159.8- 171.7] 2000 रूपीज लिखा जाएगा, अब देखिए balance इक्वल नहीं हो रहा, Preeti के आगे 2800, Jyoti 2000, तो जो हमारा बचा balance उसको हम लिखेंगे to Suspense Account 800.
+[ 175.3- 187.2] Example 3, a sale of rupees 2000 made to Mohan was correctly entered in the sales book but wrongly posted to the debit of Sohan as rupees 200.
+[ 188.2- 202.7] पहले हम correct entry बनाते हैं, a sale of 2000 made to Mohan was, entry बनेगी, Mohan debit to sales 2000 rupees, wrongly posted to debit of Sohan, सिर्फ डाबिट,
+[ 202.9- 216.3] Now, Sohan में गडबड हुई है, तो Sohan को इन्होंने debit कर दिया है, 200 rupees से, और तो entry होगी, Sohan debit to sales, sales में कोई गडबड नहीं बोली गई है, इसलिए sales में 2000 आएगा, Sohan में.
+[ 216.5- 230.8] 200 rupees आएगा, अब इसे rectified entry अगर हम बनाते हैं, तो इसे पहले देखे, 2 sales account 2000, 2 sales account 2000, दोनों में common है, हटा दीजिए, और correct entry में Mohan, David हो रहा है, तो हमारी entry बनेगी Mohan account David.
+[ 231.3- 241.3] अब Sohan wrong entry में debit हो रहा है, हमें इसे एक तो credit करना पड़ेगा, क्योंकि इसको reverse करना है, यह wrong है, तो हम 2 Mohan, but amount है इसके आगे 200.
+[ 242.2- 252.6] हम देखें डाबिट में मोहन के सामने 2000 और क्रेडिट में सोन के सामने 200 तो बाके जो क्रेडिट में बैलेंस बन रहा है 1800 का उसे हम लिखेंगे 2 Suspense Account.
+[ 256.7- 267.4] Example 4, discount allowed to Piyush of rupees 50 on his payment of rupees 4,450 has not been entered.
+[ 268.0- 274.6] In the discount column of cash book, the credit to Piyush account stands at rupees 4500.
+[ 274.9- 276.2] यह हमारा question है.
+[ 276.3- 280.3] अब इस question में वो कहते हैं कि Piyush ने हमें payment करी.
+[ 281.3- 290.4] 4,450 की और 50 रुपीज का हमने उसको discount allowed कर दिया, पहले हम correct entry बनाते हैं, cash account, debit, discount allowed, debit,
+[ 291.0- 301.4] 2 Piyush, cash हमें मिला है 4,450 का, लिख देंगे debit में, discount allowed के आगे लिख देंगे 50 rupees, और 2 Piyush में total आ जाएगा 4,000.
+[ 301.9- 310.1] 500, यह हमारी correct entry बन गई, अब wrong entry में क्या है, इन्होंने बोला है कि हमने cash book में discount को दिखाया ही नहीं.
+[ 310.5- 324.7] तो हमारी wrong entry क्या बनेगी, cash account, debit to Piyush, और ये भी बोला गया है कि हमने Piyush को credit करा है 4500 से, तो Piyush के आगे तो 4500 ही आ जाएगा, बट जो cash है,
+[ 325.1- 336.6] उसके लिए कुछ नहीं कहा गया, इसका मतलब cash तो 4,450 ही होगा, और हमने discount को debit नहीं करना, क्योंकि discount इन्होंने नहीं दिखाया, तो हमारी wrong entry बनी है.
+[ 337.0- 347.0] Cash account debit 4450 और 2 Piyush 4500, देखे ये match नहीं हो रहा है, कोई बात नहीं, अब हम बनाएंगे rectified entry.
+[ 348.5- 357.8] Cash account, debit, both entries, 4450, wrong, maybe, cash account, debit, 4450, common, cut, 2 Piyush.
+[ 358.4- 373.6] 4,500, 2 Piyush, 4,500, दोनों entry से cancel कर दीजिए, same है दोनों, amount भी same है, entry भी same है, अब हमारे पास क्या बचता है, सिर्फ discount allowed, वो भी correct entry में, debit side, तो हम इसकी rectified entry बनाएंगे.
+[ 374.1- 379.1] Discount allowed debit to Suspense Account, rupees 50, rupees 50.

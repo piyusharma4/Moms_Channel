@@ -1,0 +1,193 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "duration": 32.4,
+ "brand": "Ma'am ki Copy ✏️",
+ "captionWords": 6,
+ "hideProgress": true,
+ "css": "\n#caption { bottom: 430px; max-width: 960px; font-size: 50px; padding: 12px 28px 14px; }\n#brand { top: 150px; left: 50%; right: auto; transform: translateX(-50%); font-size: 34px; }\n#brand img { width: 64px; height: 64px; }\n.qcard .q-text { font-size: 40px; line-height: 52px; }\n",
+ "scenes": [
+  {
+   "id": "main",
+   "start": -0.5,
+   "end": 28.8,
+   "items": [
+    {
+     "type": "text",
+     "text": "Overcast ya Undercast? 🤔",
+     "font": "head",
+     "x": 540,
+     "y": 300,
+     "size": 64,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "Bas **1 rule** yaad karo ✅",
+     "x": 540,
+     "y": 400,
+     "size": 52,
+     "t": 0.4
+    },
+    {
+     "type": "card",
+     "title": "OVERCAST ⬆️",
+     "sub": "total mein zyada likh diya",
+     "icon": "➕",
+     "color": "red",
+     "x": 40,
+     "y": 480,
+     "w": 1000,
+     "h": 360,
+     "t": 0.2,
+     "hl": [
+      [
+       3.6,
+       13.9
+      ],
+      [
+       24.2,
+       28.7
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Affected A/c ➜ side **ulti** 🔁",
+       "t": 9.2
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "UNDERCAST ⬇️",
+     "sub": "total mein kam likh diya",
+     "icon": "➖",
+     "color": "green",
+     "x": 40,
+     "y": 880,
+     "w": 1000,
+     "h": 360,
+     "t": 14.2,
+     "hl": [
+      [
+       14.2,
+       18.9
+      ],
+      [
+       20.4,
+       24.1
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Affected A/c ➜ side **wahi** ✅",
+       "t": 16.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 28.8,
+   "end": 32.9,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab aap batao 👇",
+     "font": "head",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "t": 28.85,
+     "dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Purchases Book",
+     "x": 540,
+     "y": 580,
+     "size": 54,
+     "t": 29.150000000000002,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "**overcast** by ₹1,500 ⬆️",
+     "x": 540,
+     "y": 684,
+     "size": 54,
+     "t": 29.500000000000004,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Rectified entry? 🤔",
+     "x": 540,
+     "y": 788,
+     "size": 76,
+     "t": 29.85,
+     "dur": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "Comment karo 💬",
+     "x": 540,
+     "y": 994,
+     "size": 56,
+     "color": "green",
+     "rot": -4,
+     "t": 30.2
+    },
+    {
+     "type": "text",
+     "text": "7 examples: Part 3 ▶️ channel par",
+     "x": 540,
+     "y": 1174,
+     "size": 44,
+     "color": "#555",
+     "t": 30.0,
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.1,
+   "e": 2.4,
+   "text": "Agar **overcast** ho gaya ho,"
+  },
+  {
+   "s": 3.56,
+   "e": 8.37,
+   "text": "toh iska matlab hai ki humne total mein **zyada** likh diya hai."
+  },
+  {
+   "s": 8.75,
+   "e": 13.87,
+   "text": "Toh hum affected account ko journal entry mein **reverse side** lenge."
+  },
+  {
+   "s": 14.16,
+   "e": 18.87,
+   "text": "Aur agar **undercast** hua hai, toh affected amount ko **same side** dikhayenge."
+  },
+  {
+   "s": 18.97,
+   "e": 20.31,
+   "text": "Ye bahut **important point** hai:"
+  },
+  {
+   "s": 20.41,
+   "e": 24.16,
+   "text": "agar **undercast** likha hai, toh aapko **same side** dikhana hai,"
+  },
+  {
+   "s": 24.16,
+   "e": 28.77,
+   "text": "aur agar **overcast** likha hai, toh aapne side ko **reverse** kar dena hai."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "cuts": [
+  [
+   183.26,
+   184.66,
+   "label 'Example 3,' (screen says Ex. 2) - next words 'a sale of...'"
+  ],
+  [
+   264.76,
+   266.22,
+   "label 'Example 4,' (screen says Ex. 3) - next words 'discount allowed...'"
+  ],
+  [
+   391.46,
+   392.82,
+   "label 'Example 5' at the start of WA0010 (screen says Ex. 4) - next words 'rupees 15,000...'"
+  ]
+ ],
+ "max_pause": 0.4,
+ "min_pause": 0.55,
+ "tempo": 1.04,
+ "silence_below": -24
+}
