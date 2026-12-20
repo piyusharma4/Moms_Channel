@@ -25,7 +25,7 @@
 4. **Thumbnails:** one big idea, a maximum of about 8 words, avatar on the right, a Part stamp.
 5. **Pinned practice question** on every video. Comments are a ranking signal, and it's how Ma'am teaches anyway.
 6. **Background music: end card only**, quiet, from YouTube Studio's Audio Library (Editor → Audio). Never under her voice, and no music intro.
-7. **Ma'am's real-voice sign-off** (≤ 6 s, "like karo, subscribe karo, practice question comment mein hai") goes over the end card. Record once and reuse it. Never put it at the start.
+7. **Ma'am's real-voice outro** goes over the end card. The script is in `OUTRO_SCRIPT.md`: 15 modular lines, recorded once and reused, with 3–4 lines (about 12 s) per video. Never put it at the start.
 8. **Channel settings to fix:**
    - Add channel keywords (Studio → Settings → Channel → Basic info): `class 11 accountancy, rectification of errors, accountancy in hindi, class 12 accountancy, cbse accounts, journal entries, hinglish`.
    - Change "25+ saal ki experienced teacher se" in the channel description to "25+ saal ke teaching experience ke saath", because the current wording can read as her age.
