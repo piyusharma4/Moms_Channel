@@ -1,0 +1,98 @@
+=== MAAM KI COPY UPLOAD FILE v1 ===
+VIDEO: Double Column Cash Book (Cash + Bank columns)
+TRACKER_ID: C2
+FILES: double_column_cashbook_FINAL.mp4 | thumbnail.jpg | captions.srt
+LENGTH: 9:08
+TYPE: long
+
+=== TITLE ===
+Double Column Cash Book Class 11 | Contra Entry & Cheque in Hand in Hindi
+
+=== TITLE_B ===
+Cash Book Class 11 | Double Column (Cash + Bank) Full Question in Hindi
+
+=== TITLE_C ===
+Contra Entry kya hai? Double Column Cash Book Class 11 in Hindi
+
+=== DESCRIPTION ===
+Double Column Cash Book (Cash + Bank columns), Class 11 Accountancy, aasaan Hinglish mein 📒 Ek poora question step by step: Contra Entry (C) kab aur kaise, cheque usi din jama ho toh kya, aur baad mein jama ho toh Cheque in Hand. End mein Cash aur Bank dono ke balance.
+
+⏱️ Chapters
+00:00 Double Column Cash Book: Cash + Bank columns
+00:43 Contra Entry kya hai? (L.F. mein C)
+01:18 Cheque mila: usi din jama vs baad mein (Cheque in Hand)
+02:18 Question: January 2026 ke 16 transactions
+04:15 Jan 7: pehli Contra Entry (bank mein jama)
+05:20 Jan 12: bank se cash nikala (Contra)
+06:20 Ram ka cheque: Cheque in Hand entry
+07:58 Balance: Cash ₹51,500 • Bank ₹47,800
+08:45 Practice question
+
+📝 Yaad rakho
+1. Cash par asar ➜ Cash column • Bank par asar ➜ Bank column
+2. Badha ⬆️ ➜ Debit side • Kam hua ⬇️ ➜ Credit side
+3. Cash aur Bank dono par asar ➜ Contra Entry, dono sides, L.F. mein "C" 🔁
+4. Cheque baad mein jama ➜ us din Cash Book ke neeche: Cheque in Hand A/c Dr. • jama ke din: To Cheque in Hand (Bank column)
+
+▶️ Pehle Simple Cash Book dekho: https://youtu.be/MELTjWmOEL4
+▶️ Rectification of Errors (Part 1): https://youtu.be/LQDi4HUjnyM
+
+──────────
+Ma'am ki Copy ✏️: Class 11-12 Accountancy, Business Studies, Economics aur Maths, 25+ saal ke teaching experience ke saath, aasaan Hinglish mein.
+Subscribe karo 🔔 taaki agla chapter miss na ho. Doubt ho toh comment mein likho, Ma'am padhti hain. 🙏
+
+#Class11Accountancy #CashBook #ContraEntry
+
+=== TAGS ===
+double column cash book,double column cash book class 11,cash book with cash and bank column,two column cash book,contra entry,contra entry in cash book,cheque in hand,cash book class 11,cash book in hindi,double column cash book in hindi,class 11 accountancy,accountancy class 11 hindi,maam ki copy
+
+=== PLAYLIST ===
+NEW playlist "Class 11 Accountancy: Cash Book" (Public). Put Simple Cash Book Q.1 (C1) first, this video second. Also keep it in the channel's main Class 11 Accountancy playlist if there is one.
+
+=== SETTINGS ===
+Audience: No, it's not made for kids
+Paid promotion: No
+Altered or synthetic content: No
+Video language: Hindi
+Caption certification: None
+Category: Education
+License: Standard YouTube License; Allow embedding ON; Publish to subscriptions feed ON
+Shorts remixing: Allow video and audio remixing
+Comments: On; Hold potentially inappropriate comments for review; Sort by Newest
+Automatic chapters: leave ON
+Ad breaks (once the channel is monetised): video is over 8:00, so mid-rolls are allowed; place them manually at 02:18 and 06:20 (chapter starts), never inside a transaction.
+
+=== SUBTITLES ===
+captions.srt | With timing | Hindi
+
+=== END_SCREEN ===
+Starts 8:51, runs to the end (9:08). Right half only (the left half has the "Thank you / Yaad rakho" card). Ma'am's voice says "subscribe" at 8:52 and "playlist" at 9:00.
+1. Playlist element: "Class 11 Accountancy: Cash Book", upper right
+2. Subscribe element: right half, below the playlist tile
+
+=== CARDS ===
+0:30 | Video: Simple Cash Book Q.1 (https://youtu.be/MELTjWmOEL4) | Teaser: Simple Cash Book pehle yahan
+
+=== SCHEDULE ===
+Wednesday 23 Dec 2026, 6:00 PM IST (only once the Tracker says Maam approved = YES). If she approves after 5 PM on the 23rd, schedule for 6:00 PM IST the next day.
+
+=== PINNED_COMMENT ===
+Practice karo 👇 Double Column Cash Book banao aur dono balance batao:
+Mar 1: Cash ₹20,000, Bank ₹15,000
+Mar 5: Cash deposited into bank ₹6,000
+Mar 9: Cheque from Rita ₹4,000, deposited the same day
+Mar 14: Withdrew from bank for office use ₹2,000
+Mar 20: Paid rent by cheque ₹3,000
+Cash balance kitna? Bank balance kitna? Comment mein likho. Ma'am check karengi ✅
+Hint: kaun si do entries Contra hain? 🔁
+
+=== PINNED_COMMENT_ANSWER (do not post; for replying to students) ===
+Cash ₹16,000 (20,000 − 6,000 + 2,000) • Bank ₹20,000 (15,000 + 6,000 + 4,000 − 2,000 − 3,000). Contra: Mar 5 and Mar 14 (C in L.F.).
+
+=== AFTER_LIVE ===
+1. C1 (Simple Cash Book Q.1): description -> add above the "──────────" line:
+▶️ Agla step, Double Column Cash Book: <C2 link>
+   and end screen -> video element = C2 (keep Subscribe).
+2. C2: Test & Compare -> titles = TITLE, TITLE_B, TITLE_C (the thumbnail stays the same).
+3. Tracker row C2: fill YouTube link, Published, End screen, Cards, Pinned comment.
+=== END ===

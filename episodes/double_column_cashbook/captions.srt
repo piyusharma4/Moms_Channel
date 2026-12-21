@@ -1,0 +1,392 @@
+1
+00:00:00,000 --> 00:00:04,620
+Hello kids, how are you? Today we will do Double Column Cash Book.
+
+2
+00:00:04,710 --> 00:00:09,420
+As you can see from the name, Double Column means that there are two columns.
+
+3
+00:00:10,190 --> 00:00:15,480
+Toh Double Column Cash Book mein humein do column banane padte hain:
+
+4
+00:00:15,480 --> 00:00:20,670
+ek Cash column aur ek Bank ka column. Saari transactions jo Cash aur Bank ko affect karti hain.
+
+5
+00:00:20,870 --> 00:00:25,670
+Lekin dhyan rakhna hai ki jisse Cash kam ya zyada ho raha hai, use Cash column mein daalna hai,
+
+6
+00:00:25,670 --> 00:00:30,380
+aur jisse Bank kam ya zyada ho raha hai, use Bank column mein daalna hai.
+
+7
+00:00:30,380 --> 00:00:34,230
+Rule same wahi follow karna hai jo humne Simple Cash Book mein kiya tha.
+
+8
+00:00:34,520 --> 00:00:38,560
+Cash ya Bank badh raha hai, toh use Debit side dikhana hai,
+
+9
+00:00:38,560 --> 00:00:42,500
+aur Cash ya Bank kam ho raha hai, toh use Credit side dikhana hai.
+
+10
+00:00:43,560 --> 00:00:49,710
+Lekin Two Column Cash Book mein ek cheez ka dhyan rakhna hota hai,
+
+11
+00:00:49,710 --> 00:00:55,870
+kuch transactions Cash Book ki dono sides ko affect karti hain: Cash aur Bank dono involved.
+
+12
+00:00:55,960 --> 00:01:01,350
+Aisi transaction ko hum Contra Entry bolte hain. Agar humne bank mein paisa jama karwaya,
+
+13
+00:01:01,350 --> 00:01:07,120
+toh hamara Bank badhega, Cash kam ho jaayega. Cash par bhi effect, Bank par bhi.
+
+14
+00:01:07,400 --> 00:01:12,210
+Ye Contra Entry hogi. Business ne bank se paisa withdraw karwaya,
+
+15
+00:01:12,210 --> 00:01:17,600
+toh ismein bhi Cash aur Bank dono involved ho gaye, toh ise bhi Contra Entry bolte hain.
+
+16
+00:01:18,280 --> 00:01:23,570
+Isi tarah jab humein cheque receive hota hai, toh kuch baaton ka dhyan rakhna hota hai.
+
+17
+00:01:23,570 --> 00:01:28,860
+Agar cheque mila aur aapne same day bank mein deposit kar diya,
+
+18
+00:01:29,050 --> 00:01:33,280
+toh Cash Book mein Bank column badhega.
+
+19
+00:01:33,280 --> 00:01:38,000
+Lekin agar usi din bank mein deposit nahi kiya,
+
+20
+00:01:38,000 --> 00:01:42,230
+toh na hum use Cash mein dikha sakte hain, na Bank mein: na Cash badha, na Bank.
+
+21
+00:01:42,610 --> 00:01:48,090
+Us din cheque humne apne drawer mein rakh liya, bank mein jama nahi karaya,
+
+22
+00:01:48,090 --> 00:01:53,090
+kisi aur date mein jaake jama karaya,
+
+23
+00:01:53,480 --> 00:01:59,630
+toh hum uski ek entry Cash Book ke neeche kar dete hain, Cash Book mein nahi dikhate:
+
+24
+00:01:59,630 --> 00:02:05,980
+Cheque in Hand A/c Dr. To jisse bhi wo cheque mila.
+
+25
+00:02:07,420 --> 00:02:12,610
+Lekin jis din wo jama karaya gaya hai, us din hum uski entry Cash Book mein karenge:
+
+26
+00:02:12,610 --> 00:02:17,510
+Debit side To Cheque in Hand, aur Bank column badha denge.
+
+27
+00:02:18,280 --> 00:02:22,900
+Chaliye, ab ek example ki help se Double Column Cash Book samajhte hain.
+
+28
+00:02:22,900 --> 00:02:28,670
+Record the following transactions in a Double Column Cash Book with Cash and Bank column. 2026.
+
+29
+00:02:29,150 --> 00:02:35,600
+First transaction: January 1, Cash in hand is 50,000 and Cash at bank is 40,000.
+
+30
+00:02:36,170 --> 00:02:41,940
+Two Column Cash Book ka format same tarah banayenge. Let's start, Debit side.
+
+31
+00:02:43,000 --> 00:02:47,900
+Date column: 2026, January 1, To Balance b/d.
+
+32
+00:02:47,900 --> 00:02:52,620
+Cash column 50,000, Bank column 40,000.
+
+33
+00:02:52,620 --> 00:02:58,000
+January 2: Paid wages by cheque, Rs. 900.
+
+34
+00:02:58,000 --> 00:03:03,380
+900 rupees ki payment hui hai, lekin cheque ke through, toh Credit side Bank ko kam karenge.
+
+35
+00:03:03,380 --> 00:03:08,670
+Credit side likhenge: January 2, By Wages, Rs. 900.
+
+36
+00:03:09,060 --> 00:03:13,960
+January 3: Received cash from Mohan, Rs. 10,000.
+
+37
+00:03:14,350 --> 00:03:17,810
+Mohan se cash receive hua hai, Cash badhega, Debit side likhenge.
+
+38
+00:03:18,380 --> 00:03:23,000
+January 3 ko To Mohan, aur Cash wale column mein 10,000.
+
+39
+00:03:23,480 --> 00:03:28,960
+January 4: Bought goods for cash, Rs. 2,000.
+
+40
+00:03:29,850 --> 00:03:34,220
+Goods khareedi hain 2,000 rupees ki, aur wo bhi cash, toh Cash jaayega.
+
+41
+00:03:34,610 --> 00:03:41,700
+January 4, Credit side, By Purchases A/c, Rs. 2,000, Cash wale column mein.
+
+42
+00:03:42,180 --> 00:03:45,650
+January 5: Bought goods by cheque, Rs. 5,000.
+
+43
+00:03:46,810 --> 00:03:51,330
+Goods khareedi hain, but payment cheque ke through hui hai, toh Credit side likhenge,
+
+44
+00:03:51,900 --> 00:03:58,860
+By Purchases, January 5 ko, 5,000 Bank wale column mein.
+
+45
+00:03:59,150 --> 00:04:02,710
+January 6: Cash sales, Rs. 4,000.
+
+46
+00:04:03,960 --> 00:04:10,300
+Humne nakad maal becha hai, toh Cash aayega, Cash badhega, Debit side likhenge,
+
+47
+00:04:10,880 --> 00:04:14,530
+January 6, To Sales, aur Cash wale column mein.
+
+48
+00:04:15,120 --> 00:04:18,160
+January 7: Deposited into bank, Rs. 9,000.
+
+49
+00:04:18,930 --> 00:04:21,430
+Ab dekhiye, ye aa gayi aapki Contra Entry!
+
+50
+00:04:22,110 --> 00:04:26,140
+Dhyan se suniye. Jab humne bank mein paisa deposit kiya hai,
+
+51
+00:04:26,530 --> 00:04:29,990
+toh hamara Bank badhega aur hamara Cash kam ho jaayega.
+
+52
+00:04:30,470 --> 00:04:36,050
+Toh ye 9,000 dono side lena padega. Debit side hum Bank wale column mein dikhayenge,
+
+53
+00:04:36,720 --> 00:04:42,590
+Credit side Cash wale column mein, kyunki bank balance badh gaya aur cash kam ho gaya.
+
+54
+00:04:42,870 --> 00:04:47,010
+Bank wale column mein 9,000 dikhayenge toh Debit side likhenge To Cash,
+
+55
+00:04:47,680 --> 00:04:52,870
+aur Cash wale column mein dikhayenge toh likhenge By Bank A/c.
+
+56
+00:04:53,160 --> 00:04:59,220
+Is entry ko highlight karne ke liye L.F. wale column mein C likh dete hain: C for Contra.
+
+57
+00:05:00,430 --> 00:05:08,640
+Next: January 10, Purchased furniture by cheque, Rs. 3,000.
+
+58
+00:05:09,310 --> 00:05:15,560
+3,000 ka furniture purchase kiya hai, cheque se payment hui hai, Credit side aayega:
+
+59
+00:05:16,140 --> 00:05:19,740
+January 10, By Furniture, Bank wale column mein 3,000.
+
+60
+00:05:20,410 --> 00:05:25,800
+January 12: Withdrew from bank for office use, Rs. 1,000.
+
+61
+00:05:26,760 --> 00:05:32,440
+Yahan dekhiye, phir Contra Entry aa gayi hai. Office use ke liye bank se 1,000 nikaale.
+
+62
+00:05:33,010 --> 00:05:38,010
+Toh kya hoga? Hamara Cash badh jaayega aur hamara Bank kam ho jaayega.
+
+63
+00:05:38,500 --> 00:05:45,030
+Cash badh raha hai, isliye Debit side hum Cash wale column mein daalenge,
+
+64
+00:05:45,230 --> 00:05:47,630
+aur Credit side Bank wale column mein.
+
+65
+00:05:48,300 --> 00:05:52,250
+Cash wale column mein daalenge toh likhenge To Bank,
+
+66
+00:05:52,530 --> 00:05:56,280
+Bank wale column mein daala hai toh likhenge By Cash,
+
+67
+00:05:57,150 --> 00:05:59,170
+aur L.F. wale column mein likh denge C.
+
+68
+00:05:59,660 --> 00:06:07,520
+January 15: Received a cheque of Rs. 8,000 from Sethi Bros. and deposited in bank on the same day.
+
+69
+00:06:08,000 --> 00:06:15,500
+8,000 Sethi Bros. se mile aur same day bank mein deposit, toh Bank balance badh gaya,
+
+70
+00:06:15,690 --> 00:06:20,500
+Debit side likhenge To Sethi Bros., Bank column mein 8,000.
+
+71
+00:06:21,080 --> 00:06:25,510
+Next: Received cheque from Ram, Rs. 7,000.
+
+72
+00:06:25,800 --> 00:06:33,880
+January 18 ko cheque receive kiya Ram se, aur January 20 ko bank mein deposit kiya.
+
+73
+00:06:34,360 --> 00:06:41,950
+Ram se January 18 ko 7,000 ka cheque mila tha, use January 20 ko jaake deposit kiya.
+
+74
+00:06:42,430 --> 00:06:47,050
+January 18 ko toh na Cash badhega, na Bank badhega, isliye
+
+75
+00:06:47,820 --> 00:06:53,970
+Cash Book ke neeche entry pass kar sakte hain: Cheque in Hand A/c Dr. To Ram, 7,000.
+
+76
+00:06:54,450 --> 00:06:58,390
+Aur January 20 ko jab humne wo bank mein deposit kiya,
+
+77
+00:06:59,070 --> 00:07:03,200
+toh hamara Bank balance badh jaayega. Likhna padega January 20 ko,
+
+78
+00:07:03,590 --> 00:07:08,780
+Particulars mein To Cheque in Hand, aur Bank wale column mein 7,000.
+
+79
+00:07:10,030 --> 00:07:15,660
+January 25: Withdrew from bank for personal use, Rs. 1,800.
+
+80
+00:07:17,490 --> 00:07:22,680
+Bank se withdrawal personal use ke liye kiya hai, ye hamari Drawings ban jaayengi.
+
+81
+00:07:23,160 --> 00:07:26,240
+Bank balance kam hoga, kyunki withdrawal hua hai,
+
+82
+00:07:26,810 --> 00:07:32,100
+Credit side likhenge: January 25 ko By Drawings, 1,800.
+
+83
+00:07:32,470 --> 00:07:36,320
+January 26: Paid salary, Rs. 2,500 in cash.
+
+84
+00:07:36,510 --> 00:07:43,140
+Salary paid 2,500, cash paid, Credit side jaayega: By Salaries, 2,500.
+
+85
+00:07:45,270 --> 00:07:48,350
+January 28: Paid rent by cheque, Rs. 4,500.
+
+86
+00:07:49,410 --> 00:07:52,970
+Rent pay hua hai, payment hua hai, Credit side aayega: By Rent A/c,
+
+87
+00:07:52,970 --> 00:07:56,140
+but cheque se payment hua hai, isliye Bank wale column mein 4,500.
+
+88
+00:07:59,120 --> 00:08:01,910
+Iska balance nikaalenge. Pehle Cash ka balance.
+
+89
+00:08:02,680 --> 00:08:07,200
+Cash ka Debit side total karte hain: 50,000, 10,000, 4,000, 1,000.
+
+90
+00:08:07,970 --> 00:08:12,490
+Total 65,000. Usmein se Credit side ka total minus karenge,
+
+91
+00:08:13,060 --> 00:08:15,080
+toh balance bachega 51,500.
+
+92
+00:08:16,720 --> 00:08:20,850
+Credit side: January 31, By Balance c/d, 51,500.
+
+93
+00:08:22,390 --> 00:08:27,580
+Ab Bank ka total. Bank column, Debit side: 40,000, 9,000, 8,000, 7,000.
+
+94
+00:08:28,450 --> 00:08:33,450
+Total 64,000. Isme se Credit wale Bank column ka total minus karenge,
+
+95
+00:08:33,930 --> 00:08:36,140
+toh balance bachega 47,800.
+
+96
+00:08:38,810 --> 00:08:39,060
+Thank you.
+
+97
+00:08:40,800 --> 00:08:44,910
+Toh bachchon, aaj ke liye itna hi.
+
+98
+00:08:45,360 --> 00:08:51,000
+Ek practice question comment mein diya hai. Apna answer wahin likhiye, main dekhungi.
+

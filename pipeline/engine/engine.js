@@ -129,19 +129,26 @@
       case 'cashbook': {
         n = el('div', 'item cb'); if (it.w) n.style.width = it.w + 'px';
         const top = el('div', 'cb-top'); top.append(el('div', 'cb-dr', 'Dr.'), el('div', 'cb-title', it.title || 'Cash Book'), el('div', 'cb-cr', 'Cr.')); n.appendChild(top);
+        const DBL = !!it.double; if (DBL) n.classList.add('cb2'); const MID = DBL ? 5 : 4; // double column: Date, Particulars, L.F., Cash, Bank on each side
         const head = el('div', 'cb-row cb-head');
-        parts.head = (it.head || ['Date', 'Receipts', 'L.F.', 'Amount (₹)', '', 'Date', 'Payments', 'L.F.', 'Amount (₹)']).map((h, i) => { const d = el('div', i === 4 ? 'cb-mid' : null, h); head.appendChild(d); return d; });
+        parts.head = (it.head || (DBL ? ['Date', 'Particulars', 'L.F.', 'Cash (₹)', 'Bank (₹)', '', 'Date', 'Particulars', 'L.F.', 'Cash (₹)', 'Bank (₹)']
+          : ['Date', 'Receipts', 'L.F.', 'Amount (₹)', '', 'Date', 'Payments', 'L.F.', 'Amount (₹)'])).map((h, i) => { const d = el('div', i === MID ? 'cb-mid' : null, h); head.appendChild(d); return d; });
         n.appendChild(head);
         const cr = (it.cr || []).slice(); if (it.bal) cr.push(Object.assign({ bal: true }, it.bal));
         const N = Math.max(it.rows || 0, (it.dr || []).length, cr.length);
         parts.cells = [];
         const cellset = (row, e, side) => {
-          const cs = [el('div', 'c-date', e ? (e.date || '') : ''), el('div', 'c-part', e ? fmt(e.part) : ''), el('div', 'c-lf', ''), el('div', 'c-amt', e ? e.amt : '')];
+          const cs = DBL ? [el('div', 'c-date', e ? (e.date || '') : ''), el('div', 'c-part', e ? fmt(e.part) : ''), el('div', 'c-lf', e ? (e.lf || '') : ''),
+                            el('div', 'c-amt', e ? (e.cash || '') : ''), el('div', 'c-amt c-bank', e ? (e.bank || '') : '')]
+            : [el('div', 'c-date', e ? (e.date || '') : ''), el('div', 'c-part', e ? fmt(e.part) : ''), el('div', 'c-lf', ''), el('div', 'c-amt', e ? e.amt : '')];
           cs.forEach(c => row.appendChild(c));
           if (e) parts.cells.push({ cs, e, side });
         };
         for (let i = 0; i < N; i++) { const row = el('div', 'cb-row'); cellset(row, (it.dr || [])[i], 'dr'); row.appendChild(el('div', 'cb-mid')); cellset(row, cr[i], 'cr'); n.appendChild(row); }
-        if (it.totals) { const row = el('div', 'cb-row cb-tot'); ['', '', '', it.totals.dr, '', '', '', '', it.totals.cr].forEach((v, i) => row.appendChild(el('div', i === 4 ? 'cb-mid' : (i === 3 || i === 8 ? 'c-amt tot' : null), v))); n.appendChild(row); parts.tot = row; }
+        if (it.totals) { const row = el('div', 'cb-row cb-tot');
+          const vals = DBL ? ['', '', '', it.totals.drCash, it.totals.drBank, '', '', '', '', it.totals.crCash, it.totals.crBank] : ['', '', '', it.totals.dr, '', '', '', '', it.totals.cr];
+          const amt = DBL ? [3, 4, 9, 10] : [3, 8];
+          vals.forEach((v, i) => row.appendChild(el('div', i === MID ? 'cb-mid' : (amt.includes(i) ? 'c-amt tot' : null), v))); n.appendChild(row); parts.tot = row; }
         if (it.bd) { const row = el('div', 'cb-row'); cellset(row, it.bd, 'dr'); row.appendChild(el('div', 'cb-mid')); cellset(row, null, 'cr'); n.appendChild(row); }
         break;
       }
@@ -157,7 +164,7 @@
       case 'qlist': {
         n = el('div', 'item qlist'); if (it.w) n.style.width = it.w + 'px';
         if (it.title) n.appendChild(el('div', 'qtitle', fmt(it.title)));
-        const grid = el('div', 'qgrid'); n.appendChild(grid);
+        const grid = el('div', 'qgrid'); if (it.perCol) grid.style.gridTemplateRows = `repeat(${it.perCol}, auto)`; n.appendChild(grid);
         parts.rows = it.items.map(x => { const r = el('div', 'qrow'); r.append(el('div', 'qd', x.date), el('div', 'qt', fmt(x.text)), el('div', 'qa', x.amt)); const hb = el('div', 'qhl'); r.appendChild(hb); grid.appendChild(r); return { r, hb, x }; });
         break;
       }
@@ -200,7 +207,7 @@
         parts.glow.style.opacity = h;
         if (parts.lines) parts.lines.forEach(l => { const lp = prog(t, l.t, 0.35); l.d.style.opacity = lp; l.d.style.transform = `translateX(${(1 - ease.out(lp)) * -30}px)`; });
         if (it.type === 'rule') {
-          [[parts.dr, it.drT], [parts.cr, it.crT]].forEach(([c, tt]) => { const cp = prog(t, tt, 0.4); c.c.style.opacity = cp; c.c.style.transform = `translateX(${(1 - ease.out(cp)) * 40}px)`; });
+          [[parts.dr, it.drT], [parts.cr, it.crT]].forEach(([c, tt]) => { const cp = prog(t, tt, 0.4); c.c.style.opacity = cp; c.c.style.transform = `scale(${0.97 + 0.03 * ease.out(cp)})`; });
           parts.dr.g.style.opacity = prog(t, it.drGlossT ?? 1e9, 0.4); parts.cr.g.style.opacity = prog(t, it.crGlossT ?? 1e9, 0.4);
         }
         break;
@@ -219,7 +226,7 @@
           cs.forEach(c => c.style.background = flash > 0.01 ? `rgba(255,224,0,${0.55 * flash})` : '');
         });
         if (parts.tot) { const tp = prog(t, it.totals.t, 0.5); parts.tot.style.opacity = tp; }
-        if (it.headT) parts.head.forEach((d, i) => { if (i === 4) return; const ht = it.headT[i < 4 ? i : i - 1]; const hp = prog(t, ht, 0.35);
+        if (it.headT) parts.head.forEach((d, i) => { const MID = it.double ? 5 : 4; if (i === MID) return; const ht = it.headT[i < MID ? i : i - 1]; const hp = prog(t, ht, 0.35);
           d.style.color = `rgba(255,255,255,${hp})`; d.style.filter = t >= ht && t < ht + 1.5 ? `brightness(${1 + 0.5 * (1 - prog(t, ht + 0.4, 1.1))})` : ''; });
         break;
       }
@@ -228,8 +235,8 @@
         let cur = -1; parts.cards.forEach((c, i) => { if (t >= c.x.t) cur = i; });
         parts.cards.forEach((c, i) => {
           if (i !== cur) { c.c.style.display = 'none'; return; }
-          c.c.style.display = ''; const cp = ease.back(prog(t, c.x.t, 0.45));
-          c.c.style.transform = `translateX(${(1 - cp) * 80}px)`; c.c.style.opacity = clamp(prog(t, c.x.t, 0.25));
+          c.c.style.display = ''; const cp = ease.out(prog(t, c.x.t, 0.45));
+          c.c.style.transform = `scale(${0.94 + 0.06 * cp})`; // pop in place (a sideways slide spilled past the box for a frame) c.c.style.opacity = clamp(prog(t, c.x.t, 0.25));
           const vp = prog(t, c.x.vt ?? 1e9, 0.35); c.v.style.opacity = vp; c.v.style.transform = `scale(${0.6 + 0.4 * ease.back(vp)})`;
         });
         break;

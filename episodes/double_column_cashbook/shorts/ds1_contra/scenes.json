@@ -1,0 +1,183 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "duration": 37.98,
+ "brand": "Ma'am ki Copy ✏️",
+ "captionWords": 6,
+ "hideProgress": true,
+ "css": "\n#caption { bottom: 430px; max-width: 960px; font-size: 50px; padding: 12px 28px 14px; }\n#brand { top: 150px; left: 50%; right: auto; transform: translateX(-50%); font-size: 34px; }\n#brand img { width: 64px; height: 64px; }\n.card .title { font-size: 58px; } .card .line { font-size: 48px; }\n",
+ "scenes": [
+  {
+   "id": "main",
+   "start": -0.5,
+   "end": 34.21,
+   "items": [
+    {
+     "type": "text",
+     "text": "**Contra Entry** kya hai? 🔁",
+     "font": "head",
+     "x": 540,
+     "y": 330,
+     "size": 78,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "Cash + Bank, **dono** par asar",
+     "x": 540,
+     "y": 450,
+     "size": 54,
+     "t": 6.27
+    },
+    {
+     "type": "card",
+     "title": "Bank mein jama 🏦",
+     "icon": "💵➡️🏦",
+     "color": "blue",
+     "x": 40,
+     "y": 540,
+     "w": 1000,
+     "h": 380,
+     "t": 15.41,
+     "hl": [
+      [
+       15.41,
+       23.68
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Bank ⬆️ badha • Cash ⬇️ kam",
+       "t": 19.16
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Bank se nikala 💵",
+     "icon": "🏦➡️💵",
+     "color": "purple",
+     "x": 40,
+     "y": 960,
+     "w": 1000,
+     "h": 380,
+     "t": 25.12,
+     "hl": [
+      [
+       25.12,
+       33.96
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Cash ⬆️ badha • Bank ⬇️ kam",
+       "t": 28.87
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 34.21,
+   "end": 38.48,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab aap batao 👇",
+     "font": "head",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "t": 34.26,
+     "dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Bank se ₹5,000 nikaale",
+     "x": 540,
+     "y": 580,
+     "size": 56,
+     "t": 34.56,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "office use ke liye.",
+     "x": 540,
+     "y": 686,
+     "size": 56,
+     "t": 34.910000000000004,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Contra hai ya nahi? 🤔",
+     "x": 540,
+     "y": 792,
+     "size": 76,
+     "t": 35.260000000000005,
+     "dur": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "Comment karo 💬",
+     "x": 540,
+     "y": 998,
+     "size": 56,
+     "color": "green",
+     "rot": -4,
+     "t": 35.61
+    },
+    {
+     "type": "text",
+     "text": "Poora video: Double Column Cash Book ▶️",
+     "x": 540,
+     "y": 1188,
+     "size": 44,
+     "color": "#555",
+     "t": 35.410000000000004,
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.12,
+   "e": 6.27,
+   "text": "Lekin Two Column Cash Book mein ek cheez ka dhyan rakhna hota hai,"
+  },
+  {
+   "s": 6.27,
+   "e": 12.43,
+   "text": "kuch transactions Cash Book ki **dono sides** ko affect karti hain: Cash aur Bank dono involved."
+  },
+  {
+   "s": 12.52,
+   "e": 17.91,
+   "text": "Aisi transaction ko hum **Contra Entry** bolte hain. Agar humne bank mein paisa jama karwaya,"
+  },
+  {
+   "s": 17.91,
+   "e": 23.68,
+   "text": "toh hamara **Bank badhega**, __Cash kam__ ho jaayega. Cash par bhi effect, Bank par bhi."
+  },
+  {
+   "s": 23.96,
+   "e": 28.77,
+   "text": "Ye Contra Entry hogi. Business ne bank se paisa **withdraw** karwaya,"
+  },
+  {
+   "s": 28.77,
+   "e": 34.16,
+   "text": "toh ismein bhi Cash aur Bank dono involved ho gaye, toh ise bhi **Contra Entry** bolte hain."
+  },
+  {
+   "s": 34.56,
+   "e": 36.58,
+   "text": "Poora video channel par hai ▶️"
+  }
+ ]
+}

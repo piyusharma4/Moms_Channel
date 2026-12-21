@@ -99,6 +99,13 @@ table.tbl { border-collapse: collapse; background: #fff; box-shadow: 0 6px 18px 
 .c-amt { text-align: right; color: var(--blue); } .c-date { color: #555; font-size: 28px !important; } .c-lf { color: #aaa; }
 .cb-tot > div { font-family: Kalam; font-weight: 700; }
 .c-amt.tot { border-top: 3px solid #222; border-bottom: 6px double #222; color: #111; }
+/* double column cash book (Cash + Bank amount columns on each side) */
+.cb2 .cb-row { grid-template-columns: 152px 1fr 50px 132px 132px 10px 152px 1fr 50px 132px 132px; }
+.cb2 .cb-row > div { font-size: 30px; padding: 0 7px; line-height: 42px; height: 42px; }
+.cb2 .cb-head > div { line-height: 36px; height: 36px; }
+.cb2 .cb-head > div { font-size: 21px; }
+.cb2 .cb-head > div:nth-child(-n+5) { background: #1f4bb8; } .cb2 .cb-head > div:nth-child(n+6) { background: #b83232; } .cb2 .cb-head > div.cb-mid { background: #7a2525; }
+.cb2 .c-date { font-size: 26px !important; } .cb2 .c-lf { color: #c05a00; font-weight: 800; text-align: center; } .cb2 .c-bank { color: #6a2bb0; }
 .txns { height: 128px; }
 .txn { position: absolute; inset: 0; display: grid; grid-template-columns: 190px 1fr auto; grid-template-rows: 68px 50px; align-items: center; column-gap: 24px;
   background: #fff; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.10); padding: 6px 28px; border-left: 14px solid #263a6b; white-space: nowrap; }
@@ -106,7 +113,7 @@ table.tbl { border-collapse: collapse; background: #fff; box-shadow: 0 6px 18px 
 .ttext { font-family: Kalam; font-weight: 700; font-size: 40px; overflow: hidden; text-overflow: ellipsis; }
 .tamt { font-family: Poppins; font-weight: 800; font-size: 44px; }
 .verdict { grid-column: 2 / 4; justify-self: start; font-family: Poppins; font-weight: 700; font-size: 27px; padding: 2px 18px; border-radius: 30px; color: #fff; background: #555; }
-.verdict.dr { background: var(--green); } .verdict.cr { background: var(--red); }
+.verdict.dr { background: var(--green); } .verdict.cr { background: var(--red); } .verdict.c { background: var(--purple); }
 .qlist { background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.10); padding: 16px 26px; white-space: nowrap; }
 .qtitle { font-family: Poppins; font-weight: 800; font-size: 32px; color: #263a6b; margin-bottom: 6px; }
 .qgrid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; grid-auto-flow: column; grid-template-rows: repeat(7, auto); }

@@ -1,0 +1,59 @@
+[   0.8-   2.5] Hello Kids, How are you?
+[   3.1-   5.7] Today we will do Double Column Cash Book.
+[   5.8-  10.7] As you can see from the name, Double Column means that there are two columns.
+[  11.5-  22.4] तो डबल कॉलम कैश बुक में हमें दो कॉलम बनाने पड़ते हैं, एक कैश कॉलम और एक बैंक का कॉलम, इसमें हमें सारी वो transactions लेनी हैं जो कैश और बैंक को effect करती हैं.
+[  22.6-  32.5] लेकिन ध्यान रखना है की जिससे Cash कामईया जादा हो रहा है, उसे हमें Cash की column में डालना है और जिससे Bank कामईया जादा हो रहा है, उसे हमें Bank वाले column में डालना है.
+[  32.5-  36.5] Rule, same वही follow करना है जो हमने Simple Cash book में किया था.
+[  36.8-  45.1] Cash or Bank is increasing, we have to show it on the debit side and if Cash or Bank is decreasing, we have to show it on the debit side.
+[  46.2-  59.0] लेकिन two column cash book में हमें एक चीज़ का ध्यान ये रखना होता है कि कुछ transactions ऐसी होती हैं जो इस cash book की दोनों sides को effect करती हैं मतलब उसमें cash और bank दोनों involved होते हैं.
+[  59.1-  70.7] तो ऐसी transaction को हम contra entry बोलते हैं अगर हमने bank में पैसा जमा करवाया तो उससे क्या होगा हमारा bank बढ़ेगा cash कम हो जाएगा means cash पे भी effect हो गया bank पे भी हो गया.
+[  71.0-  81.6] ये contra entry होगी, हमने bank से पैसा withdraw करवाया business ने, तो इस transaction में भी cash और bank दोनों involved हो गए, तो इसे contra entry बोलते हैं.
+[  84.0-  94.9] इसी तरह जब हमें चेक रिसीव होता है, तो हमें कुछ बातों का ध्यान रखना होता है, अगर आपको चेक रिसीव हुआ और आपने सेम डे बैंक में डिपॉजिट कर दिया, तो आप अपने Cash Book में,
+[  95.2- 108.9] Bank column is increased, but if it is not deposited in the bank on the same day, the day it is received, we can neither show it on cash nor in the bank because neither our cash is increased nor our bank is increased.
+[ 109.3- 120.2] इसलिए उस दिन जिस दिन वो चेक रिसीव हुआ है और हमने उसे अपने ड्रॉर में रख लिया, बैंक में जमा नहीं कराया, किसी और डेट में जाके जमा कराया, तो हम उस चेक को अपने पास
+[ 120.6- 133.6] रख रहे हैं, इसलिए हम उसकी एक entry कर देते हैं नीचे, लेकिन Cash Book में नहीं दिखाते, उसके आप नीचे एक entry कर देते हैं, Cash Book के नीचे entry करके दिखा सकते हैं, Check-in Hand Account Debit 2, जिससे भी वो आपको
+[ 135.1- 145.6] लेकिन जिस दिन वो जमा कराया गया है, उस दिन फिर हम उसकी एंटे करेंगे Cash Book में और उसे debit side to check-in hand लिखे बैंक वाले column को बढ़ा देंगे.
+[ 147.9- 159.5] चलिए अब एक एग्जांपल की हेल्प से डबल कॉलम कैश बुक समझते हैं रिकॉर्ड द फॉलोइंग ट्रांजेक्शन इन डबल कॉलम कैश बुक विथ कैश एंड बैंक कॉलम 2026
+[ 160.0- 167.2] First transaction is January 1, cash in hand is 50,000 and cash at bank is 40,000.
+[ 167.3- 173.3] So, we will make the format of two column cash book in the same way, let's start, we will write debit side.
+[ 174.4- 184.8] Date column 2026, January 1, 2 balance bd, Cash column 50,000, Bank column 40,000, January 2,
+[ 196.3- 201.1] Paid Wages by Cheque Rs. 900
+[ 201.5- 215.4] January 3 की transaction है receive cash from Mohan Rs. 10,000, Mohan से में cash receive हुआ है, cash बढ़ेगा, debit side लिखेंगे, January 3 को to Mohan और bank cash वाले column में डालेंगे,
+[ 215.8- 223.1] 10,000, January 4, bought goods for cash rupees, 2,000.
+[ 223.9- 239.6] गुड्स खरीदी हैं हमने 2000 रुपीज की और वो भी कैश खरीदी हैं तो कैश जाएगा, जनरी 4, क्रेडिट साइट, बाई पर्चेजिस अकाउंट, रुपीज 2000, कैश वाले कॉलम में डालेंगे, जनरी 5, बॉट,
+[ 239.8- 251.1] Goods, by cheque rupees 5000, हमने goods खरीदी हैं, but cheque से through payment हुई है, तो credit side लिखेंगे, by purchases, January 5 को.
+[ 252.5- 263.6] 5000 डालेंगे आप, cash वाले, bank वाले column में, January 6, cash sales, rupees 4000, हमने नकद माल बेचा है, 4000 रूपीज का,
+[ 264.1- 272.1] हमने sales की हैं तो cash आएगा, cash बढ़ेगा, debit side लिखेंगे, January 6, two sales और cash वाले column में डाल देंगे.
+[ 273.3- 280.5] January 7, Deposited into Bank, Rs. 9000, अब देखिये ये आ गई आपकी Contra Entry,
+[ 280.8- 295.7] ध्यान से सुनिये, जब हमने बैंक में पैसा deposit किया है, तो क्या होगा, हमारा बैंक बढ़ेगा और हमारा cash कम हो जाएगा, तो हमें ये 9000 दोनों साइड लेना पड़ेगा, debit साइड हम दिखाएंगे बैंक वाले column में,
+[ 296.0- 307.0] Credit side हम दिखाएंगे Cash वाले कॉलम में क्योंकि bank balance बढ़ गया और cash हमारा कम हो गया और जब हम bank वाले कॉलम में दिखाएंगे 9000 तो debit side लिखेंगे 2 cash.
+[ 307.4- 320.1] और जब हम cash वाले column में दिखाएंगे तो लिखेंगे by bank account और इस entry को हम highlight करने के लिए lf वाले column में c लिख देते हैं, c for contra.
+[ 321.1- 329.7] Next, January 10, Purchased Furniture,
+[ 330.4- 343.5] बाई चेक, रूपीस, थ्री थाउजन्ड, थ्री थाउजन्ड का हमने फ़नीचर परचेज किया है, चेक से पेमेंट हुई है, क्रेट साइड आएगा, जनरी टेन, बाई फ़नीचर, बैंक वाले कॉलम में थ्री थाउजन्ड, जनरी टौल,
+[ 344.0- 348.8] Withdraw from bank for office use, Rs. 1,000.
+[ 349.3- 355.5] यहां देखे फिर contra entry आ गई है, हमने office की use के लिए Rs. 1,000 withdraw कर लिए bank से.
+[ 355.8- 368.8] तो क्या होगा हमारा cash बढ़ जाएगा और हमारा bank कम हो जाएगा तो क्या करना पड़ेगा हमें हो सीम क्योंकि हमारा cash बढ़ रहा है इसलिए debit side हम cash वाले column में डालेंगे
+[ 369.2- 374.6] जनादा हाँ बैंक बांक को कर करें, जब हमने फाहत ही क्शा निरंद में फाहत लगी देग
+[ 374.6- 376.1] । केलन एपने भागन रासाक उपयासनियो यदि आप बैंक को डर्याए कर दें
+[ 376.1- 376.1] .
+[ 376.1- 379.9] कैरों बा�के पास को दे लिखें
+[ 380.9- 383.0] और अलफ वाले कॉलम में लिख देंगे C
+[ 384.5- 393.4] January 15, received a cheque of Rs. 8000 from Sethi Bros. and deposited in bank on the same day.
+[ 393.7- 407.3] हमने 8000 रुपीज सेथी ब्रेदर्स रिसीव की और सेम डे बैंक में डिपॉजिट कर दिया तो हमारा बैंक बैलेंस बढ़ गया होगा और बैंक बैलेंस बढ़ गया तो हम डाबिट साइट लिखेंगे तू सेथी ब्रेदर्स बैंक कॉलम में डाल देंगे 8000 रुपीज.
+[ 407.3- 408.2] next
+[ 408.9- 419.8] Receiver cheque from Ram, rupees 7000, January 18 में हमने cheque receive कर राम से 7000, January 20 को बोलते हैं कि Deposited,
+[ 420.1- 435.2] Ram cheque into bank, राम से जनरी 18 को हमें 7,000 का चेक मिला था, हमने उसे जनरी 20 में जाके deposit किया है, अब जनरी 18 को तो ना हमारा cash बढ़ेगा, ना हमारा bank बढ़ेगा, इसलिए हम
+[ 435.7- 447.1] Cash Book के नीचे एंट्री पास कर सकते हैं, चेक इन हैंड अकाउंट डाबिट टू, राम, 7000 से, और जब हम January 20 को जब हमने वो डिपोजिट किया है बैंक में,
+[ 447.4- 457.1] तो हमारा bank balance पड़ जाएगा, लेकिन हमें लिखना पड़ेगा January 20 को, particular वाले column में two cheque in hand, और हम bank वाले column में डाल देंगे,
+[ 457.5- 466.2] ₹7000, January 25, Withdrew from bank for personal use ₹1800,
+[ 466.8- 476.1] हमने bank से withdrawal तो किया है लेकिन personally उसके लिए किया है यह हमारी drawings बन जाएंगी तो bank balance हमारा कम होगा क्योंकि withdrawal हुआ है वहाँ से
+[ 476.5- 484.7] Credit side लिखेंगे लेकिन लिखा जाएगा जर्नी 25 को By Drawings 1800, जर्नी 26 Paid Salaries,
+[ 485.1- 495.0] Rs.2500 in cash, salary pay करिए हमने Rs.2500, लेकिन cash payment हुई है, तो हम क्या करेंगे, अगर payment हुई है, तो हम कहां लिखेंगे?
+[ 498.4- 510.9] January 26, paid salary rupees 2500 in cash, salary paid 2500, cash paid, credit side jayega by salaries 2500.
+[ 513.0- 525.3] जनरी 28 पेट रेंट बाई चेक रुपीज 4,500, रेंट पेव हुआ है, पेमेंट हुआ है, एक रेट साइड आएगा, बाई रेंट अकाउंट, बट चेक से पेमेंट हुआ है, इसलिए बैंक वाले कॉलम में डालेंगे, 4,500.
+[ 527.4- 536.2] इसका balance निकालेंगे, पहले हम cash का balance निकालेंगे, cash का आप debit side टोटल करते हैं, 50,000, 10,000, 4,000, 1,000.
+[ 536.6- 545.0] Total 65,000, उसमें से आप credit side minus करेंगे, K total को minus करेंगे, तो आपके पास balance बचेगा 51,500.
+[ 545.7- 551.1] Credit side is coming, we will close January 31st, buy balance cd 51,500.
+[ 551.6- 557.5] Now let's do the bank's total, in the bank column, the debit side is 40,000, 9,000, 8,000, 7,000.
+[ 557.9- 567.2] Total 64,000, इसमें से credit वाले bank column का total माइनस करेंगे, तो हमारे पास balance बचेगा 47,800.
+[ 568.7- 569.6] Thank you.

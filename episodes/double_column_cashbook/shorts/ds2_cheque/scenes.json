@@ -1,0 +1,258 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "duration": 58.57,
+ "brand": "Ma'am ki Copy ✏️",
+ "captionWords": 6,
+ "hideProgress": true,
+ "css": "\n#caption { bottom: 430px; max-width: 960px; font-size: 50px; padding: 12px 28px 14px; }\n#brand { top: 150px; left: 50%; right: auto; transform: translateX(-50%); font-size: 34px; }\n#brand img { width: 64px; height: 64px; }\n.card .title { font-size: 58px; } .card .line { font-size: 48px; }\n",
+ "scenes": [
+  {
+   "id": "main",
+   "start": -0.5,
+   "end": 54.8,
+   "items": [
+    {
+     "type": "text",
+     "text": "Cheque mila 🧾",
+     "font": "head",
+     "x": 540,
+     "y": 320,
+     "size": 84,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "par bank mein jama **nahi** kiya?",
+     "x": 540,
+     "y": 440,
+     "size": 56,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "card",
+     "title": "Usi din jama ✅",
+     "color": "green",
+     "x": 40,
+     "y": 540,
+     "w": 1000,
+     "h": 250,
+     "t": 0.8,
+     "hl": [
+      [
+       0.8,
+       7.43
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Bank column ⬆️ (Dr.)",
+       "t": 6.37
+      }
+     ],
+     "out": 30.6
+    },
+    {
+     "type": "card",
+     "title": "Baad mein jama ⏳",
+     "color": "orange",
+     "x": 40,
+     "y": 840,
+     "w": 1000,
+     "h": 250,
+     "t": 8.2,
+     "hl": [
+      [
+       8.2,
+       30.41
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Na Cash ⬆️, na Bank ⬆️",
+       "t": 14.74
+      }
+     ],
+     "out": 30.6
+    },
+    {
+     "type": "text",
+     "text": "Cash Book ke **neeche** ✍️",
+     "font": "head",
+     "x": 540,
+     "y": 600,
+     "size": 62,
+     "t": 31.37
+    },
+    {
+     "type": "journal",
+     "x": 40,
+     "y": 690,
+     "w": 1000,
+     "t": 32.14,
+     "rows": [
+      {
+       "text": "Cheque in Hand A/c ...Dr.",
+       "dr": "₹",
+       "t": 40.22
+      },
+      {
+       "text": "To (jisse mila)",
+       "indent": true,
+       "cr": "₹",
+       "t": 42.14
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Jama ke din 🏦",
+     "font": "head",
+     "x": 540,
+     "y": 1010,
+     "size": 60,
+     "t": 44.74
+    },
+    {
+     "type": "text",
+     "text": "Dr. side: **To Cheque in Hand**",
+     "x": 540,
+     "y": 1110,
+     "size": 52,
+     "t": 50.32
+    },
+    {
+     "type": "text",
+     "text": "Bank column ⬆️",
+     "x": 540,
+     "y": 1200,
+     "size": 52,
+     "t": 52.72
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 54.8,
+   "end": 59.07,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab aap batao 👇",
+     "font": "head",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "t": 54.849999999999994,
+     "dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Jan 5: Cheque mila ₹6,000",
+     "x": 540,
+     "y": 580,
+     "size": 56,
+     "t": 55.15,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Jan 8: bank mein jama",
+     "x": 540,
+     "y": 686,
+     "size": 56,
+     "t": 55.5,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Jan 5 ki entry? 🤔",
+     "x": 540,
+     "y": 792,
+     "size": 76,
+     "t": 55.85,
+     "dur": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "Comment karo 💬",
+     "x": 540,
+     "y": 998,
+     "size": 56,
+     "color": "green",
+     "rot": -4,
+     "t": 56.199999999999996
+    },
+    {
+     "type": "text",
+     "text": "Poora video: Double Column Cash Book ▶️",
+     "x": 540,
+     "y": 1188,
+     "size": 44,
+     "color": "#555",
+     "t": 56.0,
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.89,
+   "e": 6.18,
+   "text": "Agar cheque mila aur aapne **same day** bank mein deposit kar diya,"
+  },
+  {
+   "s": 6.37,
+   "e": 10.6,
+   "text": "toh Cash Book mein **Bank column** badhega."
+  },
+  {
+   "s": 10.6,
+   "e": 15.32,
+   "text": "Lekin agar usi din bank mein deposit **nahi** kiya,"
+  },
+  {
+   "s": 15.32,
+   "e": 19.55,
+   "text": "toh na hum use Cash mein dikha sakte hain, na Bank mein: na Cash badha, na Bank."
+  },
+  {
+   "s": 19.93,
+   "e": 25.41,
+   "text": "Us din cheque humne apne drawer mein rakh liya, bank mein jama nahi karaya,"
+  },
+  {
+   "s": 25.41,
+   "e": 30.41,
+   "text": "kisi aur date mein jaake jama karaya,"
+  },
+  {
+   "s": 30.8,
+   "e": 36.95,
+   "text": "toh hum uski ek entry Cash Book ke **neeche** kar dete hain, Cash Book mein nahi dikhate:"
+  },
+  {
+   "s": 36.95,
+   "e": 43.3,
+   "text": "**Cheque in Hand A/c Dr.** __To__ jisse bhi wo cheque mila."
+  },
+  {
+   "s": 44.74,
+   "e": 49.93,
+   "text": "Lekin jis din wo jama karaya gaya hai, us din hum uski entry Cash Book mein karenge:"
+  },
+  {
+   "s": 49.93,
+   "e": 54.8,
+   "text": "Debit side **To Cheque in Hand**, aur **Bank column** badha denge."
+  },
+  {
+   "s": 55.15,
+   "e": 57.17,
+   "text": "Poora video channel par hai ▶️"
+  }
+ ]
+}

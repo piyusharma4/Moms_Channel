@@ -1,0 +1,2134 @@
+{
+ "brand": "Ma'am ki Copy ✏️",
+ "topic": "Class 11 • Accountancy • Double Column Cash Book",
+ "captionWords": 8,
+ "duration": 548.15,
+ "scenes": [
+  {
+   "id": "intro",
+   "start": -0.5,
+   "end": 10.0,
+   "items": [
+    {
+     "type": "text",
+     "text": "Class 11 • Cash Book ka Part 2 📒",
+     "x": 960,
+     "y": 200,
+     "size": 52,
+     "color": "#555",
+     "t": 0.2
+    },
+    {
+     "type": "text",
+     "text": "**Double Column Cash Book**",
+     "font": "head",
+     "x": 960,
+     "y": 330,
+     "size": 112,
+     "t": 2.12,
+     "dur": 1.0
+    },
+    {
+     "type": "text",
+     "text": "💵 **Cash** column + 🏦 **Bank** column",
+     "x": 960,
+     "y": 470,
+     "size": 66,
+     "t": 4.71
+    },
+    {
+     "type": "card",
+     "title": "Aaj seekhenge",
+     "icon": "🎯",
+     "color": "purple",
+     "x": 330,
+     "y": 545,
+     "w": 1260,
+     "h": 410,
+     "t": 5.87,
+     "lines": [
+      {
+       "text": "Contra Entry (C) 🔁",
+       "t": 6.44
+      },
+      {
+       "text": "Cheque in Hand 🧾 + Balance ⚖️",
+       "t": 7.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "columns",
+   "start": 10.0,
+   "end": 30.29,
+   "items": [
+    {
+     "type": "text",
+     "text": "**2** amount columns, har side par",
+     "font": "head",
+     "x": 960,
+     "y": 175,
+     "size": 74,
+     "t": 10.19
+    },
+    {
+     "type": "card",
+     "title": "Cash column",
+     "sub": "Cash par asar? ➜ yahan",
+     "icon": "💵",
+     "color": "blue",
+     "x": 150,
+     "y": 270,
+     "w": 780,
+     "h": 470,
+     "t": 14.13,
+     "tilt": -1,
+     "hl": [
+      [
+       20.87,
+       25.67
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Cash aaya / Cash gaya",
+       "t": 22.21
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Bank column",
+     "sub": "Bank par asar? ➜ yahan",
+     "icon": "🏦",
+     "color": "purple",
+     "x": 990,
+     "y": 270,
+     "w": 780,
+     "h": 470,
+     "t": 16.06,
+     "tilt": 0.8,
+     "hl": [
+      [
+       25.67,
+       30.29
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Bank mein aaya / gaya",
+       "t": 26.63
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "start": 30.29,
+   "end": 43.37,
+   "items": [
+    {
+     "type": "text",
+     "text": "Rule wahi: **Simple Cash Book** jaisa ✅",
+     "font": "head",
+     "x": 960,
+     "y": 190,
+     "size": 72,
+     "t": 30.48
+    },
+    {
+     "type": "rule",
+     "label": "💵 🏦",
+     "color": "blue",
+     "x": 139,
+     "y": 320,
+     "t": 32.79,
+     "hl": [
+      [
+       34.52,
+       38.56
+      ],
+      [
+       38.56,
+       42.88
+      ]
+     ],
+     "dr": "<b>Increase ⬆️ ➜ Debit</b>",
+     "drT": 35.48,
+     "drGloss": "Cash / Bank **badha**",
+     "drGlossT": 36.44,
+     "cr": "<i>Decrease ⬇️ ➜ Credit</i>",
+     "crT": 39.33,
+     "crGloss": "Cash / Bank __ghata__",
+     "crGlossT": 40.48
+    }
+   ]
+  },
+  {
+   "id": "contra",
+   "start": 43.37,
+   "end": 78.09,
+   "items": [
+    {
+     "type": "text",
+     "text": "**Contra Entry** 🔁 = Cash + Bank dono par asar",
+     "font": "head",
+     "x": 960,
+     "y": 180,
+     "size": 66,
+     "t": 43.75
+    },
+    {
+     "type": "card",
+     "title": "Bank mein jama",
+     "sub": "cash deposit kiya",
+     "icon": "🏦⬅️💵",
+     "color": "blue",
+     "x": 150,
+     "y": 270,
+     "w": 780,
+     "h": 470,
+     "t": 57.79,
+     "tilt": -1,
+     "hl": [
+      [
+       58.75,
+       67.12
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Bank ⬆️ badha",
+       "t": 62.12
+      },
+      {
+       "text": "Cash ⬇️ kam hua",
+       "t": 64.23
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Bank se nikala",
+     "sub": "cash withdraw kiya",
+     "icon": "🏦➡️💵",
+     "color": "purple",
+     "x": 990,
+     "y": 270,
+     "w": 780,
+     "h": 470,
+     "t": 68.85,
+     "tilt": 0.8,
+     "hl": [
+      [
+       68.85,
+       77.6
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Cash ⬆️ badha",
+       "t": 71.25
+      },
+      {
+       "text": "Bank ⬇️ kam hua",
+       "t": 72.4
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "L.F. column mein likho: C",
+     "x": 960,
+     "y": 820,
+     "size": 46,
+     "color": "orange",
+     "rot": -3,
+     "t": 75.58
+    }
+   ]
+  },
+  {
+   "id": "cheque",
+   "start": 78.09,
+   "end": 138.05,
+   "items": [
+    {
+     "type": "text",
+     "text": "Cheque mila 🧾 ➜ **2 case**",
+     "font": "head",
+     "x": 960,
+     "y": 175,
+     "size": 74,
+     "t": 78.48
+    },
+    {
+     "type": "card",
+     "title": "Usi din jama",
+     "sub": "same day deposit",
+     "icon": "✅",
+     "color": "green",
+     "x": 110,
+     "y": 265,
+     "w": 820,
+     "h": 580,
+     "t": 83.57,
+     "tilt": -1,
+     "hl": [
+      [
+       83.57,
+       93.28
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Bank column ⬆️ (Dr.)",
+       "t": 89.44
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Baad mein jama",
+     "sub": "cheque drawer mein rakha",
+     "icon": "⏳",
+     "color": "orange",
+     "x": 990,
+     "y": 265,
+     "w": 820,
+     "h": 580,
+     "t": 93.48,
+     "tilt": 0.8,
+     "hl": [
+      [
+       93.48,
+       137.51
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Us din: na Cash, na Bank",
+       "t": 98.48
+      },
+      {
+       "text": "Neeche: Cheque in Hand A/c Dr.",
+       "t": 119.63
+      },
+      {
+       "text": "Jama: To Cheque in Hand",
+       "t": 132.61
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 138.05,
+   "end": 162.81,
+   "items": [
+    {
+     "type": "qlist",
+     "x": 70,
+     "y": 105,
+     "w": 1780,
+     "t": 138.28,
+     "perCol": 8,
+     "title": "Q. Record in a Double Column Cash Book (Cash + Bank columns) • January 2026",
+     "items": [
+      {
+       "date": "Jan 1",
+       "text": "Cash in hand",
+       "amt": "50,000",
+       "hl": [
+        [
+         150.12,
+         155.69
+        ]
+       ]
+      },
+      {
+       "date": "Jan 1",
+       "text": "Cash at bank",
+       "amt": "40,000",
+       "hl": [
+        [
+         153.38,
+         155.69
+        ]
+       ]
+      },
+      {
+       "date": "Jan 2",
+       "text": "Paid wages by cheque",
+       "amt": "900"
+      },
+      {
+       "date": "Jan 3",
+       "text": "Received cash from Mohan",
+       "amt": "10,000"
+      },
+      {
+       "date": "Jan 4",
+       "text": "Bought goods for cash",
+       "amt": "2,000"
+      },
+      {
+       "date": "Jan 5",
+       "text": "Bought goods by cheque",
+       "amt": "5,000"
+      },
+      {
+       "date": "Jan 6",
+       "text": "Cash sales",
+       "amt": "4,000"
+      },
+      {
+       "date": "Jan 7",
+       "text": "Deposited into bank",
+       "amt": "9,000"
+      },
+      {
+       "date": "Jan 10",
+       "text": "Furniture bought by cheque",
+       "amt": "3,000"
+      },
+      {
+       "date": "Jan 12",
+       "text": "Drew from bank for office",
+       "amt": "1,000"
+      },
+      {
+       "date": "Jan 15",
+       "text": "Cheque from Sethi Bros., deposited",
+       "amt": "8,000"
+      },
+      {
+       "date": "Jan 18",
+       "text": "Received a cheque from Ram",
+       "amt": "7,000"
+      },
+      {
+       "date": "Jan 20",
+       "text": "Deposited Ram's cheque in bank",
+       "amt": ""
+      },
+      {
+       "date": "Jan 25",
+       "text": "Withdrew from bank (personal)",
+       "amt": "1,800"
+      },
+      {
+       "date": "Jan 26",
+       "text": "Paid salaries in cash",
+       "amt": "2,500"
+      },
+      {
+       "date": "Jan 28",
+       "text": "Paid rent by cheque",
+       "amt": "4,500"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "entries1",
+   "start": 162.81,
+   "end": 380.88,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 88,
+     "w": 1700,
+     "t": 163.0,
+     "items": [
+      {
+       "t": 163.0,
+       "date": "Jan 1",
+       "text": "Opening: Cash ₹50,000 • Bank ₹40,000",
+       "amt": "",
+       "verdict": "Opening balance ➜ Dr. side: To Balance b/d",
+       "vt": 165.79,
+       "side": "dr"
+      },
+      {
+       "t": 172.23,
+       "date": "Jan 2",
+       "text": "Wages diye (cheque se)",
+       "amt": "900",
+       "verdict": "Bank gaya ⬇️ ➜ Cr. side • Bank column",
+       "vt": 180.4,
+       "side": "cr"
+      },
+      {
+       "t": 189.06,
+       "date": "Jan 3",
+       "text": "Mohan se cash mila",
+       "amt": "10,000",
+       "verdict": "Cash aaya ⬆️ ➜ Dr. side • Cash column",
+       "vt": 196.17,
+       "side": "dr"
+      },
+      {
+       "t": 203.48,
+       "date": "Jan 4",
+       "text": "Goods khareede (cash se)",
+       "amt": "2,000",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side • Cash column",
+       "vt": 213.84,
+       "side": "cr"
+      },
+      {
+       "t": 222.18,
+       "date": "Jan 5",
+       "text": "Goods khareede (cheque se)",
+       "amt": "5,000",
+       "verdict": "Bank gaya ⬇️ ➜ Cr. side • Bank column",
+       "vt": 228.92,
+       "side": "cr"
+      },
+      {
+       "t": 239.15,
+       "date": "Jan 6",
+       "text": "Cash sales",
+       "amt": "4,000",
+       "verdict": "Cash aaya ⬆️ ➜ Dr. side • Cash column",
+       "vt": 248.19,
+       "side": "dr"
+      },
+      {
+       "t": 255.12,
+       "date": "Jan 7",
+       "text": "Cash bank mein jama kiya",
+       "amt": "9,000",
+       "verdict": "Contra 🔁 Bank ⬆️ Dr. • Cash ⬇️ Cr.",
+       "vt": 260.86,
+       "side": "c"
+      },
+      {
+       "t": 300.43,
+       "date": "Jan 10",
+       "text": "Furniture khareeda (cheque se)",
+       "amt": "3,000",
+       "verdict": "Bank gaya ⬇️ ➜ Cr. side • Bank column",
+       "vt": 314.02,
+       "side": "cr"
+      },
+      {
+       "t": 320.41,
+       "date": "Jan 12",
+       "text": "Bank se cash nikala (office ke liye)",
+       "amt": "1,000",
+       "verdict": "Contra 🔁 Cash ⬆️ Dr. • Bank ⬇️ Cr.",
+       "vt": 327.73,
+       "side": "c"
+      },
+      {
+       "t": 359.66,
+       "date": "Jan 15",
+       "text": "Sethi Bros. ka cheque, usi din bank mein",
+       "amt": "8,000",
+       "verdict": "Bank aaya ⬆️ ➜ Dr. side • Bank column",
+       "vt": 373.1,
+       "side": "dr"
+      }
+     ]
+    },
+    {
+     "type": "cashbook",
+     "double": true,
+     "x": 60,
+     "y": 238,
+     "w": 1800,
+     "t": 162.81,
+     "title": "Double Column Cash Book",
+     "rows": 10,
+     "dr": [
+      {
+       "t": 166.27,
+       "date": "2026 Jan 1",
+       "part": "To Balance b/d",
+       "lf": "",
+       "cash": "50,000",
+       "bank": "40,000"
+      },
+      {
+       "t": 199.63,
+       "date": "Jan 3",
+       "part": "To Mohan",
+       "lf": "",
+       "cash": "10,000",
+       "bank": ""
+      },
+      {
+       "t": 252.42,
+       "date": "Jan 6",
+       "part": "To Sales A/c",
+       "lf": "",
+       "cash": "4,000",
+       "bank": ""
+      },
+      {
+       "t": 286.05,
+       "date": "Jan 7",
+       "part": "To Cash A/c",
+       "lf": "C",
+       "cash": "",
+       "bank": "9,000"
+      },
+      {
+       "t": 348.98,
+       "date": "Jan 12",
+       "part": "To Bank A/c",
+       "lf": "C",
+       "cash": "1,000",
+       "bank": ""
+      },
+      {
+       "t": 376.94,
+       "date": "Jan 15",
+       "part": "To Sethi Bros.",
+       "lf": "",
+       "cash": "",
+       "bank": "8,000"
+      }
+     ],
+     "cr": [
+      {
+       "t": 185.31,
+       "date": "2026 Jan 2",
+       "part": "By Wages A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "900"
+      },
+      {
+       "t": 217.59,
+       "date": "Jan 4",
+       "part": "By Purchases A/c",
+       "lf": "",
+       "cash": "2,000",
+       "bank": ""
+      },
+      {
+       "t": 231.9,
+       "date": "Jan 5",
+       "part": "By Purchases A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "5,000"
+      },
+      {
+       "t": 291.91,
+       "date": "Jan 7",
+       "part": "By Bank A/c",
+       "lf": "C",
+       "cash": "9,000",
+       "bank": ""
+      },
+      {
+       "t": 317.34,
+       "date": "Jan 10",
+       "part": "By Furniture A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "3,000"
+      },
+      {
+       "t": 353.4,
+       "date": "Jan 12",
+       "part": "By Cash A/c",
+       "lf": "C",
+       "cash": "",
+       "bank": "1,000"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "C = Contra (L.F. column)",
+     "x": 960,
+     "y": 760,
+     "size": 44,
+     "color": "orange",
+     "rot": -3,
+     "t": 295.95,
+     "out": 300.43,
+     "overlapOK": true
+    },
+    {
+     "type": "stamp",
+     "text": "C = Contra (L.F. column)",
+     "x": 960,
+     "y": 760,
+     "size": 44,
+     "color": "orange",
+     "rot": -3,
+     "t": 357.15,
+     "out": 359.66,
+     "overlapOK": true
+    }
+   ]
+  },
+  {
+   "id": "chq-hand",
+   "start": 380.88,
+   "end": 415.41,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 88,
+     "w": 1700,
+     "t": 382.34,
+     "items": [
+      {
+       "t": 382.34,
+       "date": "Jan 18",
+       "text": "Ram se cheque mila (abhi jama nahi)",
+       "amt": "7,000",
+       "verdict": "Na Cash ⬆️ na Bank ⬆️ ➜ Cash Book mein NAHI",
+       "vt": 402.72,
+       "side": "c"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Jan 18",
+     "sub": "cheque mila, drawer mein rakha",
+     "icon": "🧾",
+     "color": "orange",
+     "x": 150,
+     "y": 290,
+     "w": 780,
+     "h": 420,
+     "t": 385.99,
+     "tilt": -1,
+     "out": 407.53,
+     "hl": [
+      [
+       402.72,
+       407.05
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Na Cash ⬆️, na Bank ⬆️",
+       "t": 403.78
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Jan 20",
+     "sub": "bank mein jama kiya",
+     "icon": "🏦",
+     "color": "purple",
+     "x": 990,
+     "y": 290,
+     "w": 780,
+     "h": 420,
+     "t": 389.64,
+     "tilt": 0.8,
+     "out": 407.53,
+     "lines": [
+      {
+       "text": "Ab Bank ⬆️ badhega",
+       "t": 401.18
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Cash Book ke **neeche** likho ✍️",
+     "font": "head",
+     "x": 960,
+     "y": 330,
+     "size": 66,
+     "t": 407.82
+    },
+    {
+     "type": "journal",
+     "x": 320,
+     "y": 420,
+     "t": 408.11,
+     "rows": [
+      {
+       "text": "Jan 18  Cheque in Hand A/c  ...Dr.",
+       "dr": "7,000",
+       "t": 410.32
+      },
+      {
+       "text": "To Ram",
+       "indent": true,
+       "cr": "7,000",
+       "t": 412.63
+      }
+     ],
+     "narration": {
+      "text": "(Cheque mila, bank mein abhi jama nahi hua)",
+      "t": 413.49
+     }
+    }
+   ]
+  },
+  {
+   "id": "entries2",
+   "start": 415.41,
+   "end": 478.35,
+   "items": [
+    {
+     "type": "txns",
+     "x": 110,
+     "y": 88,
+     "w": 1700,
+     "t": 415.7,
+     "items": [
+      {
+       "t": 415.7,
+       "date": "Jan 20",
+       "text": "Ram ka cheque bank mein jama",
+       "amt": "7,000",
+       "verdict": "Bank aaya ⬆️ ➜ Dr. side: To Cheque in Hand",
+       "vt": 419.64,
+       "side": "dr"
+      },
+      {
+       "t": 430.03,
+       "date": "Jan 25",
+       "text": "Bank se nikala (personal use)",
+       "amt": "1,800",
+       "verdict": "Drawings ➜ Bank gaya ⬇️ Cr. side",
+       "vt": 442.1,
+       "side": "cr"
+      },
+      {
+       "t": 452.47,
+       "date": "Jan 26",
+       "text": "Salaries diye (cash mein)",
+       "amt": "2,500",
+       "verdict": "Cash gaya ⬇️ ➜ Cr. side • Cash column",
+       "vt": 459.2,
+       "side": "cr"
+      },
+      {
+       "t": 465.27,
+       "date": "Jan 28",
+       "text": "Rent diya (cheque se)",
+       "amt": "4,500",
+       "verdict": "Bank gaya ⬇️ ➜ Cr. side • Bank column",
+       "vt": 470.37,
+       "side": "cr"
+      }
+     ]
+    },
+    {
+     "type": "cashbook",
+     "double": true,
+     "x": 60,
+     "y": 238,
+     "w": 1800,
+     "t": 415.41,
+     "title": "Double Column Cash Book",
+     "rows": 10,
+     "dr": [
+      {
+       "t": 166.27,
+       "date": "2026 Jan 1",
+       "part": "To Balance b/d",
+       "lf": "",
+       "cash": "50,000",
+       "bank": "40,000"
+      },
+      {
+       "t": 199.63,
+       "date": "Jan 3",
+       "part": "To Mohan",
+       "lf": "",
+       "cash": "10,000",
+       "bank": ""
+      },
+      {
+       "t": 252.42,
+       "date": "Jan 6",
+       "part": "To Sales A/c",
+       "lf": "",
+       "cash": "4,000",
+       "bank": ""
+      },
+      {
+       "t": 286.05,
+       "date": "Jan 7",
+       "part": "To Cash A/c",
+       "lf": "C",
+       "cash": "",
+       "bank": "9,000"
+      },
+      {
+       "t": 348.98,
+       "date": "Jan 12",
+       "part": "To Bank A/c",
+       "lf": "C",
+       "cash": "1,000",
+       "bank": ""
+      },
+      {
+       "t": 376.94,
+       "date": "Jan 15",
+       "part": "To Sethi Bros.",
+       "lf": "",
+       "cash": "",
+       "bank": "8,000"
+      },
+      {
+       "t": 425.32,
+       "date": "Jan 20",
+       "part": "To Cheque in Hand",
+       "lf": "",
+       "cash": "",
+       "bank": "7,000"
+      }
+     ],
+     "cr": [
+      {
+       "t": 185.31,
+       "date": "2026 Jan 2",
+       "part": "By Wages A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "900"
+      },
+      {
+       "t": 217.59,
+       "date": "Jan 4",
+       "part": "By Purchases A/c",
+       "lf": "",
+       "cash": "2,000",
+       "bank": ""
+      },
+      {
+       "t": 231.9,
+       "date": "Jan 5",
+       "part": "By Purchases A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "5,000"
+      },
+      {
+       "t": 291.91,
+       "date": "Jan 7",
+       "part": "By Bank A/c",
+       "lf": "C",
+       "cash": "9,000",
+       "bank": ""
+      },
+      {
+       "t": 317.34,
+       "date": "Jan 10",
+       "part": "By Furniture A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "3,000"
+      },
+      {
+       "t": 353.4,
+       "date": "Jan 12",
+       "part": "By Cash A/c",
+       "lf": "C",
+       "cash": "",
+       "bank": "1,000"
+      },
+      {
+       "t": 450.47,
+       "date": "Jan 25",
+       "part": "By Drawings A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "1,800"
+      },
+      {
+       "t": 461.22,
+       "date": "Jan 26",
+       "part": "By Salaries A/c",
+       "lf": "",
+       "cash": "2,500",
+       "bank": ""
+      },
+      {
+       "t": 471.72,
+       "date": "Jan 28",
+       "part": "By Rent A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "4,500"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bal-cash",
+   "start": 478.35,
+   "end": 496.43,
+   "items": [
+    {
+     "type": "text",
+     "text": "Pehle **Cash** ka balance 💵",
+     "font": "head",
+     "x": 960,
+     "y": 175,
+     "size": 74,
+     "t": 479.12
+    },
+    {
+     "type": "sum",
+     "x": 300,
+     "y": 280,
+     "t": 482.68,
+     "title": "Dr. side (Cash column)",
+     "items": [
+      {
+       "v": "50,000",
+       "t": 484.99
+      },
+      {
+       "v": "10,000",
+       "t": 485.95
+      },
+      {
+       "v": "4,000",
+       "t": 486.43
+      },
+      {
+       "v": "1,000",
+       "t": 487.0
+      }
+     ],
+     "total": {
+      "v": "65,000",
+      "t": 487.97
+     }
+    },
+    {
+     "type": "sum",
+     "x": 780,
+     "y": 280,
+     "t": 490.47,
+     "title": "Cr. side (Cash column)",
+     "items": [
+      {
+       "v": "2,000",
+       "t": 490.56
+      },
+      {
+       "v": "9,000",
+       "t": 490.81
+      },
+      {
+       "v": "2,500",
+       "t": 491.06
+      }
+     ],
+     "total": {
+      "v": "13,500",
+      "t": 491.62
+     }
+    },
+    {
+     "type": "sum",
+     "x": 1270,
+     "y": 380,
+     "t": 493.06,
+     "title": "Balance",
+     "items": [
+      {
+       "v": "65,000",
+       "t": 493.16
+      },
+      {
+       "v": "13,500",
+       "t": 493.45,
+       "op": "−"
+      }
+     ],
+     "total": {
+      "v": "51,500",
+      "t": 494.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "cd-cash",
+   "start": 496.43,
+   "end": 502.2,
+   "items": [
+    {
+     "type": "text",
+     "text": "Jan 31: **By Balance c/d** ➜ Cash ₹51,500",
+     "x": 960,
+     "y": 160,
+     "size": 58,
+     "t": 496.72
+    },
+    {
+     "type": "cashbook",
+     "double": true,
+     "x": 60,
+     "y": 238,
+     "w": 1800,
+     "t": 496.43,
+     "title": "Double Column Cash Book",
+     "rows": 10,
+     "dr": [
+      {
+       "t": 466.43,
+       "date": "2026 Jan 1",
+       "part": "To Balance b/d",
+       "lf": "",
+       "cash": "50,000",
+       "bank": "40,000"
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 3",
+       "part": "To Mohan",
+       "lf": "",
+       "cash": "10,000",
+       "bank": ""
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 6",
+       "part": "To Sales A/c",
+       "lf": "",
+       "cash": "4,000",
+       "bank": ""
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 7",
+       "part": "To Cash A/c",
+       "lf": "C",
+       "cash": "",
+       "bank": "9,000"
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 12",
+       "part": "To Bank A/c",
+       "lf": "C",
+       "cash": "1,000",
+       "bank": ""
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 15",
+       "part": "To Sethi Bros.",
+       "lf": "",
+       "cash": "",
+       "bank": "8,000"
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 20",
+       "part": "To Cheque in Hand",
+       "lf": "",
+       "cash": "",
+       "bank": "7,000"
+      }
+     ],
+     "cr": [
+      {
+       "t": 466.43,
+       "date": "2026 Jan 2",
+       "part": "By Wages A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "900"
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 4",
+       "part": "By Purchases A/c",
+       "lf": "",
+       "cash": "2,000",
+       "bank": ""
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 5",
+       "part": "By Purchases A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "5,000"
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 7",
+       "part": "By Bank A/c",
+       "lf": "C",
+       "cash": "9,000",
+       "bank": ""
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 10",
+       "part": "By Furniture A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "3,000"
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 12",
+       "part": "By Cash A/c",
+       "lf": "C",
+       "cash": "",
+       "bank": "1,000"
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 25",
+       "part": "By Drawings A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "1,800"
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 26",
+       "part": "By Salaries A/c",
+       "lf": "",
+       "cash": "2,500",
+       "bank": ""
+      },
+      {
+       "t": 466.43,
+       "date": "Jan 28",
+       "part": "By Rent A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "4,500"
+      }
+     ],
+     "bal": {
+      "date": "Jan 31",
+      "part": "By Balance c/d",
+      "cash": "51,500",
+      "bank": "",
+      "t": 498.93,
+      "hl": [
+       [
+        498.93,
+        502.1
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bal-bank",
+   "start": 502.2,
+   "end": 516.62,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab **Bank** ka balance 🏦",
+     "font": "head",
+     "x": 960,
+     "y": 175,
+     "size": 74,
+     "t": 502.39
+    },
+    {
+     "type": "sum",
+     "x": 230,
+     "y": 280,
+     "t": 504.31,
+     "title": "Dr. side (Bank column)",
+     "items": [
+      {
+       "v": "40,000",
+       "t": 505.95
+      },
+      {
+       "v": "9,000",
+       "t": 506.52
+      },
+      {
+       "v": "8,000",
+       "t": 507.0
+      },
+      {
+       "v": "7,000",
+       "t": 507.49
+      }
+     ],
+     "total": {
+      "v": "64,000",
+      "t": 508.45
+     }
+    },
+    {
+     "type": "sum",
+     "x": 710,
+     "y": 280,
+     "t": 510.95,
+     "title": "Cr. side (Bank column)",
+     "items": [
+      {
+       "v": "900",
+       "t": 511.04
+      },
+      {
+       "v": "5,000",
+       "t": 511.24
+      },
+      {
+       "v": "3,000",
+       "t": 511.44
+      },
+      {
+       "v": "1,000",
+       "t": 511.64000000000004
+      },
+      {
+       "v": "1,800",
+       "t": 511.84000000000003
+      },
+      {
+       "v": "4,500",
+       "t": 512.04
+      }
+     ],
+     "total": {
+      "v": "16,200",
+      "t": 512.68
+     }
+    },
+    {
+     "type": "sum",
+     "x": 1220,
+     "y": 380,
+     "t": 513.93,
+     "title": "Balance",
+     "items": [
+      {
+       "v": "64,000",
+       "t": 514.02
+      },
+      {
+       "v": "16,200",
+       "t": 514.31,
+       "op": "−"
+      }
+     ],
+     "total": {
+      "v": "47,800",
+      "t": 515.56
+     }
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "start": 516.62,
+   "end": 525.16,
+   "items": [
+    {
+     "type": "text",
+     "text": "Cash **₹51,500** ✅   Bank **₹47,800** ✅",
+     "font": "head",
+     "x": 960,
+     "y": 160,
+     "size": 64,
+     "t": 516.81
+    },
+    {
+     "type": "cashbook",
+     "double": true,
+     "x": 60,
+     "y": 238,
+     "w": 1800,
+     "t": 516.62,
+     "title": "Double Column Cash Book",
+     "rows": 10,
+     "dr": [
+      {
+       "t": 486.62,
+       "date": "2026 Jan 1",
+       "part": "To Balance b/d",
+       "lf": "",
+       "cash": "50,000",
+       "bank": "40,000"
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 3",
+       "part": "To Mohan",
+       "lf": "",
+       "cash": "10,000",
+       "bank": ""
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 6",
+       "part": "To Sales A/c",
+       "lf": "",
+       "cash": "4,000",
+       "bank": ""
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 7",
+       "part": "To Cash A/c",
+       "lf": "C",
+       "cash": "",
+       "bank": "9,000"
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 12",
+       "part": "To Bank A/c",
+       "lf": "C",
+       "cash": "1,000",
+       "bank": ""
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 15",
+       "part": "To Sethi Bros.",
+       "lf": "",
+       "cash": "",
+       "bank": "8,000"
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 20",
+       "part": "To Cheque in Hand",
+       "lf": "",
+       "cash": "",
+       "bank": "7,000"
+      }
+     ],
+     "cr": [
+      {
+       "t": 486.62,
+       "date": "2026 Jan 2",
+       "part": "By Wages A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "900"
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 4",
+       "part": "By Purchases A/c",
+       "lf": "",
+       "cash": "2,000",
+       "bank": ""
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 5",
+       "part": "By Purchases A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "5,000"
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 7",
+       "part": "By Bank A/c",
+       "lf": "C",
+       "cash": "9,000",
+       "bank": ""
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 10",
+       "part": "By Furniture A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "3,000"
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 12",
+       "part": "By Cash A/c",
+       "lf": "C",
+       "cash": "",
+       "bank": "1,000"
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 25",
+       "part": "By Drawings A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "1,800"
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 26",
+       "part": "By Salaries A/c",
+       "lf": "",
+       "cash": "2,500",
+       "bank": ""
+      },
+      {
+       "t": 486.62,
+       "date": "Jan 28",
+       "part": "By Rent A/c",
+       "lf": "",
+       "cash": "",
+       "bank": "4,500"
+      }
+     ],
+     "bal": {
+      "date": "Jan 31",
+      "part": "By Balance c/d",
+      "cash": "51,500",
+      "bank": "47,800",
+      "t": 516.81,
+      "hl": [
+       [
+        516.81,
+        519.25
+       ]
+      ]
+     },
+     "totals": {
+      "t": 517.39,
+      "drCash": "65,000",
+      "drBank": "64,000",
+      "crCash": "65,000",
+      "crBank": "64,000"
+     }
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "start": 525.16,
+   "end": 531.6,
+   "items": [
+    {
+     "type": "text",
+     "text": "Practice question ✍️ (comment mein bhi hai)",
+     "font": "head",
+     "x": 960,
+     "y": 165,
+     "size": 64,
+     "t": 525.36
+    },
+    {
+     "type": "qlist",
+     "x": 330,
+     "y": 250,
+     "w": 1260,
+     "t": 525.66,
+     "perCol": 5,
+     "title": "Double Column Cash Book banao • March 2026",
+     "items": [
+      {
+       "date": "Mar 1",
+       "text": "Cash ₹20,000 • Bank ₹15,000",
+       "amt": ""
+      },
+      {
+       "date": "Mar 5",
+       "text": "Cash deposited into bank",
+       "amt": "6,000"
+      },
+      {
+       "date": "Mar 9",
+       "text": "Cheque from Rita, deposited same day",
+       "amt": "4,000"
+      },
+      {
+       "date": "Mar 14",
+       "text": "Withdrew from bank for office",
+       "amt": "2,000"
+      },
+      {
+       "date": "Mar 20",
+       "text": "Paid rent by cheque",
+       "amt": "3,000"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Balance comment mein likho 👇",
+     "x": 960,
+     "y": 840,
+     "size": 46,
+     "color": "green",
+     "rot": -3,
+     "t": 527.5600000000001
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 531.6,
+   "end": 548.15,
+   "items": [
+    {
+     "type": "text",
+     "text": "Thank you bachchon 🙏",
+     "font": "head",
+     "x": 560,
+     "y": 230,
+     "size": 76,
+     "t": 531.8000000000001
+    },
+    {
+     "type": "text",
+     "text": "Yaad rakho 👇",
+     "x": 560,
+     "y": 370,
+     "size": 46,
+     "color": "#555",
+     "t": 532.2
+    },
+    {
+     "type": "text",
+     "text": "🔁 **Contra** = Cash + Bank dono (C)",
+     "x": 560,
+     "y": 470,
+     "size": 42,
+     "t": 532.6
+    },
+    {
+     "type": "text",
+     "text": "🧾 Baad mein jama = **Cheque in Hand**",
+     "x": 560,
+     "y": 570,
+     "size": 42,
+     "t": 533.2
+    },
+    {
+     "type": "text",
+     "text": "Subscribe karo 🔔",
+     "font": "head",
+     "x": 560,
+     "y": 740,
+     "size": 64,
+     "color": "red",
+     "t": 533.6
+    },
+    {
+     "type": "text",
+     "text": "Poora chapter: playlist 👉",
+     "x": 560,
+     "y": 850,
+     "size": 46,
+     "color": "#444",
+     "t": 540.79
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.0,
+   "e": 4.62,
+   "text": "Hello kids, how are you? Today we will do **Double Column Cash Book**."
+  },
+  {
+   "s": 4.71,
+   "e": 9.42,
+   "text": "As you can see from the name, Double Column means that there are **two columns**."
+  },
+  {
+   "s": 10.19,
+   "e": 15.48,
+   "text": "Toh Double Column Cash Book mein humein do column banane padte hain:"
+  },
+  {
+   "s": 15.48,
+   "e": 20.67,
+   "text": "ek **Cash** column aur ek **Bank** ka column. Saari transactions jo Cash aur Bank ko affect karti hain."
+  },
+  {
+   "s": 20.87,
+   "e": 25.67,
+   "text": "Lekin dhyan rakhna hai ki jisse **Cash** kam ya zyada ho raha hai, use **Cash column** mein daalna hai,"
+  },
+  {
+   "s": 25.67,
+   "e": 30.38,
+   "text": "aur jisse **Bank** kam ya zyada ho raha hai, use **Bank column** mein daalna hai."
+  },
+  {
+   "s": 30.38,
+   "e": 34.23,
+   "text": "Rule same wahi follow karna hai jo humne Simple Cash Book mein kiya tha."
+  },
+  {
+   "s": 34.52,
+   "e": 38.56,
+   "text": "Cash ya Bank **badh** raha hai, toh use **Debit side** dikhana hai,"
+  },
+  {
+   "s": 38.56,
+   "e": 42.5,
+   "text": "aur Cash ya Bank __kam__ ho raha hai, toh use __Credit side__ dikhana hai."
+  },
+  {
+   "s": 43.56,
+   "e": 49.71,
+   "text": "Lekin Two Column Cash Book mein ek cheez ka dhyan rakhna hota hai,"
+  },
+  {
+   "s": 49.71,
+   "e": 55.87,
+   "text": "kuch transactions Cash Book ki **dono sides** ko affect karti hain: Cash aur Bank dono involved."
+  },
+  {
+   "s": 55.96,
+   "e": 61.35,
+   "text": "Aisi transaction ko hum **Contra Entry** bolte hain. Agar humne bank mein paisa jama karwaya,"
+  },
+  {
+   "s": 61.35,
+   "e": 67.12,
+   "text": "toh hamara **Bank badhega**, __Cash kam__ ho jaayega. Cash par bhi effect, Bank par bhi."
+  },
+  {
+   "s": 67.4,
+   "e": 72.21,
+   "text": "Ye Contra Entry hogi. Business ne bank se paisa **withdraw** karwaya,"
+  },
+  {
+   "s": 72.21,
+   "e": 77.6,
+   "text": "toh ismein bhi Cash aur Bank dono involved ho gaye, toh ise bhi **Contra Entry** bolte hain."
+  },
+  {
+   "s": 78.28,
+   "e": 83.57,
+   "text": "Isi tarah jab humein **cheque receive** hota hai, toh kuch baaton ka dhyan rakhna hota hai."
+  },
+  {
+   "s": 83.57,
+   "e": 88.86,
+   "text": "Agar cheque mila aur aapne **same day** bank mein deposit kar diya,"
+  },
+  {
+   "s": 89.05,
+   "e": 93.28,
+   "text": "toh Cash Book mein **Bank column** badhega."
+  },
+  {
+   "s": 93.28,
+   "e": 98.0,
+   "text": "Lekin agar usi din bank mein deposit **nahi** kiya,"
+  },
+  {
+   "s": 98.0,
+   "e": 102.23,
+   "text": "toh na hum use Cash mein dikha sakte hain, na Bank mein: na Cash badha, na Bank."
+  },
+  {
+   "s": 102.61,
+   "e": 108.09,
+   "text": "Us din cheque humne apne drawer mein rakh liya, bank mein jama nahi karaya,"
+  },
+  {
+   "s": 108.09,
+   "e": 113.09,
+   "text": "kisi aur date mein jaake jama karaya,"
+  },
+  {
+   "s": 113.48,
+   "e": 119.63,
+   "text": "toh hum uski ek entry Cash Book ke **neeche** kar dete hain, Cash Book mein nahi dikhate:"
+  },
+  {
+   "s": 119.63,
+   "e": 125.98,
+   "text": "**Cheque in Hand A/c Dr.** __To__ jisse bhi wo cheque mila."
+  },
+  {
+   "s": 127.42,
+   "e": 132.61,
+   "text": "Lekin jis din wo jama karaya gaya hai, us din hum uski entry Cash Book mein karenge:"
+  },
+  {
+   "s": 132.61,
+   "e": 137.51,
+   "text": "Debit side **To Cheque in Hand**, aur **Bank column** badha denge."
+  },
+  {
+   "s": 138.28,
+   "e": 142.9,
+   "text": "Chaliye, ab ek example ki help se Double Column Cash Book samajhte hain."
+  },
+  {
+   "s": 142.9,
+   "e": 148.67,
+   "text": "Record the following transactions in a Double Column Cash Book with Cash and Bank column. 2026."
+  },
+  {
+   "s": 149.15,
+   "e": 155.6,
+   "text": "First transaction: January 1, Cash in hand is **50,000** and Cash at bank is **40,000**."
+  },
+  {
+   "s": 156.17,
+   "e": 161.94,
+   "text": "Two Column Cash Book ka format same tarah banayenge. Let's start, Debit side."
+  },
+  {
+   "s": 163.0,
+   "e": 167.9,
+   "text": "Date column: 2026, January 1, **To Balance b/d**."
+  },
+  {
+   "s": 167.9,
+   "e": 172.62,
+   "text": "Cash column **50,000**, Bank column **40,000**."
+  },
+  {
+   "s": 172.62,
+   "e": 178.0,
+   "text": "January 2: Paid wages by cheque, Rs. 900."
+  },
+  {
+   "s": 178.0,
+   "e": 183.38,
+   "text": "900 rupees ki payment hui hai, lekin cheque ke through, toh Credit side Bank ko kam karenge."
+  },
+  {
+   "s": 183.38,
+   "e": 188.67,
+   "text": "Credit side likhenge: January 2, **By Wages**, Rs. 900."
+  },
+  {
+   "s": 189.06,
+   "e": 193.96,
+   "text": "January 3: Received cash from Mohan, Rs. 10,000."
+  },
+  {
+   "s": 194.35,
+   "e": 197.81,
+   "text": "Mohan se cash receive hua hai, Cash **badhega**, Debit side likhenge."
+  },
+  {
+   "s": 198.38,
+   "e": 203.0,
+   "text": "January 3 ko **To Mohan**, aur Cash wale column mein **10,000**."
+  },
+  {
+   "s": 203.48,
+   "e": 208.96,
+   "text": "January 4: Bought goods for cash, Rs. 2,000."
+  },
+  {
+   "s": 209.85,
+   "e": 214.22,
+   "text": "Goods khareedi hain 2,000 rupees ki, aur wo bhi cash, toh Cash __jaayega__."
+  },
+  {
+   "s": 214.61,
+   "e": 221.7,
+   "text": "January 4, Credit side, **By Purchases A/c**, Rs. 2,000, Cash wale column mein."
+  },
+  {
+   "s": 222.18,
+   "e": 225.65,
+   "text": "January 5: Bought goods by cheque, Rs. 5,000."
+  },
+  {
+   "s": 226.81,
+   "e": 231.33,
+   "text": "Goods khareedi hain, but payment cheque ke through hui hai, toh Credit side likhenge,"
+  },
+  {
+   "s": 231.9,
+   "e": 238.86,
+   "text": "**By Purchases**, January 5 ko, 5,000 **Bank** wale column mein."
+  },
+  {
+   "s": 239.15,
+   "e": 242.71,
+   "text": "January 6: Cash sales, Rs. 4,000."
+  },
+  {
+   "s": 243.96,
+   "e": 250.3,
+   "text": "Humne nakad maal becha hai, toh Cash aayega, Cash **badhega**, Debit side likhenge,"
+  },
+  {
+   "s": 250.88,
+   "e": 254.53,
+   "text": "January 6, **To Sales**, aur Cash wale column mein."
+  },
+  {
+   "s": 255.12,
+   "e": 258.16,
+   "text": "January 7: Deposited into bank, Rs. 9,000."
+  },
+  {
+   "s": 258.93,
+   "e": 261.43,
+   "text": "Ab dekhiye, ye aa gayi aapki **Contra Entry**!"
+  },
+  {
+   "s": 262.11,
+   "e": 266.14,
+   "text": "Dhyan se suniye. Jab humne bank mein paisa deposit kiya hai,"
+  },
+  {
+   "s": 266.53,
+   "e": 269.99,
+   "text": "toh hamara **Bank badhega** aur hamara __Cash kam__ ho jaayega."
+  },
+  {
+   "s": 270.47,
+   "e": 276.05,
+   "text": "Toh ye 9,000 **dono side** lena padega. Debit side hum Bank wale column mein dikhayenge,"
+  },
+  {
+   "s": 276.72,
+   "e": 282.59,
+   "text": "Credit side Cash wale column mein, kyunki bank balance badh gaya aur cash kam ho gaya."
+  },
+  {
+   "s": 282.87,
+   "e": 287.01,
+   "text": "Bank wale column mein 9,000 dikhayenge toh Debit side likhenge **To Cash**,"
+  },
+  {
+   "s": 287.68,
+   "e": 292.87,
+   "text": "aur Cash wale column mein dikhayenge toh likhenge __By Bank A/c__."
+  },
+  {
+   "s": 293.16,
+   "e": 299.22,
+   "text": "Is entry ko highlight karne ke liye **L.F.** wale column mein **C** likh dete hain: C for Contra."
+  },
+  {
+   "s": 300.43,
+   "e": 308.64,
+   "text": "Next: January 10, Purchased furniture by cheque, Rs. 3,000."
+  },
+  {
+   "s": 309.31,
+   "e": 315.56,
+   "text": "3,000 ka furniture purchase kiya hai, cheque se payment hui hai, Credit side aayega:"
+  },
+  {
+   "s": 316.14,
+   "e": 319.74,
+   "text": "January 10, **By Furniture**, Bank wale column mein 3,000."
+  },
+  {
+   "s": 320.41,
+   "e": 325.8,
+   "text": "January 12: Withdrew from bank for office use, Rs. 1,000."
+  },
+  {
+   "s": 326.76,
+   "e": 332.44,
+   "text": "Yahan dekhiye, phir **Contra Entry** aa gayi hai. Office use ke liye bank se 1,000 nikaale."
+  },
+  {
+   "s": 333.01,
+   "e": 338.01,
+   "text": "Toh kya hoga? Hamara **Cash badh** jaayega aur hamara __Bank kam__ ho jaayega."
+  },
+  {
+   "s": 338.5,
+   "e": 345.03,
+   "text": "Cash badh raha hai, isliye Debit side hum Cash wale column mein daalenge,"
+  },
+  {
+   "s": 345.23,
+   "e": 347.63,
+   "text": "aur Credit side Bank wale column mein."
+  },
+  {
+   "s": 348.3,
+   "e": 352.25,
+   "text": "Cash wale column mein daalenge toh likhenge **To Bank**,"
+  },
+  {
+   "s": 352.53,
+   "e": 356.28,
+   "text": "Bank wale column mein daala hai toh likhenge __By Cash__,"
+  },
+  {
+   "s": 357.15,
+   "e": 359.17,
+   "text": "aur L.F. wale column mein likh denge **C**."
+  },
+  {
+   "s": 359.66,
+   "e": 367.52,
+   "text": "January 15: Received a cheque of Rs. 8,000 from Sethi Bros. and deposited in bank on the same day."
+  },
+  {
+   "s": 368.0,
+   "e": 375.5,
+   "text": "8,000 Sethi Bros. se mile aur same day bank mein deposit, toh Bank balance **badh** gaya,"
+  },
+  {
+   "s": 375.69,
+   "e": 380.5,
+   "text": "Debit side likhenge **To Sethi Bros.**, Bank column mein 8,000."
+  },
+  {
+   "s": 381.08,
+   "e": 385.51,
+   "text": "Next: Received cheque from Ram, Rs. 7,000."
+  },
+  {
+   "s": 385.8,
+   "e": 393.88,
+   "text": "January 18 ko cheque receive kiya Ram se, aur January 20 ko bank mein deposit kiya."
+  },
+  {
+   "s": 394.36,
+   "e": 401.95,
+   "text": "Ram se January 18 ko 7,000 ka cheque mila tha, use January 20 ko jaake deposit kiya."
+  },
+  {
+   "s": 402.43,
+   "e": 407.05,
+   "text": "January 18 ko toh **na Cash badhega, na Bank badhega**, isliye"
+  },
+  {
+   "s": 407.82,
+   "e": 413.97,
+   "text": "Cash Book ke **neeche** entry pass kar sakte hain: **Cheque in Hand A/c Dr.** __To Ram__, 7,000."
+  },
+  {
+   "s": 414.45,
+   "e": 418.39,
+   "text": "Aur January 20 ko jab humne wo bank mein deposit kiya,"
+  },
+  {
+   "s": 419.07,
+   "e": 423.2,
+   "text": "toh hamara Bank balance **badh** jaayega. Likhna padega January 20 ko,"
+  },
+  {
+   "s": 423.59,
+   "e": 428.78,
+   "text": "Particulars mein **To Cheque in Hand**, aur Bank wale column mein 7,000."
+  },
+  {
+   "s": 430.03,
+   "e": 435.66,
+   "text": "January 25: Withdrew from bank for personal use, Rs. 1,800."
+  },
+  {
+   "s": 437.49,
+   "e": 442.68,
+   "text": "Bank se withdrawal personal use ke liye kiya hai, ye hamari **Drawings** ban jaayengi."
+  },
+  {
+   "s": 443.16,
+   "e": 446.24,
+   "text": "Bank balance __kam__ hoga, kyunki withdrawal hua hai,"
+  },
+  {
+   "s": 446.81,
+   "e": 452.1,
+   "text": "Credit side likhenge: January 25 ko **By Drawings**, 1,800."
+  },
+  {
+   "s": 452.47,
+   "e": 456.32,
+   "text": "January 26: Paid salary, Rs. 2,500 in cash."
+  },
+  {
+   "s": 456.51,
+   "e": 463.14,
+   "text": "Salary paid 2,500, cash paid, Credit side jaayega: **By Salaries**, 2,500."
+  },
+  {
+   "s": 465.27,
+   "e": 468.35,
+   "text": "January 28: Paid rent by cheque, Rs. 4,500."
+  },
+  {
+   "s": 469.41,
+   "e": 472.97,
+   "text": "Rent pay hua hai, payment hua hai, Credit side aayega: **By Rent A/c**,"
+  },
+  {
+   "s": 472.97,
+   "e": 476.14,
+   "text": "but cheque se payment hua hai, isliye Bank wale column mein 4,500."
+  },
+  {
+   "s": 479.12,
+   "e": 481.91,
+   "text": "Iska **balance** nikaalenge. Pehle Cash ka balance."
+  },
+  {
+   "s": 482.68,
+   "e": 487.2,
+   "text": "Cash ka Debit side total karte hain: 50,000, 10,000, 4,000, 1,000."
+  },
+  {
+   "s": 487.97,
+   "e": 492.49,
+   "text": "Total **65,000**. Usmein se Credit side ka total minus karenge,"
+  },
+  {
+   "s": 493.06,
+   "e": 495.08,
+   "text": "toh balance bachega **51,500**."
+  },
+  {
+   "s": 496.72,
+   "e": 500.85,
+   "text": "Credit side: January 31, **By Balance c/d**, 51,500."
+  },
+  {
+   "s": 502.39,
+   "e": 507.58,
+   "text": "Ab Bank ka total. Bank column, Debit side: 40,000, 9,000, 8,000, 7,000."
+  },
+  {
+   "s": 508.45,
+   "e": 513.45,
+   "text": "Total **64,000**. Isme se Credit wale Bank column ka total minus karenge,"
+  },
+  {
+   "s": 513.93,
+   "e": 516.14,
+   "text": "toh balance bachega **47,800**."
+  },
+  {
+   "s": 518.81,
+   "e": 519.06,
+   "text": "Thank you."
+  },
+  {
+   "s": 520.8,
+   "e": 524.9099791666666,
+   "text": "Toh bachchon, aaj ke liye itna hi."
+  },
+  {
+   "s": 525.36,
+   "e": 531.0,
+   "text": "Ek **practice question** comment mein diya hai. Apna answer wahin likhiye, main dekhungi."
+  }
+ ]
+}

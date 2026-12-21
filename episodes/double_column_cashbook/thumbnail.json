@@ -1,0 +1,17 @@
+{
+ "brand": "Ma'am ki Copy ✏️",
+ "captions": [],
+ "duration": 10,
+ "hideProgress": true,
+ "scenes": [
+  {"id": "thumb", "start": 0, "end": 99, "items": [
+   {"type": "text", "text": "DOUBLE COLUMN", "font": "head", "x": 760, "y": 210, "size": 150, "color": "blue", "t": 0, "write": false},
+   {"type": "text", "text": "CASH BOOK", "font": "head", "x": 760, "y": 390, "size": 200, "color": "red", "t": 0, "write": false},
+   {"type": "text", "text": "Contra 🔁 + Cheque 🧾", "x": 760, "y": 640, "size": 100, "t": 0, "write": false, "hl": [[0, 99]]},
+   {"type": "stamp", "text": "Easy Hindi • Full Question ✅", "x": 760, "y": 850, "size": 64, "color": "purple", "rot": -3, "t": 0},
+   {"type": "emoji", "text": "💵", "x": 1690, "y": 300, "size": 250, "t": 0},
+   {"type": "emoji", "text": "🏦", "x": 1690, "y": 640, "size": 250, "t": 0},
+   {"type": "stamp", "text": "Class 11", "x": 1690, "y": 900, "size": 64, "color": "green", "rot": -8, "t": 0}
+  ]}
+ ]
+}

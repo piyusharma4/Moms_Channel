@@ -1,0 +1,56 @@
+=== MAAM KI COPY UPLOAD FILE v1 ===
+VIDEO: Short: Contra Entry kya hai?
+TRACKER_ID: CS2
+FILES: ds1_contra.mp4
+LENGTH: 0:38
+TYPE: short
+
+=== TITLE ===
+Contra Entry kya hai? Double Column Cash Book | Class 11 #shorts
+
+=== TITLE_B ===
+
+=== TITLE_C ===
+
+=== DESCRIPTION ===
+Cash bank mein jama kiya ya bank se cash nikala? Cash aur Bank dono par asar ➜ Contra Entry 🔁 Dono sides likho, L.F. mein "C".
+
+Poora question solved: <C2 link>
+Simple Cash Book: https://youtu.be/MELTjWmOEL4
+
+#Class11Accountancy #CashBook #ContraEntry
+
+=== TAGS ===
+contra entry,double column cash book,cash book class 11,class 11 accountancy,maam ki copy
+
+=== PLAYLIST ===
+Class 11 Accountancy: Cash Book
+
+=== SETTINGS ===
+Audience: No, it's not made for kids
+Altered or synthetic content: No
+Video language: Hindi
+Category: Education
+Comments: On
+
+=== SUBTITLES ===
+none (captions are burned in)
+
+=== END_SCREEN ===
+none (Short). Related video = C2 "Double Column Cash Book Class 11 | Contra Entry & Cheque in Hand in Hindi"
+
+=== CARDS ===
+none (Short)
+
+=== SCHEDULE ===
+Thursday 24 Dec 2026, 6:00 PM IST (the day after C2; only once C2 is live and the Tracker says Maam approved = YES)
+
+=== PINNED_COMMENT ===
+Bank se ₹5,000 nikaale office use ke liye: Contra hai ya nahi? Comment karo 👇
+
+=== PINNED_COMMENT_ANSWER (do not post; for replying to students) ===
+Haan, Contra ✅ Dr. side Cash column "To Bank A/c" 5,000 (C) • Cr. side Bank column "By Cash A/c" 5,000 (C)
+
+=== AFTER_LIVE ===
+Replace <C2 link> in the description with C2's link.
+=== END ===
