@@ -36,7 +36,7 @@ For the first 10 seconds the screen shows the title, "Cash column + Bank column"
 - CS3 `ds2_cheque`, 0:59: "Cheque mila, jama nahi kiya?" The Cheque in Hand rule, the topic students most often get wrong.
 - Both open on a question on screen, close with her "Poora video channel par hai", and end on an "Ab aap batao" question
   card (comments). CS1 (Cash Book Short) is our best Short: 64.7% stayed to watch. These keep the same style.
-- Schedule: C2 Wed 23 Dec, CS2 Thu 24 Dec, CS3 Sat 26 Dec, all 6:00 PM IST, each only after approval.
+- Schedule (Ma'am approved 21 Dec): C2 Tue 22 Dec, CS2 Wed 23 Dec, CS3 Thu 24 Dec, all 6:00 PM IST.
 
 ## Thumbnail
 `thumbnail.jpg`: "DOUBLE COLUMN / CASH BOOK" (the search words, very large), "Contra + Cheque" (the hard parts),
