@@ -42,3 +42,8 @@ fits Shorts even better, so the Shorts use it as is.
 ## Shorts (same recordings, her voice; end with her "Poora video channel par hai")
 - `shorts/ds1_contra/ds1_contra.mp4`, 0:38: Contra Entry kya hai? (CS2)
 - `shorts/ds2_cheque/ds2_cheque.mp4`, 0:59: Cheque mila, jama nahi kiya? Cheque in Hand (CS3)
+
+## Added 23 Dec: two solved cheque Shorts (Ma'am's request; waiting for her OK)
+- `shorts/ds3_sameday/ds3_sameday.mp4`, 0:25: cheque mila, usi din jama (Jan 15, Sethi Bros. 8,000) (CS6)
+- `shorts/ds4_laterday/ds4_laterday.mp4`, 0:43: cheque 18 ko mila, 20 ko jama (Jan 18/20, Ram 7,000) (CS7)
+- CS3 teaches the rule; these two show the entries. In CS7 one sentence she says twice is left out.

@@ -1,0 +1,204 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "duration": 24.93,
+ "brand": "Ma'am ki Copy ✏️",
+ "captionWords": 6,
+ "hideProgress": true,
+ "css": "\n#caption { bottom: 430px; max-width: 960px; font-size: 50px; padding: 12px 28px 14px; }\n#brand { top: 150px; left: 50%; right: auto; transform: translateX(-50%); font-size: 34px; }\n#brand img { width: 64px; height: 64px; }\n.card .title { font-size: 58px; } .card .line { font-size: 50px; }\n.sh-head > div { font-size: 34px; line-height: 36px; } .sh-title { font-size: 38px; line-height: 50px; }\n",
+ "scenes": [
+  {
+   "id": "main",
+   "start": -0.5,
+   "end": 21.16,
+   "items": [
+    {
+     "type": "text",
+     "text": "Cheque mila 🧾",
+     "font": "head",
+     "x": 540,
+     "y": 320,
+     "size": 84,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "**Usi din** bank mein jama. Entry? 🤔",
+     "x": 540,
+     "y": 440,
+     "size": 58,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "card",
+     "title": "Jan 15 • ₹8,000",
+     "color": "blue",
+     "x": 40,
+     "y": 530,
+     "w": 1000,
+     "h": 350,
+     "t": 0.12,
+     "hl": [
+      [
+       0.12,
+       7.98
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Sethi Bros. ka cheque",
+       "t": 2.59
+      },
+      {
+       "text": "Same day bank mein jama 🏦",
+       "t": 5.48
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Bank** ⬆️ badha ➜ Debit side",
+     "font": "head",
+     "x": 540,
+     "y": 965,
+     "size": 58,
+     "t": 13.56
+    },
+    {
+     "type": "sheet",
+     "x": 40,
+     "y": 1040,
+     "w": 1000,
+     "t": 16.15,
+     "title": "Cash Book • Debit side",
+     "fs": 46,
+     "rh": 76,
+     "minRows": 1,
+     "cols": [
+      {
+       "h": "Date",
+       "w": 170
+      },
+      {
+       "h": "Particulars"
+      },
+      {
+       "h": "Cash (₹)",
+       "w": 170,
+       "a": "r"
+      },
+      {
+       "h": "Bank (₹)",
+       "w": 190,
+       "a": "r",
+       "c": "green",
+       "bg": "#1f4bb8"
+      }
+     ],
+     "rows": [
+      {
+       "t": 17.4,
+       "c": [
+        "Jan 15",
+        "To Sethi Bros.",
+        "",
+        "8,000"
+       ],
+       "ct": {
+        "3": 19.23
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 21.16,
+   "end": 25.43,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab aap batao 👇",
+     "font": "head",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "t": 21.21,
+     "dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "Amit ka cheque ₹6,500,",
+     "x": 540,
+     "y": 580,
+     "size": 60,
+     "t": 21.51,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "usi din bank mein jama.",
+     "x": 540,
+     "y": 690,
+     "size": 60,
+     "t": 21.860000000000003,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Kaun sa column? 🤔",
+     "x": 540,
+     "y": 800,
+     "size": 72,
+     "t": 22.21,
+     "dur": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "Comment karo 💬",
+     "x": 540,
+     "y": 1002,
+     "size": 56,
+     "color": "green",
+     "rot": -4,
+     "t": 22.56
+    },
+    {
+     "type": "text",
+     "text": "Poora video: Double Column Cash Book ▶️",
+     "x": 540,
+     "y": 1192,
+     "size": 44,
+     "color": "#555",
+     "t": 22.36,
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.12,
+   "e": 7.98,
+   "text": "January 15: Received a cheque of ₹8,000 from Sethi Bros. and deposited in bank on the same day."
+  },
+  {
+   "s": 8.46,
+   "e": 15.96,
+   "text": "8,000 Sethi Bros. se mile aur same day bank mein deposit, toh Bank balance **badh** gaya,"
+  },
+  {
+   "s": 16.15,
+   "e": 20.96,
+   "text": "Debit side likhenge **To Sethi Bros.**, Bank column mein 8,000."
+  },
+  {
+   "s": 21.51,
+   "e": 23.53,
+   "text": "Poora video channel par hai ▶️"
+  }
+ ]
+}
