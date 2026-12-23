@@ -4,3 +4,26 @@ rendering 8024 frames @30fps with 4 workers
   frame 4200 / 6018
   frame 6300 / 8024
   frame 300 / 2006
+  frame 2400 / 4012
+  frame 4500 / 6018
+  frame 600 / 2006
+  frame 6600 / 8024
+  frame 2700 / 4012
+  frame 4800 / 6018
+  frame 900 / 2006
+  frame 6900 / 8024
+  frame 3000 / 4012
+  frame 5100 / 6018
+  frame 1200 / 2006
+  frame 7200 / 8024
+  frame 3300 / 4012
+  frame 5400 / 6018
+  frame 1500 / 2006
+  frame 7500 / 8024
+  frame 3600 / 4012
+  frame 5700 / 6018
+  frame 1800 / 2006
+  frame 7800 / 8024
+  frame 3900 / 4012
+  frame 6000 / 6018
+done: episodes/petty_cashbook_p1/petty_cashbook_p1_FINAL.mp4 in 431s

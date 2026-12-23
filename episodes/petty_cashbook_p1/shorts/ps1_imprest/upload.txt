@@ -46,10 +46,10 @@ none (Short)
 NOT APPROVED YET. DO NOT UPLOAD, SCHEDULE OR PUBLISH. Piyush reviews with Ma'am first. Must go out after C3.
 
 === PINNED_COMMENT ===
-₹1,500 mile the, ₹940 kharch hue. Agle mahine kitna milega? Comment karo 👇
+₹2,000 mile the, ₹1,020 kharch hue. Agle mahine kitna milega? Comment karo 👇
 
 === PINNED_COMMENT_ANSWER (do not post; for replying to students) ===
-₹940 ✅ Jitna kharch hua, utna hi wapas: 1,500 − 940 = 560 bacha, 560 + 940 = 1,500.
+₹1,020 ✅ Jitna kharch hua, utna hi wapas: 2,000 − 1,020 = 980 bacha, 980 + 1,020 = 2,000.
 
 === AFTER_LIVE ===
 Replace <C3 link> in the description with C3's link.
