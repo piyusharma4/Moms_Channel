@@ -1,7 +1,7 @@
 # Petty Cash Book Part 1: review for Ma'am (C3)
 
 **Video:** `petty_cashbook_p1_FINAL.mp4`, 4:27, made from her 5 recordings of 23 Dec (WA0002 to WA0006).
-**Nothing is uploaded, scheduled or posted until Ma'am approves and Piyush says yes.**
+**Ma'am approved the video and both Shorts on 23 Dec (via Piyush).** Planned: C3 Fri 25 Dec, CS4 Sat 26 Dec, CS5 Sun 27 Dec, 6:00 PM IST.
 
 ## What was done with her audio
 - **Order:** the recordings were not in sequence. Order used: **WA0003 → WA0002 → WA0004 → WA0005 → WA0006**.
