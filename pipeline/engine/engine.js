@@ -53,7 +53,7 @@
   function place(node, it) {
     node.style.left = it.x + 'px'; node.style.top = it.y + 'px';
     if (it.w) node.style.width = it.w + 'px';
-    node.dataset.anchor = it.anchor || (['card', 'rule', 'table', 'journal', 'jbox', 'question', 'cashbook', 'txns', 'qlist', 'sum'].includes(it.type) ? 'tl' : 'c');
+    node.dataset.anchor = it.anchor || (['card', 'rule', 'table', 'journal', 'jbox', 'question', 'cashbook', 'sheet', 'txns', 'qlist', 'sum'].includes(it.type) ? 'tl' : 'c');
     // for pipeline/check_layout.js: a readable name, and an opt-out for overlaps that are on purpose
     node.dataset.label = it.type + ': ' + String(it.text || it.title || it.label || '').replace(/<[^>]+>|\*\*|__/g, '').slice(0, 48);
     if (it.overlapOK) node.dataset.ok = '1';
@@ -152,6 +152,21 @@
         if (it.bd) { const row = el('div', 'cb-row'); cellset(row, it.bd, 'dr'); row.appendChild(el('div', 'cb-mid')); cellset(row, null, 'cr'); n.appendChild(row); }
         break;
       }
+      case 'sheet': {
+        // free-column ruled sheet (petty cash book, any columnar book). cols: [{h, w, a: 'l'|'r'|'c', c: colour, t: header lights up}], w in px or omitted = 1fr
+        // rows: [{c: [cell texts], t, ct: {col: time}, hl: [[s,e]], chl: {col: [[s,e]]}, kind: 'tot'|'bal'}]; group: {from, to, text, t} = a band above some columns
+        n = el('div', 'item sheet'); n.style.width = it.w + 'px'; const grid = it.cols.map(c => c.w ? c.w + 'px' : 'minmax(0,1fr)').join(' ');
+        if (it.fs) n.style.setProperty('--fs', it.fs + 'px'); if (it.rh) n.style.setProperty('--rh', it.rh + 'px');
+        if (it.title) n.appendChild(el('div', 'sh-title', fmt(it.title)));
+        const mkRow = cls => { const r = el('div', 'sh-row' + cls); r.style.gridTemplateColumns = grid; n.appendChild(r); return r; };
+        if (it.group) { const r = mkRow(' sh-group'); const g = el('div', null, it.group.text); g.style.gridColumn = `${it.group.from + 1} / ${it.group.to + 2}`; r.appendChild(g); parts.group = g; }
+        const hd = mkRow(' sh-head'); parts.head = it.cols.map(c => { const d = el('div', null, c.h); d.style.background = col(c.bg || '#263a6b'); hd.appendChild(d); return d; });
+        parts.rows = []; const N = Math.max(it.minRows || 0, it.rows.length);
+        for (let i = 0; i < N; i++) { const r = it.rows[i], row = mkRow(r && r.kind ? ' sh-' + r.kind : '');
+          const cs = it.cols.map((c, j) => { const d = el('div', 'a-' + (c.a || 'l')), sp = el('span', null, r && r.c[j] ? fmt(r.c[j]) : ''); d.style.color = col(c.c || 'ink'); d.appendChild(sp); row.appendChild(d); return { d, sp }; });
+          if (r) parts.rows.push({ row, cs, r }); }
+        break;
+      }
       case 'txns': {
         n = el('div', 'item txns'); if (it.w) n.style.width = it.w + 'px';
         parts.cards = it.items.map(x => {
@@ -228,6 +243,20 @@
         if (parts.tot) { const tp = prog(t, it.totals.t, 0.5); parts.tot.style.opacity = tp; }
         if (it.headT) parts.head.forEach((d, i) => { const MID = it.double ? 5 : 4; if (i === MID) return; const ht = it.headT[i < MID ? i : i - 1]; const hp = prog(t, ht, 0.35);
           d.style.color = `rgba(255,255,255,${hp})`; d.style.filter = t >= ht && t < ht + 1.5 ? `brightness(${1 + 0.5 * (1 - prog(t, ht + 0.4, 1.1))})` : ''; });
+        break;
+      }
+      case 'sheet': {
+        const bp = ease.out(prog(t, it.t, 0.5)); tf += `translateY(${(1 - bp) * 40}px)`; op = a * bp;
+        if (parts.group) parts.group.style.opacity = prog(t, it.group.t ?? it.t, 0.4);
+        parts.head.forEach((d, j) => { const c = it.cols[j], ht = c.t ?? -1e9; d.style.opacity = 0.12 + 0.88 * prog(t, ht, 0.35);
+          d.style.filter = t >= ht && t < ht + 1.5 ? `brightness(${1 + 0.6 * (1 - prog(t, ht + 0.4, 1.1))})` : ''; });
+        parts.rows.forEach(({ cs, r }) => cs.forEach(({ d, sp }, j) => {
+          if (!r.c[j]) { const lv = Math.max(hlLevel(r, t), hlLevel({ hl: (r.chl || {})[j] }, t)); d.style.background = lv > 0.01 ? `rgba(255,224,0,${0.55 * lv})` : ''; return; }
+          const ct = (r.ct || {})[j] ?? r.t, cp = prog(t, ct, 0.6);
+          sp.style.opacity = cp > 0 ? 1 : 0; sp.style.webkitMaskImage = cp >= 1 ? 'none' : `linear-gradient(to right,#000 ${cp * 120 - 20}%,transparent ${cp * 120}%)`;
+          const lv = Math.max(t >= ct ? 1 - prog(t, ct + 0.6, 1.6) : 0, hlLevel(r, t), hlLevel({ hl: (r.chl || {})[j] }, t));
+          d.style.background = lv > 0.01 ? `rgba(255,224,0,${0.55 * lv})` : '';
+        }));
         break;
       }
       case 'txns': {

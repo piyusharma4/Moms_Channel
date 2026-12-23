@@ -106,6 +106,16 @@ table.tbl { border-collapse: collapse; background: #fff; box-shadow: 0 6px 18px 
 .cb2 .cb-head > div { font-size: 21px; }
 .cb2 .cb-head > div:nth-child(-n+5) { background: #1f4bb8; } .cb2 .cb-head > div:nth-child(n+6) { background: #b83232; } .cb2 .cb-head > div.cb-mid { background: #7a2525; }
 .cb2 .c-date { font-size: 26px !important; } .cb2 .c-lf { color: #c05a00; font-weight: 800; text-align: center; } .cb2 .c-bank { color: #6a2bb0; }
+/* free-column sheet (petty cash book) */
+.sheet { --fs: 32px; --rh: 48px; background: #fff; border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.12); padding: 10px 18px 16px; white-space: nowrap; }
+.sh-title { font-family: Poppins; font-weight: 800; font-size: 32px; color: #263a6b; text-align: center; line-height: 44px; }
+.sh-row { display: grid; border-bottom: 2px solid #dfe5ee; }
+.sh-row > div { font-family: Kalam; font-weight: 700; font-size: var(--fs); line-height: var(--rh); height: var(--rh); padding: 0 10px; overflow: hidden; border-right: 2px solid #eef1f6; }
+.sh-row .a-r { text-align: right; } .sh-row .a-c { text-align: center; } .sh-row span { display: inline-block; }
+.sh-head { border: 0; } .sh-head > div { font-family: Poppins; font-weight: 600; font-size: 23px; line-height: 27px; height: 66px; color: #fff; text-align: center; white-space: normal;
+  display: flex; align-items: center; justify-content: center; padding: 0 5px; border-right: 2px solid #fff; }
+.sh-group { border: 0; } .sh-group > div { font-family: Poppins; font-weight: 700; font-size: 22px; line-height: 36px; height: 36px; text-align: center; color: #7a3db8; border: 0; border-bottom: 3px solid #7a3db8; }
+.sh-tot > div { border-top: 3px solid #222; border-bottom: 6px double #222; }
 .txns { height: 128px; }
 .txn { position: absolute; inset: 0; display: grid; grid-template-columns: 190px 1fr auto; grid-template-rows: 68px 50px; align-items: center; column-gap: 24px;
   background: #fff; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.10); padding: 6px 28px; border-left: 14px solid #263a6b; white-space: nowrap; }
