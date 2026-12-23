@@ -1,0 +1,1834 @@
+{
+ "brand": "Ma'am ki Copy ✏️",
+ "topic": "Class 11 • Accountancy • Petty Cash Book",
+ "captionWords": 8,
+ "css": "\n.scene[data-id=\"imprest\"] .card .title { font-size: 42px; } .scene[data-id=\"imprest\"] .card .line { font-size: 40px; margin-top: 10px; }\n.scene[data-id=\"imprest\"] .card .line + .line { margin-top: 0; } .scene[data-id=\"imprest\"] .card .line + .line::before { content: ''; }\n.scene[data-id=\"petty\"] .txt { text-align: center; line-height: 1.4; }\n.scene[data-id=\"cashier\"] .card .line + .line { margin-top: 0; } .scene[data-id=\"cashier\"] .card .line + .line::before { content: '   '; white-space: pre; }\n.scene[data-id=\"question\"] .qgrid, .scene[data-id=\"practice\"] .qgrid { grid-template-columns: 1fr; }\n.scene[data-id=\"question\"] .qrow, .scene[data-id=\"practice\"] .qrow { font-size: 46px; line-height: 78px; grid-template-columns: 160px 1fr 180px; } .scene[data-id=\"question\"] .qd, .scene[data-id=\"practice\"] .qd { font-size: 38px; }\n.scene[data-id=\"balance\"] .srow, .scene[data-id=\"answer\"] .srow { font-size: 54px; line-height: 66px; } .scene[data-id=\"balance\"] .stitle, .scene[data-id=\"answer\"] .stitle { font-size: 40px; }\n.scene[data-id=\"balance\"] .srow .op, .scene[data-id=\"answer\"] .srow .op { width: 60px; } .scene[data-id=\"balance\"] .stot, .scene[data-id=\"answer\"] .stot { font-size: 64px; }\n.scene[data-id=\"practice\"] .qrow { font-size: 42px; line-height: 70px; }\n",
+ "duration": 267.45,
+ "scenes": [
+  {
+   "id": "intro",
+   "start": -0.5,
+   "end": 9.6,
+   "items": [
+    {
+     "type": "text",
+     "text": "Class 11 • Cash Book ka Part 3 📒",
+     "x": 960,
+     "y": 170,
+     "size": 52,
+     "color": "#555",
+     "t": 0.1
+    },
+    {
+     "type": "text",
+     "text": "**Petty Cash Book**",
+     "font": "head",
+     "x": 960,
+     "y": 305,
+     "size": 130,
+     "t": 0.3,
+     "dur": 0.9
+    },
+    {
+     "type": "text",
+     "text": "Simple Cash Book ✅   Double Column ✅",
+     "x": 960,
+     "y": 440,
+     "size": 54,
+     "t": 2.96
+    },
+    {
+     "type": "card",
+     "title": "Aaj ka sawaal",
+     "icon": "🤔",
+     "color": "purple",
+     "x": 330,
+     "y": 520,
+     "w": 1260,
+     "h": 410,
+     "t": 1.6,
+     "hl": [
+      [
+       6.23,
+       9.31
+      ]
+     ],
+     "lines": [
+      {
+       "text": "1 April ko ₹2,000 mile, mahine mein ₹1,020 kharch",
+       "t": 2.2
+      },
+      {
+       "text": "1 May ko **kitna aur** milega?",
+       "t": 3.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "petty",
+   "start": 9.6,
+   "end": 29.56,
+   "items": [
+    {
+     "type": "text",
+     "text": "**Petty** = chhota-mota 🤏",
+     "font": "head",
+     "x": 960,
+     "y": 200,
+     "size": 96,
+     "t": 10.08
+    },
+    {
+     "type": "text",
+     "text": "Roz ke chhote cash kharche",
+     "x": 960,
+     "y": 340,
+     "size": 64,
+     "t": 16.52
+    },
+    {
+     "type": "emoji",
+     "text": "🖨️",
+     "x": 265,
+     "y": 530,
+     "size": 150,
+     "t": 20.85
+    },
+    {
+     "type": "text",
+     "text": "Printing &<br>Stationery",
+     "x": 265,
+     "y": 725,
+     "size": 54,
+     "t": 21.0
+    },
+    {
+     "type": "emoji",
+     "text": "☕",
+     "x": 615,
+     "y": 530,
+     "size": 150,
+     "t": 23.79
+    },
+    {
+     "type": "text",
+     "text": "Chai-paani",
+     "x": 615,
+     "y": 725,
+     "size": 54,
+     "t": 23.939999999999998
+    },
+    {
+     "type": "emoji",
+     "text": "✉️",
+     "x": 965,
+     "y": 530,
+     "size": 150,
+     "t": 25.14
+    },
+    {
+     "type": "text",
+     "text": "Postage",
+     "x": 965,
+     "y": 725,
+     "size": 54,
+     "t": 25.29
+    },
+    {
+     "type": "emoji",
+     "text": "🛒",
+     "x": 1315,
+     "y": 530,
+     "size": 150,
+     "t": 26.1
+    },
+    {
+     "type": "text",
+     "text": "Cartage",
+     "x": 1315,
+     "y": 725,
+     "size": 54,
+     "t": 26.25
+    },
+    {
+     "type": "emoji",
+     "text": "🚕",
+     "x": 1665,
+     "y": 530,
+     "size": 150,
+     "t": 27.45
+    },
+    {
+     "type": "text",
+     "text": "Travelling",
+     "x": 1665,
+     "y": 725,
+     "size": 54,
+     "t": 27.599999999999998
+    }
+   ]
+  },
+  {
+   "id": "cashier",
+   "start": 29.56,
+   "end": 48.76,
+   "items": [
+    {
+     "type": "text",
+     "text": "Chhote kharche **kaun** likhega?",
+     "font": "head",
+     "x": 960,
+     "y": 175,
+     "size": 74,
+     "t": 29.75
+    },
+    {
+     "type": "card",
+     "title": "Head Cashier",
+     "sub": "poore business ka cash",
+     "icon": "👨‍💼",
+     "color": "blue",
+     "x": 150,
+     "y": 270,
+     "w": 780,
+     "h": 480,
+     "t": 31.49,
+     "tilt": -1,
+     "hl": [
+      [
+       33.02,
+       39.18
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Har chhota kharcha likhna",
+       "t": 34.76
+      },
+      {
+       "text": "bahut mushkil 😓",
+       "t": 38.22
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Petty Cashier",
+     "sub": "junior cashier",
+     "icon": "🧾",
+     "color": "green",
+     "x": 990,
+     "y": 270,
+     "w": 780,
+     "h": 480,
+     "t": 40.72,
+     "tilt": 0.8,
+     "hl": [
+      [
+       43.56,
+       48.73
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Sirf chhote-mote",
+       "t": 44.33
+      },
+      {
+       "text": "expenses ka hisaab",
+       "t": 45.48
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imprest",
+   "start": 48.76,
+   "end": 84.53,
+   "items": [
+    {
+     "type": "text",
+     "text": "Paisa kaise chalta hai? 👇",
+     "font": "head",
+     "x": 960,
+     "y": 165,
+     "size": 70,
+     "t": 49.25,
+     "out": 81.85
+    },
+    {
+     "type": "text",
+     "text": "**Imprest System** 🔁",
+     "font": "head",
+     "x": 960,
+     "y": 165,
+     "size": 90,
+     "t": 82.33,
+     "dur": 0.7
+    },
+    {
+     "type": "text",
+     "text": "Reimburse = kharcha wapas ➜ amount **phir poora** ✅",
+     "x": 960,
+     "y": 800,
+     "size": 62,
+     "t": 74.73,
+     "hl": [
+      [
+       79.54,
+       82.04
+      ]
+     ]
+    },
+    {
+     "type": "card",
+     "title": "1 tareekh",
+     "icon": "💵",
+     "color": "blue",
+     "x": 60,
+     "y": 270,
+     "w": 420,
+     "h": 420,
+     "t": 49.44,
+     "hl": [
+      [
+       49.44,
+       54.05
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Fixed amount",
+       "t": 53.09
+      },
+      {
+       "text": "mila",
+       "t": 53.49
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Poora mahina",
+     "icon": "🧾",
+     "color": "orange",
+     "x": 520,
+     "y": 270,
+     "w": 420,
+     "h": 420,
+     "t": 54.25,
+     "hl": [
+      [
+       54.25,
+       60.59
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Chhote kharche",
+       "t": 56.17
+      },
+      {
+       "text": "aur hisaab",
+       "t": 56.57
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Mahine ka end",
+     "icon": "👛",
+     "color": "purple",
+     "x": 980,
+     "y": 270,
+     "w": 420,
+     "h": 420,
+     "t": 60.98,
+     "hl": [
+      [
+       60.98,
+       66.46
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Kuch amount",
+       "t": 64.63
+      },
+      {
+       "text": "bacha",
+       "t": 65.03
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Agla mahina",
+     "icon": "🔁",
+     "color": "green",
+     "x": 1440,
+     "y": 270,
+     "w": 420,
+     "h": 420,
+     "t": 66.75,
+     "hl": [
+      [
+       66.75,
+       74.44
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Jitna kharch,",
+       "t": 70.69
+      },
+      {
+       "text": "utna wapas",
+       "t": 71.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "methods",
+   "start": 84.53,
+   "end": 95.08,
+   "items": [
+    {
+     "type": "text",
+     "text": "Banane ke **2 tareeke**",
+     "font": "head",
+     "x": 960,
+     "y": 175,
+     "size": 78,
+     "t": 84.89
+    },
+    {
+     "type": "card",
+     "title": "Simple",
+     "sub": "Petty Cash Book",
+     "icon": "📄",
+     "color": "green",
+     "x": 150,
+     "y": 270,
+     "w": 780,
+     "h": 440,
+     "t": 88.16,
+     "tilt": -1,
+     "hl": [
+      [
+       91.14,
+       95.08
+      ]
+     ],
+     "lines": [
+      {
+       "text": "**Aaj** ye karenge",
+       "t": 91.72
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Analytical",
+     "sub": "Petty Cash Book",
+     "icon": "📊",
+     "color": "orange",
+     "x": 990,
+     "y": 270,
+     "w": 780,
+     "h": 440,
+     "t": 89.22,
+     "tilt": 0.8,
+     "lines": [
+      {
+       "text": "Ye uske baad",
+       "t": 92.68
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "format",
+   "start": 95.08,
+   "end": 106.22,
+   "items": [
+    {
+     "type": "text",
+     "text": "Petty Cash Book ka **format** ✍️",
+     "font": "head",
+     "x": 960,
+     "y": 165,
+     "size": 70,
+     "t": 95.37
+    },
+    {
+     "type": "sheet",
+     "x": 160,
+     "y": 238,
+     "w": 1600,
+     "t": 95.08,
+     "title": "Simple Petty Cash Book • April 2026",
+     "fs": 36,
+     "rh": 51,
+     "minRows": 9,
+     "cols": [
+      {
+       "h": "Amount Received (₹)",
+       "w": 230,
+       "a": "r",
+       "c": "green",
+       "bg": "#1f4bb8",
+       "t": 98.66
+      },
+      {
+       "h": "C.B.F.",
+       "w": 100,
+       "a": "c",
+       "t": 100.53
+      },
+      {
+       "h": "Date",
+       "w": 225,
+       "t": 101.68
+      },
+      {
+       "h": "Particulars",
+       "t": 102.74
+      },
+      {
+       "h": "V. No.",
+       "w": 110,
+       "a": "c",
+       "t": 104.0
+      },
+      {
+       "h": "Amount Paid (₹)",
+       "w": 230,
+       "a": "r",
+       "c": "red",
+       "bg": "#b83232",
+       "t": 104.97
+      }
+     ],
+     "rows": []
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "start": 106.22,
+   "end": 116.62,
+   "items": [
+    {
+     "type": "qlist",
+     "x": 260,
+     "y": 110,
+     "w": 1400,
+     "t": 106.33,
+     "perCol": 7,
+     "title": "Q. Prepare a Petty Cash Book • April 2026",
+     "items": [
+      {
+       "date": "Apr 1",
+       "text": "Received for petty cash",
+       "amt": "2,000",
+       "hl": [
+        [
+         112.29,
+         116.52
+        ]
+       ]
+      },
+      {
+       "date": "Apr 3",
+       "text": "Paid for postage",
+       "amt": "300"
+      },
+      {
+       "date": "Apr 5",
+       "text": "Paid for telephone bill",
+       "amt": "40"
+      },
+      {
+       "date": "Apr 8",
+       "text": "Paid for cartage",
+       "amt": "140"
+      },
+      {
+       "date": "Apr 9",
+       "text": "Paid for postage",
+       "amt": "200"
+      },
+      {
+       "date": "Apr 12",
+       "text": "Paid for sundry expenses",
+       "amt": "100"
+      },
+      {
+       "date": "Apr 27",
+       "text": "Paid for taxi fare",
+       "amt": "240"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Imprest amount **₹2,000** hai. Agle mahine kitna milega? 🤔",
+     "x": 960,
+     "y": 850,
+     "size": 58,
+     "t": 109.12
+    }
+   ]
+  },
+  {
+   "id": "entries",
+   "start": 116.62,
+   "end": 192.86,
+   "items": [
+    {
+     "type": "txns",
+     "x": 160,
+     "y": 88,
+     "w": 1600,
+     "t": 116.71,
+     "items": [
+      {
+       "t": 116.71,
+       "date": "Apr 1",
+       "text": "Received for petty cash",
+       "amt": "2,000",
+       "verdict": "Cash mila ➜ Amount Received column",
+       "vt": 120.66,
+       "side": "dr"
+      },
+      {
+       "t": 146.81,
+       "date": "Apr 3",
+       "text": "Paid for postage",
+       "amt": "300",
+       "verdict": "Kharcha ➜ By Postage A/c • Amount Paid column",
+       "vt": 150.66,
+       "side": "cr"
+      },
+      {
+       "t": 155.47,
+       "date": "Apr 5",
+       "text": "Paid for telephone bill",
+       "amt": "40",
+       "verdict": "Kharcha ➜ By Telephone Bill A/c • Amount Paid column",
+       "vt": 159.01,
+       "side": "cr"
+      },
+      {
+       "t": 164.01,
+       "date": "Apr 8",
+       "text": "Paid for cartage",
+       "amt": "140",
+       "verdict": "Kharcha ➜ By Cartage A/c • Amount Paid column",
+       "vt": 166.79,
+       "side": "cr"
+      },
+      {
+       "t": 170.25,
+       "date": "Apr 9",
+       "text": "Paid for postage",
+       "amt": "200",
+       "verdict": "Kharcha ➜ By Postage A/c • Amount Paid column",
+       "vt": 174.1,
+       "side": "cr"
+      },
+      {
+       "t": 177.27,
+       "date": "Apr 12",
+       "text": "Paid for sundry expenses",
+       "amt": "100",
+       "verdict": "Kharcha ➜ By Sundry Expenses A/c • Amount Paid column",
+       "vt": 179.65,
+       "side": "cr"
+      },
+      {
+       "t": 184.51,
+       "date": "Apr 27",
+       "text": "Paid for taxi fare",
+       "amt": "240",
+       "verdict": "Taxi fare ➜ By Travelling Expenses A/c • Amount Paid column",
+       "vt": 189.22,
+       "side": "cr"
+      }
+     ]
+    },
+    {
+     "type": "sheet",
+     "x": 160,
+     "y": 238,
+     "w": 1600,
+     "t": 116.62,
+     "title": "Simple Petty Cash Book • April 2026",
+     "fs": 36,
+     "rh": 51,
+     "minRows": 11,
+     "cols": [
+      {
+       "h": "Amount Received (₹)",
+       "w": 230,
+       "a": "r",
+       "c": "green",
+       "bg": "#1f4bb8"
+      },
+      {
+       "h": "C.B.F.",
+       "w": 100,
+       "a": "c"
+      },
+      {
+       "h": "Date",
+       "w": 225
+      },
+      {
+       "h": "Particulars"
+      },
+      {
+       "h": "V. No.",
+       "w": 110,
+       "a": "c"
+      },
+      {
+       "h": "Amount Paid (₹)",
+       "w": 230,
+       "a": "r",
+       "c": "red",
+       "bg": "#b83232"
+      }
+     ],
+     "rows": [
+      {
+       "t": 138.54,
+       "c": [
+        "2,000",
+        "",
+        "2026 Apr 1",
+        "To Cash A/c",
+        "",
+        ""
+       ],
+       "ct": {
+        "0": 141.04
+       },
+       "chl": {
+        "0": [
+         [
+          120.66,
+          123.83
+         ]
+        ],
+        "3": [
+         [
+          124.31,
+          134.12
+         ]
+        ]
+       }
+      },
+      {
+       "t": 150.66,
+       "c": [
+        "",
+        "",
+        "Apr 3",
+        "By Postage A/c",
+        "",
+        "300"
+       ],
+       "ct": {
+        "5": 152.39
+       }
+      },
+      {
+       "t": 159.11,
+       "c": [
+        "",
+        "",
+        "Apr 5",
+        "By Telephone Bill A/c",
+        "",
+        "40"
+       ],
+       "ct": {
+        "5": 161.61
+       }
+      },
+      {
+       "t": 166.88,
+       "c": [
+        "",
+        "",
+        "Apr 8",
+        "By Cartage A/c",
+        "",
+        "140"
+       ],
+       "ct": {
+        "5": 168.9
+       }
+      },
+      {
+       "t": 174.19,
+       "c": [
+        "",
+        "",
+        "Apr 9",
+        "By Postage A/c",
+        "",
+        "200"
+       ],
+       "ct": {
+        "5": 176.02
+       }
+      },
+      {
+       "t": 180.03,
+       "c": [
+        "",
+        "",
+        "Apr 12",
+        "By Sundry Expenses A/c",
+        "",
+        "100"
+       ],
+       "ct": {
+        "5": 182.82
+       }
+      },
+      {
+       "t": 189.61,
+       "c": [
+        "",
+        "",
+        "Apr 27",
+        "By Travelling Expenses A/c",
+        "",
+        "240"
+       ],
+       "ct": {
+        "5": 191.05
+       }
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "To aur By, dono isi column mein",
+     "x": 975,
+     "y": 640,
+     "size": 46,
+     "color": "orange",
+     "rot": -3,
+     "t": 131.04,
+     "out": 137.77,
+     "overlapOK": true
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "start": 192.86,
+   "end": 206.06,
+   "items": [
+    {
+     "type": "text",
+     "text": "April 30: **Closing balance** ⚖️",
+     "font": "head",
+     "x": 960,
+     "y": 170,
+     "size": 76,
+     "t": 193.08
+    },
+    {
+     "type": "sum",
+     "x": 230,
+     "y": 260,
+     "t": 197.41,
+     "title": "Saare expenses (Amount Paid)",
+     "items": [
+      {
+       "v": "Postage &nbsp; 300",
+       "t": 198.76,
+       "op": ""
+      },
+      {
+       "v": "Telephone &nbsp; 40",
+       "t": 199.06,
+       "op": "+"
+      },
+      {
+       "v": "Cartage &nbsp; 140",
+       "t": 199.35999999999999,
+       "op": "+"
+      },
+      {
+       "v": "Postage &nbsp; 200",
+       "t": 199.66,
+       "op": "+"
+      },
+      {
+       "v": "Sundry &nbsp; 100",
+       "t": 199.95999999999998,
+       "op": "+"
+      },
+      {
+       "v": "Taxi fare &nbsp; 240",
+       "t": 200.26,
+       "op": "+"
+      }
+     ],
+     "total": {
+      "v": "1,020",
+      "t": 201.64
+     }
+    },
+    {
+     "type": "sum",
+     "x": 1060,
+     "y": 330,
+     "t": 196.45,
+     "title": "Balance",
+     "items": [
+      {
+       "v": "Mila &nbsp; 2,000",
+       "t": 196.74
+      },
+      {
+       "v": "Kharch &nbsp; 1,020",
+       "t": 201.83,
+       "op": "−"
+      }
+     ],
+     "total": {
+      "v": "980",
+      "t": 204.14
+     }
+    }
+   ]
+  },
+  {
+   "id": "may",
+   "start": 206.06,
+   "end": 223.39,
+   "items": [
+    {
+     "type": "txns",
+     "x": 160,
+     "y": 88,
+     "w": 1600,
+     "t": 206.26,
+     "items": [
+      {
+       "t": 206.26,
+       "date": "May 1",
+       "text": "Balance c/d ➜ brought down",
+       "amt": "980",
+       "verdict": "To Balance b/d ➜ Amount Received column",
+       "vt": 210.38,
+       "side": "dr"
+      },
+      {
+       "t": 214.81,
+       "date": "May 1",
+       "text": "Head cashier ne aur diye (2,000 poora karne ko)",
+       "amt": "1,020",
+       "verdict": "Jitna kharch hua, utna hi wapas ➜ To Cash A/c",
+       "vt": 219.81,
+       "side": "c"
+      }
+     ]
+    },
+    {
+     "type": "sheet",
+     "x": 160,
+     "y": 238,
+     "w": 1600,
+     "t": 206.06,
+     "title": "Simple Petty Cash Book",
+     "fs": 36,
+     "rh": 51,
+     "minRows": 11,
+     "cols": [
+      {
+       "h": "Amount Received (₹)",
+       "w": 230,
+       "a": "r",
+       "c": "green",
+       "bg": "#1f4bb8"
+      },
+      {
+       "h": "C.B.F.",
+       "w": 100,
+       "a": "c"
+      },
+      {
+       "h": "Date",
+       "w": 225
+      },
+      {
+       "h": "Particulars"
+      },
+      {
+       "h": "V. No.",
+       "w": 110,
+       "a": "c"
+      },
+      {
+       "h": "Amount Paid (₹)",
+       "w": 230,
+       "a": "r",
+       "c": "red",
+       "bg": "#b83232"
+      }
+     ],
+     "rows": [
+      {
+       "t": -30,
+       "c": [
+        "2,000",
+        "",
+        "2026 Apr 1",
+        "To Cash A/c",
+        "",
+        ""
+       ],
+       "ct": {
+        "0": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 3",
+        "By Postage A/c",
+        "",
+        "300"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 5",
+        "By Telephone Bill A/c",
+        "",
+        "40"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 8",
+        "By Cartage A/c",
+        "",
+        "140"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 9",
+        "By Postage A/c",
+        "",
+        "200"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 12",
+        "By Sundry Expenses A/c",
+        "",
+        "100"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 27",
+        "By Travelling Expenses A/c",
+        "",
+        "240"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "c": [
+        "",
+        "",
+        "Apr 30",
+        "By Balance c/d",
+        "",
+        "980"
+       ],
+       "t": 206.35,
+       "hl": [
+        [
+         207.5,
+         210.19
+        ]
+       ]
+      },
+      {
+       "kind": "tot",
+       "c": [
+        "2,000",
+        "",
+        "",
+        "",
+        "",
+        "2,000"
+       ],
+       "t": 206.93
+      },
+      {
+       "c": [
+        "980",
+        "",
+        "May 1",
+        "To Balance b/d",
+        "",
+        ""
+       ],
+       "t": 210.38,
+       "ct": {
+        "0": 211.54
+       }
+      },
+      {
+       "c": [
+        "1,020",
+        "",
+        "May 1",
+        "To Cash A/c",
+        "",
+        ""
+       ],
+       "t": 219.04,
+       "ct": {
+        "0": 220.77
+       },
+       "hl": [
+        [
+         220.77,
+         223.27
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "start": 223.39,
+   "end": 237.81,
+   "items": [
+    {
+     "type": "text",
+     "text": "1 May: phir se **₹2,000** ✅",
+     "font": "head",
+     "x": 960,
+     "y": 175,
+     "size": 88,
+     "t": 223.58
+    },
+    {
+     "type": "sum",
+     "x": 230,
+     "y": 300,
+     "t": 225.02,
+     "title": "Petty cashier ke paas",
+     "items": [
+      {
+       "v": "Bacha tha &nbsp; 980",
+       "t": 225.22
+      },
+      {
+       "v": "Aur mila &nbsp; 1,020",
+       "t": 225.99
+      }
+     ],
+     "total": {
+      "v": "2,000",
+      "t": 227.14
+     }
+    },
+    {
+     "type": "card",
+     "title": "May ka mahina",
+     "icon": "🧾",
+     "color": "green",
+     "x": 960,
+     "y": 290,
+     "w": 800,
+     "h": 380,
+     "t": 229.45,
+     "hl": [
+      [
+       229.45,
+       235.22
+      ]
+     ],
+     "lines": [
+      {
+       "text": "₹2,000 se petty expenses",
+       "t": 230.6
+      },
+      {
+       "text": "Isi book mein record",
+       "t": 232.91
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Yahi hai **Imprest System** 🔁",
+     "font": "head",
+     "x": 960,
+     "y": 800,
+     "size": 76,
+     "t": 235.5
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "start": 237.81,
+   "end": 244.46,
+   "items": [
+    {
+     "type": "text",
+     "text": "Balance **₹980** • May 1 ko mile **₹1,020** ✅",
+     "font": "head",
+     "x": 960,
+     "y": 165,
+     "size": 64,
+     "t": 237.91
+    },
+    {
+     "type": "sheet",
+     "x": 160,
+     "y": 238,
+     "w": 1600,
+     "t": 237.81,
+     "title": "Simple Petty Cash Book",
+     "fs": 36,
+     "rh": 51,
+     "minRows": 11,
+     "cols": [
+      {
+       "h": "Amount Received (₹)",
+       "w": 230,
+       "a": "r",
+       "c": "green",
+       "bg": "#1f4bb8"
+      },
+      {
+       "h": "C.B.F.",
+       "w": 100,
+       "a": "c"
+      },
+      {
+       "h": "Date",
+       "w": 225
+      },
+      {
+       "h": "Particulars"
+      },
+      {
+       "h": "V. No.",
+       "w": 110,
+       "a": "c"
+      },
+      {
+       "h": "Amount Paid (₹)",
+       "w": 230,
+       "a": "r",
+       "c": "red",
+       "bg": "#b83232"
+      }
+     ],
+     "rows": [
+      {
+       "t": -30,
+       "c": [
+        "2,000",
+        "",
+        "2026 Apr 1",
+        "To Cash A/c",
+        "",
+        ""
+       ],
+       "ct": {
+        "0": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 3",
+        "By Postage A/c",
+        "",
+        "300"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 5",
+        "By Telephone Bill A/c",
+        "",
+        "40"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 8",
+        "By Cartage A/c",
+        "",
+        "140"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 9",
+        "By Postage A/c",
+        "",
+        "200"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 12",
+        "By Sundry Expenses A/c",
+        "",
+        "100"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "t": -30,
+       "c": [
+        "",
+        "",
+        "Apr 27",
+        "By Travelling Expenses A/c",
+        "",
+        "240"
+       ],
+       "ct": {
+        "5": -30
+       }
+      },
+      {
+       "c": [
+        "",
+        "",
+        "Apr 30",
+        "By Balance c/d",
+        "",
+        "980"
+       ],
+       "t": -30
+      },
+      {
+       "kind": "tot",
+       "c": [
+        "2,000",
+        "",
+        "",
+        "",
+        "",
+        "2,000"
+       ],
+       "t": -30
+      },
+      {
+       "c": [
+        "980",
+        "",
+        "May 1",
+        "To Balance b/d",
+        "",
+        ""
+       ],
+       "t": -30
+      },
+      {
+       "c": [
+        "1,020",
+        "",
+        "May 1",
+        "To Cash A/c",
+        "",
+        ""
+       ],
+       "t": -30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "start": 244.46,
+   "end": 250.9,
+   "items": [
+    {
+     "type": "text",
+     "text": "Practice question ✍️ (comment mein bhi hai)",
+     "font": "head",
+     "x": 960,
+     "y": 165,
+     "size": 64,
+     "t": 244.66
+    },
+    {
+     "type": "qlist",
+     "x": 330,
+     "y": 250,
+     "w": 1260,
+     "t": 244.96,
+     "perCol": 6,
+     "title": "Petty Cash Book banao • June 2026 • Imprest ₹1,500",
+     "items": [
+      {
+       "date": "Jun 1",
+       "text": "Received for petty cash",
+       "amt": "1,500"
+      },
+      {
+       "date": "Jun 4",
+       "text": "Paid for postage",
+       "amt": "120"
+      },
+      {
+       "date": "Jun 9",
+       "text": "Paid for refreshments",
+       "amt": "180"
+      },
+      {
+       "date": "Jun 15",
+       "text": "Paid for cartage",
+       "amt": "250"
+      },
+      {
+       "date": "Jun 22",
+       "text": "Paid for taxi fare",
+       "amt": "300"
+      },
+      {
+       "date": "Jun 28",
+       "text": "Paid for stationery",
+       "amt": "90"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "July 1 ko kitna milega? 👇",
+     "x": 960,
+     "y": 850,
+     "size": 46,
+     "color": "green",
+     "rot": -3,
+     "t": 246.85999999999999
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 250.9,
+   "end": 267.45,
+   "items": [
+    {
+     "type": "text",
+     "text": "Thank you bachchon 🙏",
+     "font": "head",
+     "x": 560,
+     "y": 230,
+     "size": 76,
+     "t": 251.1
+    },
+    {
+     "type": "text",
+     "text": "Yaad rakho 👇",
+     "x": 560,
+     "y": 370,
+     "size": 46,
+     "color": "#555",
+     "t": 251.5
+    },
+    {
+     "type": "text",
+     "text": "🤏 **Petty** = chhote-mote kharche",
+     "x": 560,
+     "y": 470,
+     "size": 42,
+     "t": 251.9
+    },
+    {
+     "type": "text",
+     "text": "🔁 **Imprest** = jitna kharch, utna wapas",
+     "x": 560,
+     "y": 570,
+     "size": 42,
+     "t": 252.5
+    },
+    {
+     "type": "text",
+     "text": "Subscribe karo 🔔",
+     "font": "head",
+     "x": 560,
+     "y": 740,
+     "size": 64,
+     "color": "red",
+     "t": 252.9
+    },
+    {
+     "type": "text",
+     "text": "Poora chapter: playlist 👉",
+     "x": 560,
+     "y": 850,
+     "size": 46,
+     "color": "#444",
+     "t": 260.09
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.27,
+   "e": 6.13,
+   "text": "Hello bachchon, abhi tak humne seekha **Simple Cash Book** aur **Double Column Cash Book** kaise banate hain."
+  },
+  {
+   "s": 6.23,
+   "e": 9.31,
+   "text": "Aaj hum **Petty Cash Book** banana seekhenge."
+  },
+  {
+   "s": 9.88,
+   "e": 11.9,
+   "text": "**Petty** ka matlab hota hai chhota-mota."
+  },
+  {
+   "s": 12.1,
+   "e": 16.33,
+   "text": "Aur har business mein bahut saari transactions hoti hain jo cash mein hoti hain."
+  },
+  {
+   "s": 16.42,
+   "e": 23.25,
+   "text": "Daily routine mein bahut saare chhote-mote expenses karne padte hain, jaise printing and stationery ka kharcha,"
+  },
+  {
+   "s": 23.6,
+   "e": 29.56,
+   "text": "chai-paani ka kharcha, postage, cartage expenses, travelling expenses, etc."
+  },
+  {
+   "s": 29.66,
+   "e": 32.83,
+   "text": "Har business mein ek **head cashier** hota hai."
+  },
+  {
+   "s": 33.02,
+   "e": 39.18,
+   "text": "Agar head cashier ko ye saare chhote-mote expenses ka hisaab rakhna pade, toh uske liye bahut mushkil hogi."
+  },
+  {
+   "s": 39.27,
+   "e": 43.31,
+   "text": "Isliye uske under ek junior cashier appoint kar diya jaata hai,"
+  },
+  {
+   "s": 43.56,
+   "e": 48.73,
+   "text": "jo in saare chhote-mote expenses ka hisaab rakhta hai. Use **Petty Cashier** bolte hain."
+  },
+  {
+   "s": 49.25,
+   "e": 54.05,
+   "text": "Head cashier har mahine ki first date ko petty cashier ko ek **fixed amount** deta hai,"
+  },
+  {
+   "s": 54.15,
+   "e": 60.59,
+   "text": "aur petty cashier us amount se poore month hue petty expenses ka hisaab rakhta hai."
+  },
+  {
+   "s": 60.88,
+   "e": 66.46,
+   "text": "At the end of the month, petty cashier ke paas jo kharche karne ke baad amount bachta hai,"
+  },
+  {
+   "s": 66.55,
+   "e": 69.63,
+   "text": "head cashier next month use"
+  },
+  {
+   "s": 69.83,
+   "e": 74.44,
+   "text": "jo kharche usne poore mahine kiye hain, utna amount **reimburse** kar deta hai,"
+  },
+  {
+   "s": 74.63,
+   "e": 82.04,
+   "text": "aur jo amount fix kiya gaya tha ki har mahine ki first date ko usko diya jaayega, wo amount **poora** kar deta hai."
+  },
+  {
+   "s": 82.13,
+   "e": 84.15,
+   "text": "Is system ko **Imprest System** bolte hain."
+  },
+  {
+   "s": 84.79,
+   "e": 90.95,
+   "text": "Petty Cash Book banane ke do methods hote hain: **Simple** Petty Cash Book aur **Analytical** Petty Cash Book."
+  },
+  {
+   "s": 91.14,
+   "e": 95.08,
+   "text": "Pehle hum **Simple Petty Cash Book** karenge, ek chhote se example ki help se."
+  },
+  {
+   "s": 95.27,
+   "e": 98.45,
+   "text": "Aapko pehle main Petty Cash Book ka **format** batati hoon:"
+  },
+  {
+   "s": 98.66,
+   "e": 102.74,
+   "text": "Amount Received, Cash Book Folio, Date,"
+  },
+  {
+   "s": 102.74,
+   "e": 106.12,
+   "text": "Particulars, then Voucher Number, Amount Paid."
+  },
+  {
+   "s": 106.42,
+   "e": 112.1,
+   "text": "From the following particulars, prepare a Petty Cash Book for the month of April 2026."
+  },
+  {
+   "s": 112.29,
+   "e": 116.52,
+   "text": "April 1: Received for petty cash, Rs. **2,000**."
+  },
+  {
+   "s": 116.71,
+   "e": 123.83,
+   "text": "Head cashier ne petty cashier ko 2,000 rupees diye. Hum **Received** wale column mein likh denge 2,000 rupees."
+  },
+  {
+   "s": 124.02,
+   "e": 130.37,
+   "text": "Dekhiye, Simple Petty Cash Book mein Particulars ka ek **single** hi column hota hai. Usi column mein hum"
+  },
+  {
+   "s": 130.85,
+   "e": 134.22,
+   "text": "**To** aur __By__ wali dono transactions dikhayenge."
+  },
+  {
+   "s": 134.41,
+   "e": 142.68,
+   "text": "Toh jo cash receive hua hai, use hum April 1, **To Cash A/c** likhkar Received wale column mein daal denge: 2,000 rupees."
+  },
+  {
+   "s": 142.68,
+   "e": 146.62,
+   "text": "Ab jitne bhi payments honge, unhe __By__ likhkar hum isi column mein dikhayenge."
+  },
+  {
+   "s": 146.81,
+   "e": 150.27,
+   "text": "April 3: Paid for postage, Rs. 300."
+  },
+  {
+   "s": 150.47,
+   "e": 155.27,
+   "text": "April 3, __By Postage A/c__, 300, Amount Paid wale column mein aa jaayega."
+  },
+  {
+   "s": 155.47,
+   "e": 158.74,
+   "text": "April 5: Paid for telephone bill, Rs. 40."
+  },
+  {
+   "s": 158.92,
+   "e": 163.82,
+   "text": "__By Telephone Bill A/c__, 40 rupees Paid wale column mein aa jaayega."
+  },
+  {
+   "s": 164.01,
+   "e": 166.61,
+   "text": "April 8: Paid for cartage."
+  },
+  {
+   "s": 166.79,
+   "e": 169.87,
+   "text": "__By Cartage A/c__, amount paid 140."
+  },
+  {
+   "s": 170.25,
+   "e": 173.71,
+   "text": "April 9: Paid for postage, Rs. 200."
+  },
+  {
+   "s": 174.0,
+   "e": 176.79,
+   "text": "__By Postage A/c__, Rs. 200."
+  },
+  {
+   "s": 176.88,
+   "e": 184.17,
+   "text": "April 12: Sundry expenses. __By Sundry Expenses A/c__, Rs. 100."
+  },
+  {
+   "s": 184.51,
+   "e": 188.84,
+   "text": "April 27: Paid for taxi fare, Rs. 240."
+  },
+  {
+   "s": 189.03,
+   "e": 192.78,
+   "text": "Ise hum likhenge __By Travelling Expenses__, 240."
+  },
+  {
+   "s": 192.99,
+   "e": 196.26,
+   "text": "Ab hum April 30 ko **closing balance** nikaalenge."
+  },
+  {
+   "s": 196.35,
+   "e": 202.51,
+   "text": "2,000 jo amount receive hua tha, usmein se ye saare expenses, jo amount paid hai, saare minus karenge,"
+  },
+  {
+   "s": 202.6,
+   "e": 205.97,
+   "text": "toh hamare paas balance bachega **980 rupees**."
+  },
+  {
+   "s": 206.26,
+   "e": 210.19,
+   "text": "Next month, May 1st ko, ye jo hamara balance c/d tha,"
+  },
+  {
+   "s": 210.19,
+   "e": 214.61,
+   "text": "ise brought down karenge: **980** rupees hamare paas b/d se aa gaya."
+  },
+  {
+   "s": 214.81,
+   "e": 218.85,
+   "text": "Ab humein ye 2,000 ka jo **fixed amount** hai, ise maintain karna hai,"
+  },
+  {
+   "s": 218.85,
+   "e": 223.27,
+   "text": "toh head cashier petty cashier ko **1,020** rupees aur dega."
+  },
+  {
+   "s": 223.49,
+   "e": 229.06,
+   "text": "Toh first May ko petty cashier ke paas dobara **2,000** rupees ho jaayenge."
+  },
+  {
+   "s": 229.25,
+   "e": 235.22,
+   "text": "Phir wo May month mein in 2,000 rupees se petty expenses karega aur is Petty Cash Book mein unhe record karega."
+  },
+  {
+   "s": 235.41,
+   "e": 237.72,
+   "text": "Is system ko **Imprest System** bolte hain."
+  },
+  {
+   "s": 237.91,
+   "e": 239.06,
+   "text": "Thank you very much."
+  },
+  {
+   "s": 240.1,
+   "e": 244.20997916666667,
+   "text": "Toh bachchon, aaj ke liye itna hi."
+  },
+  {
+   "s": 244.66,
+   "e": 250.29999999999998,
+   "text": "Ek **practice question** comment mein diya hai. Apna answer wahin likhiye, main dekhungi."
+  }
+ ]
+}

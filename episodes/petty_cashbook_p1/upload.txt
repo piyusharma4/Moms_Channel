@@ -1,0 +1,97 @@
+=== MAAM KI COPY UPLOAD FILE v1 ===
+VIDEO: Petty Cash Book Part 1 (Simple Petty Cash Book, Imprest System)
+TRACKER_ID: C3
+FILES: petty_cashbook_p1_FINAL.mp4 | thumbnail.jpg | captions.srt
+LENGTH: 4:27
+TYPE: long
+
+=== TITLE ===
+Petty Cash Book Class 11 | Imprest System Full Question in Hindi
+
+=== TITLE_B ===
+Simple Petty Cash Book Class 11 | Format + Solved Question in Hindi
+
+=== TITLE_C ===
+Imprest System kya hai? Petty Cash Book Class 11 in Hindi
+
+=== DESCRIPTION ===
+Petty Cash Book, Class 11 Accountancy, aasaan Hinglish mein 📒 Petty cashier kaun hota hai, Imprest System kaise chalta hai, Simple Petty Cash Book ka format, aur ek poora question: 1 April ko ₹2,000 mile, toh 1 May ko kitna aur milega?
+
+⏱️ Chapters
+00:00 Petty Cash Book: petty ka matlab
+00:29 Head cashier aur petty cashier
+00:48 Imprest System kya hai?
+01:24 2 methods aur Simple Petty Cash Book ka format
+01:46 Question: April 2026
+01:56 Entries: To aur By ek hi column mein
+03:12 Closing balance: ₹980
+03:26 1 May: balance b/d aur ₹1,020 reimburse
+04:04 Practice question
+
+📝 Yaad rakho
+1. Petty = chhota-mota. Chhote kharche petty cashier likhta hai
+2. Cash mila ➜ "To", Amount Received column • Kharcha ➜ "By", Amount Paid column
+3. Imprest System: jitna kharch hua, utna hi wapas, amount phir poora 🔁
+4. Is question mein: 2,000 − 1,020 = 980 bacha • 1 May ko 1,020 aur mile = phir se 2,000
+
+▶️ Double Column Cash Book: https://youtu.be/x07AJW5r2Fw
+▶️ Simple Cash Book: https://youtu.be/MELTjWmOEL4
+
+──────────
+Ma'am ki Copy ✏️: Class 11-12 Accountancy, Business Studies, Economics aur Maths, 25+ saal ke teaching experience ke saath, aasaan Hinglish mein.
+Subscribe karo 🔔 taaki agla chapter miss na ho. Doubt ho toh comment mein likho, Ma'am padhti hain. 🙏
+
+#Class11Accountancy #PettyCashBook #ImprestSystem
+
+=== TAGS ===
+petty cash book,petty cash book class 11,simple petty cash book,imprest system,imprest system of petty cash book,petty cash book in hindi,petty cashier,petty cash book format,cash book class 11,class 11 accountancy,accountancy class 11 hindi,maam ki copy
+
+=== PLAYLIST ===
+"Class 11 Accountancy: Cash Book" (made for C2). Order: C1, C2, then this video.
+
+=== SETTINGS ===
+Audience: No, it's not made for kids
+Paid promotion: No
+Altered or synthetic content: No
+Video language: Hindi
+Caption certification: None
+Category: Education
+License: Standard YouTube License; Allow embedding ON; Publish to subscriptions feed ON
+Shorts remixing: Allow video and audio remixing
+Comments: On; Hold potentially inappropriate comments for review; Sort by Newest
+Automatic chapters: leave ON
+
+=== SUBTITLES ===
+captions.srt | With timing | Hindi
+
+=== END_SCREEN ===
+Starts 4:11, runs to the end (4:27). Right half only (the left half has the "Thank you / Yaad rakho" card). Ma'am's voice says "subscribe" at 4:11 and "playlist" at 4:19.
+1. Playlist element: "Class 11 Accountancy: Cash Book", upper right
+2. Subscribe element: right half, below the playlist tile
+
+=== CARDS ===
+0:08 | Video: Double Column Cash Book (https://youtu.be/x07AJW5r2Fw) | Teaser: Double Column pehle yahan
+
+=== SCHEDULE ===
+NOT APPROVED YET. DO NOT UPLOAD, SCHEDULE OR PUBLISH. Piyush reviews the video with Ma'am first; the date is set after her OK.
+
+=== PINNED_COMMENT ===
+Practice karo 👇 Petty Cash Book banao (June 2026, imprest ₹1,500):
+Jun 1: Received for petty cash ₹1,500
+Jun 4: Postage ₹120
+Jun 9: Refreshments ₹180
+Jun 15: Cartage ₹250
+Jun 22: Taxi fare ₹300
+Jun 28: Stationery ₹90
+Closing balance kitna? July 1 ko petty cashier ko kitna milega? Comment mein likho. Ma'am check karengi ✅
+
+=== PINNED_COMMENT_ANSWER (do not post; for replying to students) ===
+Total paid ₹940 • Closing balance ₹560 (1,500 − 940) • July 1 ko ₹940 milenge (560 + 940 = 1,500).
+
+=== AFTER_LIVE ===
+1. C2 (Double Column Cash Book): description -> add above the "──────────" line:
+▶️ Agla step, Petty Cash Book: <C3 link>
+2. C3: Test & Compare -> titles = TITLE, TITLE_B, TITLE_C (the thumbnail stays the same).
+3. When Part 2 (Analytical Petty Cash Book) is live: add its link here and to C3's end screen.
+4. Tracker row C3: fill YouTube link, Published, End screen, Cards, Pinned comment.
+=== END ===

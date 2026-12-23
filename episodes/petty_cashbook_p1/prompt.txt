@@ -1,0 +1,1 @@
+Petty Cash Book ka format: Amount Received, Date, Particulars, Voucher number, Total Payment, Postage, Telephone, Cartage, Sundry Expenses, taxi fare. April 1 received for petty cash rupees 2000. April 3 paid for postage 300.

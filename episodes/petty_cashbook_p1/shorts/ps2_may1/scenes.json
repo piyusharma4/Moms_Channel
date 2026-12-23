@@ -1,0 +1,187 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "duration": 40.26,
+ "brand": "Ma'am ki Copy ✏️",
+ "captionWords": 6,
+ "hideProgress": true,
+ "css": "\n#caption { bottom: 430px; max-width: 960px; font-size: 50px; padding: 12px 28px 14px; }\n#brand { top: 150px; left: 50%; right: auto; transform: translateX(-50%); font-size: 34px; }\n#brand img { width: 64px; height: 64px; }\n.card .title { font-size: 58px; } .card .line { font-size: 48px; }\n.srow { font-size: 62px; line-height: 78px; } .srow .op { width: 70px; } .stitle { font-size: 44px; } .stot { font-size: 76px; } .sum { min-width: 760px; }\n",
+ "scenes": [
+  {
+   "id": "main",
+   "start": -0.5,
+   "end": 36.49,
+   "items": [
+    {
+     "type": "text",
+     "text": "₹2,000 mile, **₹1,020** kharch",
+     "font": "head",
+     "x": 540,
+     "y": 320,
+     "size": 62,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "1 tareekh ko kitna aur milega? 🤔",
+     "x": 540,
+     "y": 430,
+     "size": 58,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "sum",
+     "x": 160,
+     "y": 520,
+     "t": 3.53,
+     "title": "April 30: closing balance",
+     "items": [
+      {
+       "v": "Mila &nbsp; 2,000",
+       "t": 3.92
+      },
+      {
+       "v": "Kharch &nbsp; 1,020",
+       "t": 7.09,
+       "op": "−"
+      }
+     ],
+     "total": {
+      "v": "980",
+      "t": 11.32
+     }
+    },
+    {
+     "type": "sum",
+     "x": 160,
+     "y": 920,
+     "t": 17.56,
+     "title": "May 1: fixed amount ₹2,000",
+     "items": [
+      {
+       "v": "Balance b/d &nbsp; 980",
+       "t": 18.72
+      },
+      {
+       "v": "Aur milega &nbsp; 1,020",
+       "t": 27.95
+      }
+     ],
+     "total": {
+      "v": "2,000 ✅",
+      "t": 34.32
+     }
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 36.49,
+   "end": 40.76,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab aap batao 👇",
+     "font": "head",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "t": 36.54,
+     "dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "₹1,500 mile, ₹940 kharch",
+     "x": 540,
+     "y": 580,
+     "size": 60,
+     "t": 36.84,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Agle mahine kitna milega? 🤔",
+     "x": 540,
+     "y": 690,
+     "size": 62,
+     "t": 37.190000000000005,
+     "dur": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "Comment karo 💬",
+     "x": 540,
+     "y": 882,
+     "size": 56,
+     "color": "green",
+     "rot": -4,
+     "t": 37.89
+    },
+    {
+     "type": "text",
+     "text": "Poora video: Petty Cash Book ▶️",
+     "x": 540,
+     "y": 1072,
+     "size": 44,
+     "color": "#555",
+     "t": 37.690000000000005,
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.17,
+   "e": 3.44,
+   "text": "Ab hum April 30 ko **closing balance** nikaalenge."
+  },
+  {
+   "s": 3.53,
+   "e": 9.69,
+   "text": "2,000 jo amount receive hua tha, usmein se ye saare expenses, jo amount paid hai, saare minus karenge,"
+  },
+  {
+   "s": 9.78,
+   "e": 13.15,
+   "text": "toh hamare paas balance bachega **980 rupees**."
+  },
+  {
+   "s": 13.44,
+   "e": 17.37,
+   "text": "Next month, May 1st ko, ye jo hamara balance c/d tha,"
+  },
+  {
+   "s": 17.37,
+   "e": 21.79,
+   "text": "ise brought down karenge: **980** rupees hamare paas b/d se aa gaya."
+  },
+  {
+   "s": 21.99,
+   "e": 26.03,
+   "text": "Ab humein ye 2,000 ka jo **fixed amount** hai, ise maintain karna hai,"
+  },
+  {
+   "s": 26.03,
+   "e": 30.45,
+   "text": "toh head cashier petty cashier ko **1,020** rupees aur dega."
+  },
+  {
+   "s": 30.67,
+   "e": 36.24,
+   "text": "Toh first May ko petty cashier ke paas dobara **2,000** rupees ho jaayenge."
+  },
+  {
+   "s": 36.43,
+   "e": 36.49,
+   "text": "Phir wo May month mein in 2,000 rupees se petty expenses karega aur is Petty Cash Book mein unhe record karega."
+  },
+  {
+   "s": 36.84,
+   "e": 38.86,
+   "text": "Poora video channel par hai ▶️"
+  }
+ ]
+}

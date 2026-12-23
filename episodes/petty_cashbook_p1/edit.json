@@ -1,0 +1,23 @@
+{
+ "cuts": [
+  [
+   74.35,
+   77.3,
+   "gap between WA0003 and WA0002: one sentence carries on across the two recordings"
+  ],
+  [
+   210.6,
+   294.1,
+   "Ma'am's note: April 30 onwards of WA0004 replaced by her retake, WA0005"
+  ],
+  [
+   326.4,
+   330.5,
+   "gap + a click at the end of WA0005, before WA0006"
+  ]
+ ],
+ "max_pause": 0.4,
+ "min_pause": 0.55,
+ "tempo": 1.04,
+ "silence_below": -24
+}

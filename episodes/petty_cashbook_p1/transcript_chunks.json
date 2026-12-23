@@ -1,0 +1,616 @@
+{
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 7.1,
+   "text": "Hello bachchon, abhi tak humne seekha **Simple Cash Book** aur **Double Column Cash Book** kaise banate hain.",
+   "words": [
+    {
+     "w": "Hello bachchon, abhi tak humne seekha **Simple Cash Book** aur **Double Column Cash Book** kaise banate hain.",
+     "s": 1.0,
+     "e": 7.1
+    }
+   ]
+  },
+  {
+   "start": 7.2,
+   "end": 10.4,
+   "text": "Aaj hum **Petty Cash Book** banana seekhenge.",
+   "words": [
+    {
+     "w": "Aaj hum **Petty Cash Book** banana seekhenge.",
+     "s": 7.2,
+     "e": 10.4
+    }
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.1,
+   "text": "**Petty** ka matlab hota hai chhota-mota.",
+   "words": [
+    {
+     "w": "**Petty** ka matlab hota hai chhota-mota.",
+     "s": 11.0,
+     "e": 13.1
+    }
+   ]
+  },
+  {
+   "start": 13.3,
+   "end": 17.7,
+   "text": "Aur har business mein bahut saari transactions hoti hain jo cash mein hoti hain.",
+   "words": [
+    {
+     "w": "Aur har business mein bahut saari transactions hoti hain jo cash mein hoti hain.",
+     "s": 13.3,
+     "e": 17.7
+    }
+   ]
+  },
+  {
+   "start": 17.8,
+   "end": 24.9,
+   "text": "Daily routine mein bahut saare chhote-mote expenses karne padte hain, jaise printing and stationery ka kharcha,",
+   "words": [
+    {
+     "w": "Daily routine mein bahut saare chhote-mote expenses karne padte hain, jaise printing and stationery ka kharcha,",
+     "s": 17.8,
+     "e": 24.9
+    }
+   ]
+  },
+  {
+   "start": 25.6,
+   "end": 31.8,
+   "text": "chai-paani ka kharcha, postage, cartage expenses, travelling expenses, etc.",
+   "words": [
+    {
+     "w": "chai-paani ka kharcha, postage, cartage expenses, travelling expenses, etc.",
+     "s": 25.6,
+     "e": 31.8
+    }
+   ]
+  },
+  {
+   "start": 31.9,
+   "end": 35.2,
+   "text": "Har business mein ek **head cashier** hota hai.",
+   "words": [
+    {
+     "w": "Har business mein ek **head cashier** hota hai.",
+     "s": 31.9,
+     "e": 35.2
+    }
+   ]
+  },
+  {
+   "start": 35.4,
+   "end": 41.8,
+   "text": "Agar head cashier ko ye saare chhote-mote expenses ka hisaab rakhna pade, toh uske liye bahut mushkil hogi.",
+   "words": [
+    {
+     "w": "Agar head cashier ko ye saare chhote-mote expenses ka hisaab rakhna pade, toh uske liye bahut mushkil hogi.",
+     "s": 35.4,
+     "e": 41.8
+    }
+   ]
+  },
+  {
+   "start": 41.9,
+   "end": 46.1,
+   "text": "Isliye uske under ek junior cashier appoint kar diya jaata hai,",
+   "words": [
+    {
+     "w": "Isliye uske under ek junior cashier appoint kar diya jaata hai,",
+     "s": 41.9,
+     "e": 46.1
+    }
+   ]
+  },
+  {
+   "start": 46.6,
+   "end": 52.0,
+   "text": "jo in saare chhote-mote expenses ka hisaab rakhta hai. Use **Petty Cashier** bolte hain.",
+   "words": [
+    {
+     "w": "jo in saare chhote-mote expenses ka hisaab rakhta hai. Use **Petty Cashier** bolte hain.",
+     "s": 46.6,
+     "e": 52.0
+    }
+   ]
+  },
+  {
+   "start": 53.0,
+   "end": 58.0,
+   "text": "Head cashier har mahine ki first date ko petty cashier ko ek **fixed amount** deta hai,",
+   "words": [
+    {
+     "w": "Head cashier har mahine ki first date ko petty cashier ko ek **fixed amount** deta hai,",
+     "s": 53.0,
+     "e": 58.0
+    }
+   ]
+  },
+  {
+   "start": 58.1,
+   "end": 64.8,
+   "text": "aur petty cashier us amount se poore month hue petty expenses ka hisaab rakhta hai.",
+   "words": [
+    {
+     "w": "aur petty cashier us amount se poore month hue petty expenses ka hisaab rakhta hai.",
+     "s": 58.1,
+     "e": 64.8
+    }
+   ]
+  },
+  {
+   "start": 65.1,
+   "end": 70.9,
+   "text": "At the end of the month, petty cashier ke paas jo kharche karne ke baad amount bachta hai,",
+   "words": [
+    {
+     "w": "At the end of the month, petty cashier ke paas jo kharche karne ke baad amount bachta hai,",
+     "s": 65.1,
+     "e": 70.9
+    }
+   ]
+  },
+  {
+   "start": 71.0,
+   "end": 74.2,
+   "text": "head cashier next month use",
+   "words": [
+    {
+     "w": "head cashier next month use",
+     "s": 71.0,
+     "e": 74.2
+    }
+   ]
+  },
+  {
+   "start": 77.5,
+   "end": 82.3,
+   "text": "jo kharche usne poore mahine kiye hain, utna amount **reimburse** kar deta hai,",
+   "words": [
+    {
+     "w": "jo kharche usne poore mahine kiye hain, utna amount **reimburse** kar deta hai,",
+     "s": 77.5,
+     "e": 82.3
+    }
+   ]
+  },
+  {
+   "start": 82.5,
+   "end": 90.2,
+   "text": "aur jo amount fix kiya gaya tha ki har mahine ki first date ko usko diya jaayega, wo amount **poora** kar deta hai.",
+   "words": [
+    {
+     "w": "aur jo amount fix kiya gaya tha ki har mahine ki first date ko usko diya jaayega, wo amount **poora** kar deta hai.",
+     "s": 82.5,
+     "e": 90.2
+    }
+   ]
+  },
+  {
+   "start": 90.3,
+   "end": 92.4,
+   "text": "Is system ko **Imprest System** bolte hain.",
+   "words": [
+    {
+     "w": "Is system ko **Imprest System** bolte hain.",
+     "s": 90.3,
+     "e": 92.4
+    }
+   ]
+  },
+  {
+   "start": 93.4,
+   "end": 99.8,
+   "text": "Petty Cash Book banane ke do methods hote hain: **Simple** Petty Cash Book aur **Analytical** Petty Cash Book.",
+   "words": [
+    {
+     "w": "Petty Cash Book banane ke do methods hote hain: **Simple** Petty Cash Book aur **Analytical** Petty Cash Book.",
+     "s": 93.4,
+     "e": 99.8
+    }
+   ]
+  },
+  {
+   "start": 100.0,
+   "end": 104.1,
+   "text": "Pehle hum **Simple Petty Cash Book** karenge, ek chhote se example ki help se.",
+   "words": [
+    {
+     "w": "Pehle hum **Simple Petty Cash Book** karenge, ek chhote se example ki help se.",
+     "s": 100.0,
+     "e": 104.1
+    }
+   ]
+  },
+  {
+   "start": 104.3,
+   "end": 107.6,
+   "text": "Aapko pehle main Petty Cash Book ka **format** batati hoon:",
+   "words": [
+    {
+     "w": "Aapko pehle main Petty Cash Book ka **format** batati hoon:",
+     "s": 104.3,
+     "e": 107.6
+    }
+   ]
+  },
+  {
+   "start": 108.9,
+   "end": 113.8,
+   "text": "Amount Received, Cash Book Folio, Date,",
+   "words": [
+    {
+     "w": "Amount Received, Cash Book Folio, Date,",
+     "s": 108.9,
+     "e": 113.8
+    }
+   ]
+  },
+  {
+   "start": 113.8,
+   "end": 117.5,
+   "text": "Particulars, then Voucher Number, Amount Paid.",
+   "words": [
+    {
+     "w": "Particulars, then Voucher Number, Amount Paid.",
+     "s": 113.8,
+     "e": 117.5
+    }
+   ]
+  },
+  {
+   "start": 118.7,
+   "end": 124.6,
+   "text": "From the following particulars, prepare a Petty Cash Book for the month of April 2026.",
+   "words": [
+    {
+     "w": "From the following particulars, prepare a Petty Cash Book for the month of April 2026.",
+     "s": 118.7,
+     "e": 124.6
+    }
+   ]
+  },
+  {
+   "start": 124.8,
+   "end": 129.2,
+   "text": "April 1: Received for petty cash, Rs. **2,000**.",
+   "words": [
+    {
+     "w": "April 1: Received for petty cash, Rs. **2,000**.",
+     "s": 124.8,
+     "e": 129.2
+    }
+   ]
+  },
+  {
+   "start": 129.4,
+   "end": 137.3,
+   "text": "Head cashier ne petty cashier ko 2,000 rupees diye. Hum **Received** wale column mein likh denge 2,000 rupees.",
+   "words": [
+    {
+     "w": "Head cashier ne petty cashier ko 2,000 rupees diye. Hum **Received** wale column mein likh denge 2,000 rupees.",
+     "s": 129.4,
+     "e": 137.3
+    }
+   ]
+  },
+  {
+   "start": 137.5,
+   "end": 144.1,
+   "text": "Dekhiye, Simple Petty Cash Book mein Particulars ka ek **single** hi column hota hai. Usi column mein hum",
+   "words": [
+    {
+     "w": "Dekhiye, Simple Petty Cash Book mein Particulars ka ek **single** hi column hota hai. Usi column mein hum",
+     "s": 137.5,
+     "e": 144.1
+    }
+   ]
+  },
+  {
+   "start": 144.6,
+   "end": 148.1,
+   "text": "**To** aur __By__ wali dono transactions dikhayenge.",
+   "words": [
+    {
+     "w": "**To** aur __By__ wali dono transactions dikhayenge.",
+     "s": 144.6,
+     "e": 148.1
+    }
+   ]
+  },
+  {
+   "start": 148.3,
+   "end": 156.9,
+   "text": "Toh jo cash receive hua hai, use hum April 1, **To Cash A/c** likhkar Received wale column mein daal denge: 2,000 rupees.",
+   "words": [
+    {
+     "w": "Toh jo cash receive hua hai, use hum April 1, **To Cash A/c** likhkar Received wale column mein daal denge: 2,000 rupees.",
+     "s": 148.3,
+     "e": 156.9
+    }
+   ]
+  },
+  {
+   "start": 156.9,
+   "end": 161.0,
+   "text": "Ab jitne bhi payments honge, unhe __By__ likhkar hum isi column mein dikhayenge.",
+   "words": [
+    {
+     "w": "Ab jitne bhi payments honge, unhe __By__ likhkar hum isi column mein dikhayenge.",
+     "s": 156.9,
+     "e": 161.0
+    }
+   ]
+  },
+  {
+   "start": 161.2,
+   "end": 164.8,
+   "text": "April 3: Paid for postage, Rs. 300.",
+   "words": [
+    {
+     "w": "April 3: Paid for postage, Rs. 300.",
+     "s": 161.2,
+     "e": 164.8
+    }
+   ]
+  },
+  {
+   "start": 165.0,
+   "end": 170.0,
+   "text": "April 3, __By Postage A/c__, 300, Amount Paid wale column mein aa jaayega.",
+   "words": [
+    {
+     "w": "April 3, __By Postage A/c__, 300, Amount Paid wale column mein aa jaayega.",
+     "s": 165.0,
+     "e": 170.0
+    }
+   ]
+  },
+  {
+   "start": 170.4,
+   "end": 173.8,
+   "text": "April 5: Paid for telephone bill, Rs. 40.",
+   "words": [
+    {
+     "w": "April 5: Paid for telephone bill, Rs. 40.",
+     "s": 170.4,
+     "e": 173.8
+    }
+   ]
+  },
+  {
+   "start": 174.6,
+   "end": 179.7,
+   "text": "__By Telephone Bill A/c__, 40 rupees Paid wale column mein aa jaayega.",
+   "words": [
+    {
+     "w": "__By Telephone Bill A/c__, 40 rupees Paid wale column mein aa jaayega.",
+     "s": 174.6,
+     "e": 179.7
+    }
+   ]
+  },
+  {
+   "start": 179.9,
+   "end": 182.6,
+   "text": "April 8: Paid for cartage.",
+   "words": [
+    {
+     "w": "April 8: Paid for cartage.",
+     "s": 179.9,
+     "e": 182.6
+    }
+   ]
+  },
+  {
+   "start": 183.0,
+   "end": 186.2,
+   "text": "__By Cartage A/c__, amount paid 140.",
+   "words": [
+    {
+     "w": "__By Cartage A/c__, amount paid 140.",
+     "s": 183.0,
+     "e": 186.2
+    }
+   ]
+  },
+  {
+   "start": 186.6,
+   "end": 190.2,
+   "text": "April 9: Paid for postage, Rs. 200.",
+   "words": [
+    {
+     "w": "April 9: Paid for postage, Rs. 200.",
+     "s": 186.6,
+     "e": 190.2
+    }
+   ]
+  },
+  {
+   "start": 190.5,
+   "end": 193.4,
+   "text": "__By Postage A/c__, Rs. 200.",
+   "words": [
+    {
+     "w": "__By Postage A/c__, Rs. 200.",
+     "s": 190.5,
+     "e": 193.4
+    }
+   ]
+  },
+  {
+   "start": 193.5,
+   "end": 201.3,
+   "text": "April 12: Sundry expenses. __By Sundry Expenses A/c__, Rs. 100.",
+   "words": [
+    {
+     "w": "April 12: Sundry expenses. __By Sundry Expenses A/c__, Rs. 100.",
+     "s": 193.5,
+     "e": 201.3
+    }
+   ]
+  },
+  {
+   "start": 201.9,
+   "end": 206.4,
+   "text": "April 27: Paid for taxi fare, Rs. 240.",
+   "words": [
+    {
+     "w": "April 27: Paid for taxi fare, Rs. 240.",
+     "s": 201.9,
+     "e": 206.4
+    }
+   ]
+  },
+  {
+   "start": 206.6,
+   "end": 210.5,
+   "text": "Ise hum likhenge __By Travelling Expenses__, 240.",
+   "words": [
+    {
+     "w": "Ise hum likhenge __By Travelling Expenses__, 240.",
+     "s": 206.6,
+     "e": 210.5
+    }
+   ]
+  },
+  {
+   "start": 294.4,
+   "end": 297.8,
+   "text": "Ab hum April 30 ko **closing balance** nikaalenge.",
+   "words": [
+    {
+     "w": "Ab hum April 30 ko **closing balance** nikaalenge.",
+     "s": 294.4,
+     "e": 297.8
+    }
+   ]
+  },
+  {
+   "start": 297.9,
+   "end": 304.3,
+   "text": "2,000 jo amount receive hua tha, usmein se ye saare expenses, jo amount paid hai, saare minus karenge,",
+   "words": [
+    {
+     "w": "2,000 jo amount receive hua tha, usmein se ye saare expenses, jo amount paid hai, saare minus karenge,",
+     "s": 297.9,
+     "e": 304.3
+    }
+   ]
+  },
+  {
+   "start": 304.4,
+   "end": 307.9,
+   "text": "toh hamare paas balance bachega **980 rupees**.",
+   "words": [
+    {
+     "w": "toh hamare paas balance bachega **980 rupees**.",
+     "s": 304.4,
+     "e": 307.9
+    }
+   ]
+  },
+  {
+   "start": 308.2,
+   "end": 312.6,
+   "text": "Next month, May 1st ko, ye jo hamara balance c/d tha,",
+   "words": [
+    {
+     "w": "Next month, May 1st ko, ye jo hamara balance c/d tha,",
+     "s": 308.2,
+     "e": 312.6
+    }
+   ]
+  },
+  {
+   "start": 312.6,
+   "end": 317.2,
+   "text": "ise brought down karenge: **980** rupees hamare paas b/d se aa gaya.",
+   "words": [
+    {
+     "w": "ise brought down karenge: **980** rupees hamare paas b/d se aa gaya.",
+     "s": 312.6,
+     "e": 317.2
+    }
+   ]
+  },
+  {
+   "start": 317.4,
+   "end": 321.6,
+   "text": "Ab humein ye 2,000 ka jo **fixed amount** hai, ise maintain karna hai,",
+   "words": [
+    {
+     "w": "Ab humein ye 2,000 ka jo **fixed amount** hai, ise maintain karna hai,",
+     "s": 317.4,
+     "e": 321.6
+    }
+   ]
+  },
+  {
+   "start": 321.6,
+   "end": 326.2,
+   "text": "toh head cashier petty cashier ko **1,020** rupees aur dega.",
+   "words": [
+    {
+     "w": "toh head cashier petty cashier ko **1,020** rupees aur dega.",
+     "s": 321.6,
+     "e": 326.2
+    }
+   ]
+  },
+  {
+   "start": 330.8,
+   "end": 336.6,
+   "text": "Toh first May ko petty cashier ke paas dobara **2,000** rupees ho jaayenge.",
+   "words": [
+    {
+     "w": "Toh first May ko petty cashier ke paas dobara **2,000** rupees ho jaayenge.",
+     "s": 330.8,
+     "e": 336.6
+    }
+   ]
+  },
+  {
+   "start": 336.8,
+   "end": 343.0,
+   "text": "Phir wo May month mein in 2,000 rupees se petty expenses karega aur is Petty Cash Book mein unhe record karega.",
+   "words": [
+    {
+     "w": "Phir wo May month mein in 2,000 rupees se petty expenses karega aur is Petty Cash Book mein unhe record karega.",
+     "s": 336.8,
+     "e": 343.0
+    }
+   ]
+  },
+  {
+   "start": 343.2,
+   "end": 345.6,
+   "text": "Is system ko **Imprest System** bolte hain.",
+   "words": [
+    {
+     "w": "Is system ko **Imprest System** bolte hain.",
+     "s": 343.2,
+     "e": 345.6
+    }
+   ]
+  },
+  {
+   "start": 345.8,
+   "end": 347.0,
+   "text": "Thank you very much.",
+   "words": [
+    {
+     "w": "Thank you very much.",
+     "s": 345.8,
+     "e": 347.0
+    }
+   ]
+  }
+ ]
+}

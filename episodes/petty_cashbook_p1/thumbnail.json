@@ -1,0 +1,88 @@
+{
+ "brand": "Ma'am ki Copy ✏️",
+ "captions": [],
+ "duration": 10,
+ "hideProgress": true,
+ "scenes": [
+  {
+   "id": "thumb",
+   "start": 0,
+   "end": 99,
+   "items": [
+    {
+     "type": "text",
+     "text": "PETTY",
+     "font": "head",
+     "x": 760,
+     "y": 200,
+     "size": 210,
+     "color": "blue",
+     "t": 0,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "CASH BOOK",
+     "font": "head",
+     "x": 760,
+     "y": 410,
+     "size": 200,
+     "color": "red",
+     "t": 0,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "Imprest System 🔁",
+     "x": 760,
+     "y": 640,
+     "size": 120,
+     "t": 0,
+     "write": false,
+     "hl": [
+      [
+       0,
+       99
+      ]
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "Easy Hindi • Full Question ✅",
+     "x": 760,
+     "y": 850,
+     "size": 64,
+     "color": "purple",
+     "rot": -3,
+     "t": 0
+    },
+    {
+     "type": "emoji",
+     "text": "👛",
+     "x": 1690,
+     "y": 320,
+     "size": 270,
+     "t": 0
+    },
+    {
+     "type": "emoji",
+     "text": "🧾",
+     "x": 1690,
+     "y": 650,
+     "size": 230,
+     "t": 0
+    },
+    {
+     "type": "stamp",
+     "text": "Class 11",
+     "x": 1690,
+     "y": 900,
+     "size": 64,
+     "color": "green",
+     "rot": -8,
+     "t": 0
+    }
+   ]
+  }
+ ]
+}

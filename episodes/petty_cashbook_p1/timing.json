@@ -1,0 +1,25 @@
+{
+ "lesson_end": 239.6,
+ "T1": 240.1,
+ "T3": 244.66,
+ "END": 250.9,
+ "T8": 251.4,
+ "T6": 259.59,
+ "DUR": 267.45,
+ "scenes": {
+  "intro": -0.5,
+  "petty": 9.6,
+  "cashier": 29.56,
+  "imprest": 48.76,
+  "methods": 84.53,
+  "format": 95.08,
+  "question": 106.22,
+  "entries": 116.62,
+  "balance": 192.86,
+  "may": 206.06,
+  "answer": 223.39,
+  "final": 237.81,
+  "practice": 244.46,
+  "end": 250.9
+ }
+}

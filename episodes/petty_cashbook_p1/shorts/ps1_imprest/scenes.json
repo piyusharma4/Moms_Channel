@@ -1,0 +1,200 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "duration": 39.04,
+ "brand": "Ma'am ki Copy ✏️",
+ "captionWords": 6,
+ "hideProgress": true,
+ "css": "\n#caption { bottom: 430px; max-width: 960px; font-size: 50px; padding: 12px 28px 14px; }\n#brand { top: 150px; left: 50%; right: auto; transform: translateX(-50%); font-size: 34px; }\n#brand img { width: 64px; height: 64px; }\n.card .title { font-size: 58px; } .card .line { font-size: 48px; }\n.srow { font-size: 62px; line-height: 78px; } .srow .op { width: 70px; } .stitle { font-size: 44px; } .stot { font-size: 76px; } .sum { min-width: 760px; }\n",
+ "scenes": [
+  {
+   "id": "main",
+   "start": -0.5,
+   "end": 35.27,
+   "items": [
+    {
+     "type": "text",
+     "text": "**Imprest System** kya hai?",
+     "font": "head",
+     "x": 540,
+     "y": 330,
+     "size": 72,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "text",
+     "text": "Ek rule 👇",
+     "x": 540,
+     "y": 440,
+     "size": 56,
+     "t": -0.5,
+     "write": false
+    },
+    {
+     "type": "card",
+     "title": "1 tareekh: fixed amount 💵",
+     "color": "blue",
+     "x": 40,
+     "y": 520,
+     "w": 1000,
+     "h": 235,
+     "t": 0.31,
+     "hl": [
+      [
+       0.31,
+       4.92
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Head cashier ne diya",
+       "t": 2.04
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Poora mahina: kharche 🧾",
+     "color": "orange",
+     "x": 40,
+     "y": 790,
+     "w": 1000,
+     "h": 235,
+     "t": 5.12,
+     "hl": [
+      [
+       5.12,
+       11.46
+      ]
+     ],
+     "lines": [
+      {
+       "text": "Petty cashier ne hisaab rakha",
+       "t": 7.42
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "title": "Agla mahina: reimburse 🔁",
+     "color": "green",
+     "x": 40,
+     "y": 1060,
+     "w": 1000,
+     "h": 235,
+     "t": 17.62,
+     "hl": [
+      [
+       17.62,
+       32.91
+      ]
+     ],
+     "lines": [
+      {
+       "text": "**Jitna kharch, utna wapas**",
+       "t": 21.56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "start": 35.27,
+   "end": 39.54,
+   "items": [
+    {
+     "type": "text",
+     "text": "Ab aap batao 👇",
+     "font": "head",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "t": 35.32,
+     "dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "₹2,000 mile, ₹1,020 kharch",
+     "x": 540,
+     "y": 580,
+     "size": 60,
+     "t": 35.620000000000005,
+     "dur": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Agle mahine kitna milega? 🤔",
+     "x": 540,
+     "y": 690,
+     "size": 62,
+     "t": 35.970000000000006,
+     "dur": 0.5
+    },
+    {
+     "type": "stamp",
+     "text": "Comment karo 💬",
+     "x": 540,
+     "y": 882,
+     "size": 56,
+     "color": "green",
+     "rot": -4,
+     "t": 36.67
+    },
+    {
+     "type": "text",
+     "text": "Poora video: Petty Cash Book ▶️",
+     "x": 540,
+     "y": 1072,
+     "size": 44,
+     "color": "#555",
+     "t": 36.470000000000006,
+     "dur": 0.6
+    }
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.12,
+   "e": 4.92,
+   "text": "Head cashier har mahine ki first date ko petty cashier ko ek **fixed amount** deta hai,"
+  },
+  {
+   "s": 5.02,
+   "e": 11.46,
+   "text": "aur petty cashier us amount se poore month hue petty expenses ka hisaab rakhta hai."
+  },
+  {
+   "s": 11.75,
+   "e": 17.33,
+   "text": "At the end of the month, petty cashier ke paas jo kharche karne ke baad amount bachta hai,"
+  },
+  {
+   "s": 17.42,
+   "e": 20.5,
+   "text": "head cashier next month use"
+  },
+  {
+   "s": 20.7,
+   "e": 25.31,
+   "text": "jo kharche usne poore mahine kiye hain, utna amount **reimburse** kar deta hai,"
+  },
+  {
+   "s": 25.5,
+   "e": 32.91,
+   "text": "aur jo amount fix kiya gaya tha ki har mahine ki first date ko usko diya jaayega, wo amount **poora** kar deta hai."
+  },
+  {
+   "s": 33.0,
+   "e": 35.02,
+   "text": "Is system ko **Imprest System** bolte hain."
+  },
+  {
+   "s": 35.62,
+   "e": 37.64,
+   "text": "Poora video channel par hai ▶️"
+  }
+ ]
+}
