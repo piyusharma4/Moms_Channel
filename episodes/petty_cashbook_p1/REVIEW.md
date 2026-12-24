@@ -1,9 +1,9 @@
 # Petty Cash Book Part 1: review for Ma'am (C3)
 
 **Video:** `petty_cashbook_p1_FINAL_v2.mp4`, 4:27, made from her 5 recordings of 23 Dec (WA0002 to WA0006).
-**v2 (24 Dec), waiting for approval:** at **2:44** she had said "Amount 8" instead of "April 8". Her re-recording now replaces those
+**v2, approved by Ma'am on 24 Dec (via Piyush):** at **2:44** she had said "Amount 8" instead of "April 8". Her re-recording now replaces those
 two words (`patch_april8.py`); nothing else in the audio or visuals changed. The Shorts do not contain this line.
-Ma'am approved the first version and both Shorts on 23 Dec (via Piyush). Planned: C3 Fri 25 Dec, CS4 Sat 26 Dec, CS5 Sun 27 Dec, 6:00 PM IST.
+Ma'am approved the first version and both Shorts on 23 Dec (via Piyush). Planned: C3 Thu 24 Dec, CS4 Sat 26 Dec, CS5 Sun 27 Dec, 6:00 PM IST.
 
 ## What was done with her audio
 - **Order:** the recordings were not in sequence. Order used: **WA0003 → WA0002 → WA0004 → WA0005 → WA0006**.
