@@ -3,7 +3,7 @@
  "topic": "Class 11 • Accountancy • Petty Cash Book",
  "captionWords": 8,
  "css": "\n.scene[data-id=\"imprest\"] .card .title { font-size: 42px; } .scene[data-id=\"imprest\"] .card .line { font-size: 40px; margin-top: 10px; }\n.scene[data-id=\"imprest\"] .card .line + .line { margin-top: 0; } .scene[data-id=\"imprest\"] .card .line + .line::before { content: ''; }\n.scene[data-id=\"petty\"] .txt { text-align: center; line-height: 1.4; }\n.scene[data-id=\"cashier\"] .card .line + .line { margin-top: 0; } .scene[data-id=\"cashier\"] .card .line + .line::before { content: '   '; white-space: pre; }\n.scene[data-id=\"question\"] .qgrid, .scene[data-id=\"practice\"] .qgrid { grid-template-columns: 1fr; }\n.scene[data-id=\"question\"] .qrow, .scene[data-id=\"practice\"] .qrow { font-size: 46px; line-height: 78px; grid-template-columns: 160px 1fr 180px; } .scene[data-id=\"question\"] .qd, .scene[data-id=\"practice\"] .qd { font-size: 38px; }\n.scene[data-id=\"balance\"] .srow, .scene[data-id=\"answer\"] .srow { font-size: 54px; line-height: 66px; } .scene[data-id=\"balance\"] .stitle, .scene[data-id=\"answer\"] .stitle { font-size: 40px; }\n.scene[data-id=\"balance\"] .srow .op, .scene[data-id=\"answer\"] .srow .op { width: 60px; } .scene[data-id=\"balance\"] .stot, .scene[data-id=\"answer\"] .stot { font-size: 64px; }\n.scene[data-id=\"practice\"] .qrow { font-size: 42px; line-height: 70px; }\n",
- "duration": 267.45,
+ "duration": 267.46,
  "scenes": [
   {
    "id": "intro",
@@ -590,7 +590,7 @@
   {
    "id": "entries",
    "start": 116.62,
-   "end": 192.86,
+   "end": 192.87,
    "items": [
     {
      "type": "txns",
@@ -632,34 +632,34 @@
        "text": "Paid for cartage",
        "amt": "140",
        "verdict": "Kharcha ➜ By Cartage A/c • Amount Paid column",
-       "vt": 166.79,
+       "vt": 166.8,
        "side": "cr"
       },
       {
-       "t": 170.25,
+       "t": 170.26,
        "date": "Apr 9",
        "text": "Paid for postage",
        "amt": "200",
        "verdict": "Kharcha ➜ By Postage A/c • Amount Paid column",
-       "vt": 174.1,
+       "vt": 174.11,
        "side": "cr"
       },
       {
-       "t": 177.27,
+       "t": 177.28,
        "date": "Apr 12",
        "text": "Paid for sundry expenses",
        "amt": "100",
        "verdict": "Kharcha ➜ By Sundry Expenses A/c • Amount Paid column",
-       "vt": 179.65,
+       "vt": 179.66,
        "side": "cr"
       },
       {
-       "t": 184.51,
+       "t": 184.52,
        "date": "Apr 27",
        "text": "Paid for taxi fare",
        "amt": "240",
        "verdict": "Taxi fare ➜ By Travelling Expenses A/c • Amount Paid column",
-       "vt": 189.22,
+       "vt": 189.23,
        "side": "cr"
       }
      ]
@@ -765,7 +765,7 @@
        }
       },
       {
-       "t": 166.88,
+       "t": 166.89,
        "c": [
         "",
         "",
@@ -775,11 +775,11 @@
         "140"
        ],
        "ct": {
-        "5": 168.9
+        "5": 168.91
        }
       },
       {
-       "t": 174.19,
+       "t": 174.2,
        "c": [
         "",
         "",
@@ -789,11 +789,11 @@
         "200"
        ],
        "ct": {
-        "5": 176.02
+        "5": 176.03
        }
       },
       {
-       "t": 180.03,
+       "t": 180.04,
        "c": [
         "",
         "",
@@ -803,11 +803,11 @@
         "100"
        ],
        "ct": {
-        "5": 182.82
+        "5": 182.83
        }
       },
       {
-       "t": 189.61,
+       "t": 189.62,
        "c": [
         "",
         "",
@@ -817,7 +817,7 @@
         "240"
        ],
        "ct": {
-        "5": 191.05
+        "5": 191.06
        }
       }
      ]
@@ -838,8 +838,8 @@
   },
   {
    "id": "balance",
-   "start": 192.86,
-   "end": 206.06,
+   "start": 192.87,
+   "end": 206.07,
    "items": [
     {
      "type": "text",
@@ -848,13 +848,13 @@
      "x": 960,
      "y": 170,
      "size": 76,
-     "t": 193.08
+     "t": 193.09
     },
     {
      "type": "sum",
      "x": 230,
      "y": 260,
-     "t": 197.41,
+     "t": 197.42,
      "title": "Saare expenses (Amount Paid)",
      "items": [
       {
@@ -890,37 +890,37 @@
      ],
      "total": {
       "v": "1,020",
-      "t": 201.64
+      "t": 201.65
      }
     },
     {
      "type": "sum",
      "x": 1060,
      "y": 330,
-     "t": 196.45,
+     "t": 196.46,
      "title": "Balance",
      "items": [
       {
        "v": "Mila &nbsp; 2,000",
-       "t": 196.74
+       "t": 196.75
       },
       {
        "v": "Kharch &nbsp; 1,020",
-       "t": 201.83,
+       "t": 201.84,
        "op": "−"
       }
      ],
      "total": {
       "v": "980",
-      "t": 204.14
+      "t": 204.15
      }
     }
    ]
   },
   {
    "id": "may",
-   "start": 206.06,
-   "end": 223.39,
+   "start": 206.07,
+   "end": 223.4,
    "items": [
     {
      "type": "txns",
@@ -935,16 +935,16 @@
        "text": "Balance c/d ➜ brought down",
        "amt": "980",
        "verdict": "To Balance b/d ➜ Amount Received column",
-       "vt": 210.38,
+       "vt": 210.39,
        "side": "dr"
       },
       {
-       "t": 214.81,
+       "t": 214.82,
        "date": "May 1",
        "text": "Head cashier ne aur diye (2,000 poora karne ko)",
        "amt": "1,020",
        "verdict": "Jitna kharch hua, utna hi wapas ➜ To Cash A/c",
-       "vt": 219.81,
+       "vt": 219.82,
        "side": "c"
       }
      ]
@@ -954,7 +954,7 @@
      "x": 160,
      "y": 238,
      "w": 1600,
-     "t": 206.06,
+     "t": 206.07,
      "title": "Simple Petty Cash Book",
      "fs": 36,
      "rh": 51,
@@ -1100,11 +1100,11 @@
         "",
         "980"
        ],
-       "t": 206.35,
+       "t": 206.36,
        "hl": [
         [
-         207.5,
-         210.19
+         207.51,
+         210.2
         ]
        ]
       },
@@ -1118,7 +1118,7 @@
         "",
         "2,000"
        ],
-       "t": 206.93
+       "t": 206.94
       },
       {
        "c": [
@@ -1129,9 +1129,9 @@
         "",
         ""
        ],
-       "t": 210.38,
+       "t": 210.39,
        "ct": {
-        "0": 211.54
+        "0": 211.55
        }
       },
       {
@@ -1143,14 +1143,14 @@
         "",
         ""
        ],
-       "t": 219.04,
+       "t": 219.05,
        "ct": {
-        "0": 220.77
+        "0": 220.78
        },
        "hl": [
         [
-         220.77,
-         223.27
+         220.78,
+         223.28
         ]
        ]
       }
@@ -1160,8 +1160,8 @@
   },
   {
    "id": "answer",
-   "start": 223.39,
-   "end": 237.81,
+   "start": 223.4,
+   "end": 237.82,
    "items": [
     {
      "type": "text",
@@ -1170,27 +1170,27 @@
      "x": 960,
      "y": 175,
      "size": 88,
-     "t": 223.58
+     "t": 223.59
     },
     {
      "type": "sum",
      "x": 230,
      "y": 300,
-     "t": 225.02,
+     "t": 225.03,
      "title": "Petty cashier ke paas",
      "items": [
       {
        "v": "Bacha tha &nbsp; 980",
-       "t": 225.22
+       "t": 225.23
       },
       {
        "v": "Aur mila &nbsp; 1,020",
-       "t": 225.99
+       "t": 226.0
       }
      ],
      "total": {
       "v": "2,000",
-      "t": 227.14
+      "t": 227.15
      }
     },
     {
@@ -1202,21 +1202,21 @@
      "y": 290,
      "w": 800,
      "h": 380,
-     "t": 229.45,
+     "t": 229.46,
      "hl": [
       [
-       229.45,
-       235.22
+       229.46,
+       235.23
       ]
      ],
      "lines": [
       {
        "text": "₹2,000 se petty expenses",
-       "t": 230.6
+       "t": 230.61
       },
       {
        "text": "Isi book mein record",
-       "t": 232.91
+       "t": 232.92
       }
      ]
     },
@@ -1227,14 +1227,14 @@
      "x": 960,
      "y": 800,
      "size": 76,
-     "t": 235.5
+     "t": 235.51
     }
    ]
   },
   {
    "id": "final",
-   "start": 237.81,
-   "end": 244.46,
+   "start": 237.82,
+   "end": 244.47,
    "items": [
     {
      "type": "text",
@@ -1243,14 +1243,14 @@
      "x": 960,
      "y": 165,
      "size": 64,
-     "t": 237.91
+     "t": 237.92
     },
     {
      "type": "sheet",
      "x": 160,
      "y": 238,
      "w": 1600,
-     "t": 237.81,
+     "t": 237.82,
      "title": "Simple Petty Cash Book",
      "fs": 36,
      "rh": 51,
@@ -1438,8 +1438,8 @@
   },
   {
    "id": "practice",
-   "start": 244.46,
-   "end": 250.9,
+   "start": 244.47,
+   "end": 250.91,
    "items": [
     {
      "type": "text",
@@ -1448,14 +1448,14 @@
      "x": 960,
      "y": 165,
      "size": 64,
-     "t": 244.66
+     "t": 244.67
     },
     {
      "type": "qlist",
      "x": 330,
      "y": 250,
      "w": 1260,
-     "t": 244.96,
+     "t": 244.97,
      "perCol": 6,
      "title": "Petty Cash Book banao • June 2026 • Imprest ₹1,500",
      "items": [
@@ -1499,14 +1499,14 @@
      "size": 46,
      "color": "green",
      "rot": -3,
-     "t": 246.85999999999999
+     "t": 246.86999999999998
     }
    ]
   },
   {
    "id": "end",
-   "start": 250.9,
-   "end": 267.45,
+   "start": 250.91,
+   "end": 267.46,
    "items": [
     {
      "type": "text",
@@ -1515,7 +1515,7 @@
      "x": 560,
      "y": 230,
      "size": 76,
-     "t": 251.1
+     "t": 251.10999999999999
     },
     {
      "type": "text",
@@ -1524,7 +1524,7 @@
      "y": 370,
      "size": 46,
      "color": "#555",
-     "t": 251.5
+     "t": 251.51
     },
     {
      "type": "text",
@@ -1532,7 +1532,7 @@
      "x": 560,
      "y": 470,
      "size": 42,
-     "t": 251.9
+     "t": 251.91
     },
     {
      "type": "text",
@@ -1540,7 +1540,7 @@
      "x": 560,
      "y": 570,
      "size": 42,
-     "t": 252.5
+     "t": 252.51
     },
     {
      "type": "text",
@@ -1550,7 +1550,7 @@
      "y": 740,
      "size": 64,
      "color": "red",
-     "t": 252.9
+     "t": 252.91
     },
     {
      "type": "text",
@@ -1559,7 +1559,7 @@
      "y": 850,
      "size": 46,
      "color": "#444",
-     "t": 260.09
+     "t": 260.1
     }
    ]
   }
@@ -1736,98 +1736,98 @@
    "text": "April 8: Paid for cartage."
   },
   {
-   "s": 166.79,
+   "s": 166.8,
    "e": 169.87,
    "text": "__By Cartage A/c__, amount paid 140."
   },
   {
-   "s": 170.25,
-   "e": 173.71,
+   "s": 170.26,
+   "e": 173.72,
    "text": "April 9: Paid for postage, Rs. 200."
   },
   {
-   "s": 174.0,
-   "e": 176.79,
+   "s": 174.01,
+   "e": 176.8,
    "text": "__By Postage A/c__, Rs. 200."
   },
   {
-   "s": 176.88,
-   "e": 184.17,
+   "s": 176.89,
+   "e": 184.18,
    "text": "April 12: Sundry expenses. __By Sundry Expenses A/c__, Rs. 100."
   },
   {
-   "s": 184.51,
-   "e": 188.84,
+   "s": 184.52,
+   "e": 188.85,
    "text": "April 27: Paid for taxi fare, Rs. 240."
   },
   {
-   "s": 189.03,
-   "e": 192.78,
+   "s": 189.04,
+   "e": 192.79,
    "text": "Ise hum likhenge __By Travelling Expenses__, 240."
   },
   {
-   "s": 192.99,
+   "s": 193.0,
    "e": 196.26,
    "text": "Ab hum April 30 ko **closing balance** nikaalenge."
   },
   {
-   "s": 196.35,
+   "s": 196.36,
    "e": 202.51,
    "text": "2,000 jo amount receive hua tha, usmein se ye saare expenses, jo amount paid hai, saare minus karenge,"
   },
   {
-   "s": 202.6,
-   "e": 205.97,
+   "s": 202.61,
+   "e": 205.98,
    "text": "toh hamare paas balance bachega **980 rupees**."
   },
   {
    "s": 206.26,
-   "e": 210.19,
+   "e": 210.2,
    "text": "Next month, May 1st ko, ye jo hamara balance c/d tha,"
   },
   {
-   "s": 210.19,
-   "e": 214.61,
+   "s": 210.2,
+   "e": 214.62,
    "text": "ise brought down karenge: **980** rupees hamare paas b/d se aa gaya."
   },
   {
-   "s": 214.81,
-   "e": 218.85,
+   "s": 214.82,
+   "e": 218.86,
    "text": "Ab humein ye 2,000 ka jo **fixed amount** hai, ise maintain karna hai,"
   },
   {
-   "s": 218.85,
-   "e": 223.27,
+   "s": 218.86,
+   "e": 223.28,
    "text": "toh head cashier petty cashier ko **1,020** rupees aur dega."
   },
   {
-   "s": 223.49,
-   "e": 229.06,
+   "s": 223.5,
+   "e": 229.07,
    "text": "Toh first May ko petty cashier ke paas dobara **2,000** rupees ho jaayenge."
   },
   {
-   "s": 229.25,
-   "e": 235.22,
+   "s": 229.26,
+   "e": 235.23,
    "text": "Phir wo May month mein in 2,000 rupees se petty expenses karega aur is Petty Cash Book mein unhe record karega."
   },
   {
-   "s": 235.41,
-   "e": 237.72,
+   "s": 235.42,
+   "e": 237.73,
    "text": "Is system ko **Imprest System** bolte hain."
   },
   {
-   "s": 237.91,
-   "e": 239.06,
+   "s": 237.92,
+   "e": 239.07,
    "text": "Thank you very much."
   },
   {
-   "s": 240.1,
-   "e": 244.20997916666667,
+   "s": 240.11,
+   "e": 244.2199791666667,
    "text": "Toh bachchon, aaj ke liye itna hi."
   },
   {
-   "s": 244.66,
-   "e": 250.29999999999998,
+   "s": 244.67,
+   "e": 250.30999999999997,
    "text": "Ek **practice question** comment mein diya hai. Apna answer wahin likhiye, main dekhungi."
   }
  ]

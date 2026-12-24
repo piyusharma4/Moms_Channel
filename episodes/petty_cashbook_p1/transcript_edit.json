@@ -1,5 +1,5 @@
 {
- "duration": 239.60090144230767,
+ "duration": 239.6105168269231,
  "segments": [
   {
    "start": 0.269,
@@ -444,222 +444,222 @@
    ]
   },
   {
-   "start": 166.789,
-   "end": 169.866,
+   "start": 166.798,
+   "end": 169.875,
    "text": "__By Cartage A/c__, amount paid 140.",
    "words": [
     {
      "w": "__By Cartage A/c__, amount paid 140.",
-     "s": 166.789,
-     "e": 169.866,
+     "s": 166.798,
+     "e": 169.875,
      "src": 183.0
     }
    ]
   },
   {
-   "start": 170.25,
-   "end": 173.712,
+   "start": 170.259,
+   "end": 173.721,
    "text": "April 9: Paid for postage, Rs. 200.",
    "words": [
     {
      "w": "April 9: Paid for postage, Rs. 200.",
-     "s": 170.25,
-     "e": 173.712,
+     "s": 170.259,
+     "e": 173.721,
      "src": 186.6
     }
    ]
   },
   {
-   "start": 174.0,
-   "end": 176.789,
+   "start": 174.009,
+   "end": 176.798,
    "text": "__By Postage A/c__, Rs. 200.",
    "words": [
     {
      "w": "__By Postage A/c__, Rs. 200.",
-     "s": 174.0,
-     "e": 176.789,
+     "s": 174.009,
+     "e": 176.798,
      "src": 190.5
     }
    ]
   },
   {
-   "start": 176.885,
-   "end": 184.168,
+   "start": 176.894,
+   "end": 184.178,
    "text": "April 12: Sundry expenses. __By Sundry Expenses A/c__, Rs. 100.",
    "words": [
     {
      "w": "April 12: Sundry expenses. __By Sundry Expenses A/c__, Rs. 100.",
-     "s": 176.885,
-     "e": 184.168,
+     "s": 176.894,
+     "e": 184.178,
      "src": 193.5
     }
    ]
   },
   {
-   "start": 184.51,
-   "end": 188.837,
+   "start": 184.519,
+   "end": 188.846,
    "text": "April 27: Paid for taxi fare, Rs. 240.",
    "words": [
     {
      "w": "April 27: Paid for taxi fare, Rs. 240.",
-     "s": 184.51,
-     "e": 188.837,
+     "s": 184.519,
+     "e": 188.846,
      "src": 201.9
     }
    ]
   },
   {
-   "start": 189.029,
-   "end": 192.779,
+   "start": 189.038,
+   "end": 192.788,
    "text": "Ise hum likhenge __By Travelling Expenses__, 240.",
    "words": [
     {
      "w": "Ise hum likhenge __By Travelling Expenses__, 240.",
-     "s": 189.029,
-     "e": 192.779,
+     "s": 189.038,
+     "e": 192.788,
      "src": 206.6
     }
    ]
   },
   {
-   "start": 192.986,
-   "end": 196.255,
+   "start": 192.995,
+   "end": 196.264,
    "text": "Ab hum April 30 ko **closing balance** nikaalenge.",
    "words": [
     {
      "w": "Ab hum April 30 ko **closing balance** nikaalenge.",
-     "s": 192.986,
-     "e": 196.255,
+     "s": 192.995,
+     "e": 196.264,
      "src": 294.4
     }
    ]
   },
   {
-   "start": 196.351,
-   "end": 202.505,
+   "start": 196.36,
+   "end": 202.514,
    "text": "2,000 jo amount receive hua tha, usmein se ye saare expenses, jo amount paid hai, saare minus karenge,",
    "words": [
     {
      "w": "2,000 jo amount receive hua tha, usmein se ye saare expenses, jo amount paid hai, saare minus karenge,",
-     "s": 196.351,
-     "e": 202.505,
+     "s": 196.36,
+     "e": 202.514,
      "src": 297.9
     }
    ]
   },
   {
-   "start": 202.601,
-   "end": 205.967,
+   "start": 202.61,
+   "end": 205.976,
    "text": "toh hamare paas balance bachega **980 rupees**.",
    "words": [
     {
      "w": "toh hamare paas balance bachega **980 rupees**.",
-     "s": 202.601,
-     "e": 205.967,
+     "s": 202.61,
+     "e": 205.976,
      "src": 304.4
     }
    ]
   },
   {
-   "start": 206.255,
-   "end": 210.192,
+   "start": 206.264,
+   "end": 210.202,
    "text": "Next month, May 1st ko, ye jo hamara balance c/d tha,",
    "words": [
     {
      "w": "Next month, May 1st ko, ye jo hamara balance c/d tha,",
-     "s": 206.255,
-     "e": 210.192,
+     "s": 206.264,
+     "e": 210.202,
      "src": 308.2
     }
    ]
   },
   {
-   "start": 210.192,
-   "end": 214.615,
+   "start": 210.202,
+   "end": 214.625,
    "text": "ise brought down karenge: **980** rupees hamare paas b/d se aa gaya.",
    "words": [
     {
      "w": "ise brought down karenge: **980** rupees hamare paas b/d se aa gaya.",
-     "s": 210.192,
-     "e": 214.615,
+     "s": 210.202,
+     "e": 214.625,
      "src": 312.6
     }
    ]
   },
   {
-   "start": 214.807,
-   "end": 218.846,
+   "start": 214.817,
+   "end": 218.856,
    "text": "Ab humein ye 2,000 ka jo **fixed amount** hai, ise maintain karna hai,",
    "words": [
     {
      "w": "Ab humein ye 2,000 ka jo **fixed amount** hai, ise maintain karna hai,",
-     "s": 214.807,
-     "e": 218.846,
+     "s": 214.817,
+     "e": 218.856,
      "src": 317.4
     }
    ]
   },
   {
-   "start": 218.846,
-   "end": 223.269,
+   "start": 218.856,
+   "end": 223.279,
    "text": "toh head cashier petty cashier ko **1,020** rupees aur dega.",
    "words": [
     {
      "w": "toh head cashier petty cashier ko **1,020** rupees aur dega.",
-     "s": 218.846,
-     "e": 223.269,
+     "s": 218.856,
+     "e": 223.279,
      "src": 321.6
     }
    ]
   },
   {
-   "start": 223.485,
-   "end": 229.062,
+   "start": 223.495,
+   "end": 229.072,
    "text": "Toh first May ko petty cashier ke paas dobara **2,000** rupees ho jaayenge.",
    "words": [
     {
      "w": "Toh first May ko petty cashier ke paas dobara **2,000** rupees ho jaayenge.",
-     "s": 223.485,
-     "e": 229.062,
+     "s": 223.495,
+     "e": 229.072,
      "src": 330.8
     }
    ]
   },
   {
-   "start": 229.254,
-   "end": 235.216,
+   "start": 229.264,
+   "end": 235.226,
    "text": "Phir wo May month mein in 2,000 rupees se petty expenses karega aur is Petty Cash Book mein unhe record karega.",
    "words": [
     {
      "w": "Phir wo May month mein in 2,000 rupees se petty expenses karega aur is Petty Cash Book mein unhe record karega.",
-     "s": 229.254,
-     "e": 235.216,
+     "s": 229.264,
+     "e": 235.226,
      "src": 336.8
     }
    ]
   },
   {
-   "start": 235.408,
-   "end": 237.716,
+   "start": 235.418,
+   "end": 237.726,
    "text": "Is system ko **Imprest System** bolte hain.",
    "words": [
     {
      "w": "Is system ko **Imprest System** bolte hain.",
-     "s": 235.408,
-     "e": 237.716,
+     "s": 235.418,
+     "e": 237.726,
      "src": 343.2
     }
    ]
   },
   {
-   "start": 237.908,
-   "end": 239.062,
+   "start": 237.918,
+   "end": 239.072,
    "text": "Thank you very much.",
    "words": [
     {
      "w": "Thank you very much.",
-     "s": 237.908,
-     "e": 239.062,
+     "s": 237.918,
+     "e": 239.072,
      "src": 345.8
     }
    ]
